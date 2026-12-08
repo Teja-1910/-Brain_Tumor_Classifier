@@ -1,0 +1,8 @@
+{
+  "files_found": 9257,
+  "label_conflict_images_dropped": 0,
+  "exact_duplicates_dropped": 1123,
+  "train_exact_copies_of_test_dropped": 213,
+  "train_near_copies_of_test_dropped": 166,
+  "images_kept": 7755
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data: download from Kaggle, never commit images
+data/raw/
+data/processed/
+
+# large / temporary outputs
+outputs/checkpoints/
+*.pt
+*.pth
+*.npy
+outputs/results/smoke_results.csv
