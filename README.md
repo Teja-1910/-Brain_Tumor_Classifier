@@ -58,7 +58,6 @@ Report this as a limitation.
 
 ## Project layout
 ```
-CLAUDE.md                     project notes and conventions
 data/splits/                  the fixed split: train.csv, train_balanced.csv, val.csv, test.csv (committed)
 notebooks/
   01_baseline.ipynb           dataset analysis, base-paper preprocessing, split, InceptionV3 baseline
@@ -75,7 +74,6 @@ src/
   inference.py                load a trained checkpoint, predict a new MRI, Grad-CAM heatmap
 app.py                        live demo (Gradio): upload an MRI -> prediction + Grad-CAM
 examples/                     8 test MRIs (2 per class) for the demo
-scripts/build_notebooks.py    regenerates the notebooks
 scripts/download_models.py    fetches the trained models (*.pth) from the GitHub Release
 docs/                         reports (01_baseline, 02_proposed_methods), base_vs_ours.md comparison table
 ```
