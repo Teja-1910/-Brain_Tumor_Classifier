@@ -33,9 +33,11 @@ def run_epoch(model, loader, criterion, device, optimizer=None, scheduler=None, 
     train = optimizer is not None
     model.train(train)
     use_amp = device.type == "cuda"
+    fmt = torch.channels_last if use_amp else torch.contiguous_format
     total_loss, preds, targets = 0.0, [], []
     for x, y in tqdm(loader, desc=desc, leave=False):
-        x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
+        x = x.to(device, non_blocking=True, memory_format=fmt)
+        y = y.to(device, non_blocking=True)
         with torch.set_grad_enabled(train), torch.autocast(device.type, enabled=use_amp):
             logits = model(x)
             loss = criterion(logits, y)
@@ -62,7 +64,8 @@ def fit(model, train_loader, val_loader, device, ckpt_path: str | Path, epochs: 
         lr: float = 2e-4, weight_decay: float = 1e-4, warmup_epochs: int = 1, patience: int = 6,
         criterion: nn.Module | None = None, max_steps_per_epoch: int | None = None) -> list[dict]:
     """Train and keep the checkpoint with the best validation macro-F1. Returns per-epoch history."""
-    model.to(device)
+    # channels_last speeds up convolutions with mixed precision on tensor-core GPUs such as the T4.
+    model.to(device, memory_format=torch.channels_last if device.type == "cuda" else torch.contiguous_format)
     criterion = (criterion or build_loss("ce")).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
     steps = len(train_loader) if max_steps_per_epoch is None else min(len(train_loader), max_steps_per_epoch)

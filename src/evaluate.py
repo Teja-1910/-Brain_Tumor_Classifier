@@ -18,8 +18,9 @@ def predict(model, loader, device) -> tuple[np.ndarray, np.ndarray]:
     model.eval().to(device)
     probs, targets = [], []
     for x, y in loader:
+        fmt = torch.channels_last if device.type == "cuda" else torch.contiguous_format
         with torch.autocast(device.type, enabled=device.type == "cuda"):
-            logits = model(x.to(device))
+            logits = model(x.to(device, memory_format=fmt))
         probs.append(torch.softmax(logits.float(), 1).cpu())
         targets.append(y)
     return torch.cat(targets).numpy(), torch.cat(probs).numpy()
@@ -130,7 +131,8 @@ SUMMARY_KEYS = ["accuracy", "precision_macro", "sensitivity_macro", "specificity
 def append_result(csv_path: str | Path, experiment: dict, metrics: dict) -> pd.DataFrame:
     """Append one experiment row to the shared results table used for every 'base vs ours' comparison."""
     csv_path = Path(csv_path)
-    row = {**experiment, **{k: round(metrics[k], 4) for k in SUMMARY_KEYS}}
+    row = {**experiment, **{k: round(metrics[k], 4) for k in SUMMARY_KEYS},
+           **{f"sensitivity_{c}": round(v["sensitivity"], 4) for c, v in metrics.get("per_class", {}).items()}}
     df = pd.read_csv(csv_path) if csv_path.exists() else pd.DataFrame()
     if not df.empty and "run_id" in df:
         df = df[df.run_id != row["run_id"]]  # re-running an experiment replaces its row

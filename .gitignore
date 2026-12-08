@@ -8,8 +8,12 @@ data/raw/
 data/processed/
 
 # large / temporary outputs
-outputs/checkpoints/
+results/checkpoints/
+results/logs/
 *.pt
 *.pth
 *.npy
-outputs/results/smoke_results.csv
+results_smoke/
+results/smoke_results*.csv
+results/results_worker*.csv
+outputs/

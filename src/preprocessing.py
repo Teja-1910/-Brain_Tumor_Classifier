@@ -113,10 +113,104 @@ def pipeline_base_paper(img: np.ndarray) -> np.ndarray:
     return pad_to_square(clahe(brain))
 
 
+# --------------------------------------------------------------------------- Task 1: our morphology
+# Each operation works on the skull-stripped, cropped brain. Kernel sizes scale with the image so a
+# 512 px and a 256 px slice are treated alike. CLAHE is applied afterwards in every Task 1 pipeline,
+# exactly as in the base paper, so the ONLY difference from `base_paper` is the morphology step.
+def _scaled_kernel(gray: np.ndarray, frac: float, minimum: int = 3) -> int:
+    return max(minimum, int(round(min(gray.shape[:2]) * frac)) | 1)  # odd
+
+
+def morph_open_close(gray: np.ndarray) -> np.ndarray:
+    """Opening (erode->dilate) removes small bright specks/noise; closing (dilate->erode) fills small
+    dark holes and gaps. Small kernel (~3-5 px at 512 px) so tumour structure is preserved."""
+    k = _ellipse(_scaled_kernel(gray, 1 / 128))
+    return cv2.morphologyEx(cv2.morphologyEx(gray, cv2.MORPH_OPEN, k), cv2.MORPH_CLOSE, k)
+
+
+def morph_tophat_contrast(gray: np.ndarray) -> np.ndarray:
+    """Top-hat (image - opening) = small BRIGHT details; black-hat (closing - image) = small DARK details.
+    image + top-hat - black-hat makes bright lesions brighter and dark structures darker (local contrast)."""
+    k = _ellipse(_scaled_kernel(gray, 1 / 32, minimum=9))  # ~15 px at 512 px: lesion-sized structures
+    tophat = cv2.morphologyEx(gray, cv2.MORPH_TOPHAT, k)
+    blackhat = cv2.morphologyEx(gray, cv2.MORPH_BLACKHAT, k)
+    return cv2.subtract(cv2.add(gray, tophat), blackhat)  # saturating uint8 arithmetic
+
+
+def morph_gradient_edges(gray: np.ndarray, alpha: float = 0.5) -> np.ndarray:
+    """Morphological gradient (dilation - erosion) = region boundaries. Adding it (weight alpha)
+    sharpens tumour / tissue edges while keeping the original intensities."""
+    k = _ellipse(_scaled_kernel(gray, 1 / 170))
+    grad = cv2.morphologyEx(gray, cv2.MORPH_GRADIENT, k)
+    return cv2.addWeighted(gray, 1.0, grad, alpha, 0)
+
+
+def _skull_stripped(img: np.ndarray) -> np.ndarray:
+    """Base-paper skull/artifact removal + crop (shared first step of every pipeline)."""
+    gray = to_gray(img)
+    mask = brain_mask(gray)
+    return crop_to_mask(cv2.bitwise_and(gray, gray, mask=mask), mask)
+
+
+def _make_pipeline(*ops: Callable[[np.ndarray], np.ndarray]) -> Callable[[np.ndarray], np.ndarray]:
+    def pipeline(img: np.ndarray) -> np.ndarray:
+        brain = _skull_stripped(img)
+        for op in ops:
+            brain = op(brain)
+        return pad_to_square(clahe(brain))
+    pipeline.__doc__ = "skull removal -> " + " -> ".join(op.__name__ for op in ops) + " -> CLAHE"
+    return pipeline
+
+
+# --------------------------------------------------------------------------- Task 2: our enhancement
+# Applied to the skull-stripped brain BEFORE CLAHE, so each pipeline = base paper + one extra step.
+def gamma_correction(gray: np.ndarray, gamma: float = 0.8) -> np.ndarray:
+    """Power-law intensity mapping. gamma < 1 brightens dark/mid tones (dark tumour cores, oedema)."""
+    lut = (np.linspace(0, 1, 256) ** gamma * 255).astype(np.uint8)
+    return cv2.LUT(gray, lut)
+
+
+def unsharp_mask(gray: np.ndarray, sigma: float = 2.0, amount: float = 1.0) -> np.ndarray:
+    """image + amount * (image - blurred): sharpens edges and fine texture."""
+    blur = cv2.GaussianBlur(gray, (0, 0), sigma)
+    return cv2.addWeighted(gray, 1 + amount, blur, -amount, 0)
+
+
+def denoise_bilateral(gray: np.ndarray) -> np.ndarray:
+    """Edge-preserving smoothing: removes MRI noise without blurring tumour boundaries."""
+    return cv2.bilateralFilter(gray, d=7, sigmaColor=40, sigmaSpace=7)
+
+
+def denoise_nlm(gray: np.ndarray) -> np.ndarray:
+    """Non-local means: averages similar patches across the image (stronger, slower denoising)."""
+    return cv2.fastNlMeansDenoising(gray, None, h=7, templateWindowSize=7, searchWindowSize=21)
+
+
 PIPELINES: dict[str, Callable[[np.ndarray], np.ndarray]] = {
     "none": pipeline_none,
     "base_paper": pipeline_base_paper,
-    # Task 1 / Task 2 pipelines ("ours_morph", "ours_enhance", ...) get registered here.
+    # Task 1: morphology (ours)
+    "ours_open_close": _make_pipeline(morph_open_close),
+    "ours_tophat": _make_pipeline(morph_tophat_contrast),
+    "ours_gradient": _make_pipeline(morph_gradient_edges),
+    "ours_morph_combined": _make_pipeline(morph_open_close, morph_tophat_contrast, morph_gradient_edges),
+    # Task 2: enhancement (ours), each followed by the base paper's CLAHE
+    "ours_gamma_clahe": _make_pipeline(gamma_correction),
+    "ours_unsharp_clahe": _make_pipeline(unsharp_mask),
+    "ours_bilateral_clahe": _make_pipeline(denoise_bilateral),
+    "ours_nlm_clahe": _make_pipeline(denoise_nlm),
+}
+
+PIPELINE_LABELS = {
+    "base_paper": "Base: skull/artifact removal",
+    "ours_open_close": "Ours: + opening/closing",
+    "ours_tophat": "Ours: + top-hat/black-hat",
+    "ours_gradient": "Ours: + morphological gradient",
+    "ours_morph_combined": "Ours: all three combined",
+    "ours_gamma_clahe": "Ours: gamma + CLAHE",
+    "ours_unsharp_clahe": "Ours: unsharp masking + CLAHE",
+    "ours_bilateral_clahe": "Ours: bilateral denoise + CLAHE",
+    "ours_nlm_clahe": "Ours: NLM denoise + CLAHE",
 }
 
 
@@ -133,14 +227,15 @@ def preprocess_file(src: Path, dst: Path, pipeline: str, size: int) -> None:
 
 
 def cache_split(df: pd.DataFrame, data_root: str | Path, out_dir: str | Path,
-                pipeline: str = "base_paper", size: int = 384, workers: int = 8) -> Path:
+                pipeline: str = "base_paper", size: int = 384, workers: int | None = None) -> Path:
     """Pre-process every image in `df` once and store it as <out_dir>/<md5>.png (skips existing)."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     todo = [(Path(data_root) / r, out_dir / f"{m}.png")
             for r, m in zip(df["relpath"], df["md5"]) if not (out_dir / f"{m}.png").exists()]
     if todo:
-        with ThreadPoolExecutor(workers) as ex:
+        import os
+        with ThreadPoolExecutor(workers or max(4, 2 * (os.cpu_count() or 2))) as ex:
             list(tqdm(ex.map(lambda t: preprocess_file(t[0], t[1], pipeline, size), todo),
                       total=len(todo), desc=f"preprocess[{pipeline}]"))
     return out_dir
