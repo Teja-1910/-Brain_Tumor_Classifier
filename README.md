@@ -12,7 +12,7 @@ compares each one against the base paper.
 | 1 | Morphological ops | skull / artifact removal | opening/closing, top-hat/black-hat, gradient |
 | 2 | Enhancement | CLAHE | gamma, unsharp masking, bilateral/NLM denoise + CLAHE |
 | 3 | Class balancing | augmentation | class weights, weighted sampler, focal loss, SMOTE on CNN features, Mixup/CutMix |
-| 4 | Models | InceptionV3 | ConvNeXt V2, DINOv3, (optional) Swin V2 |
+| 4 | Models | InceptionV3 | ConvNeXt V2, DINOv3 |
 
 Every experiment is run on the **imbalanced** and the **balanced** training set and evaluated on the same
 held-out test set: accuracy, precision, recall (sensitivity), specificity, macro-F1, AUC, confusion matrix, then charts +
@@ -101,5 +101,5 @@ _Research demo for a student project, not a medical device._
 ## Roadmap
 - [x] 01 Baseline: dataset analysis, cleaning, fixed 70/15/15 split, base-paper preprocessing, InceptionV3
 - [ ] 02 First version of the 4 points: morphology + enhancement images, class weights, ConvNeXt V2 (short)
-- [ ] Full versions: all morphology/enhancement ops by accuracy, focal loss / SMOTE / Mixup, DINOv3 + Swin V2
+- [ ] Full versions: all morphology/enhancement ops by accuracy, focal loss / SMOTE / Mixup, DINOv3
 - [ ] Grad-CAM + unseen-image prediction + Gradio demo

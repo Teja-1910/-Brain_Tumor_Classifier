@@ -85,4 +85,4 @@ First version done. Morphology and enhancement: our top-hat/black-hat, gradient,
 implemented and compared visually; unsharp + CLAHE doubles sharpness and gamma + CLAHE gives the highest contrast versus the
 base paper's CLAHE. Class-weighted loss matches the base paper's augmentation (99.40 % vs 99.15–99.49 %). ConvNeXt V2 beats
 InceptionV3 on the balanced set (97.02 % vs 96.00–96.76 %, AUC 0.998) and is close on the full set with short training.
-Next: full versions (all methods by accuracy, focal loss / SMOTE / Mixup, DINOv3 and Swin V2, full training, repeated runs).
+Next: full versions (all methods by accuracy, focal loss / SMOTE / Mixup, DINOv3 as the second new model, full training, repeated runs).

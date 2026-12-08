@@ -48,7 +48,8 @@ sharpness 425; gamma + CLAHE 0.234 / 444; unsharp + CLAHE 0.232 / 992. Accuracy 
 | Base: InceptionV3, balanced (run 1 / run 2) | 21.8 | 0.9676 / 0.9600 | 0.9637 / 0.9619 | 0.9969 / 0.9972 | 5.2 / 6.0 |
 | Ours: ConvNeXt V2-Tiny, balanced (10 ep, first version) | 27.9 | 0.9702 | 0.9655 | 0.9982 | 3.5 |
 | Ours: DINOv3 (ViT-B/16 or ConvNeXt-T) | | | | | |
-| Ours: Swin V2-Tiny (optional) | | | | | |
+
+> Decided with the client: 2 new models only (ConvNeXt V2 + DINOv3), compared with the base paper's InceptionV3.
 
 > Run-to-run noise: the identical baseline scored 99.49 % and 99.15 % in two runs, so differences below ~0.5 points
 > are not claimed as improvements.
