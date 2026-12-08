@@ -30,7 +30,7 @@ def make_job(*, task: str, model: str, pipeline: str, variant: str, img_dir: str
              split_dir: str | Path, balancing: str = "augmentation only", epochs: int = 25, batch_size: int = 32,
              lr: float = 2e-4, weight_decay: float = 1e-4, patience: int = 6, smoke: bool = False,
              class_weights: bool = False) -> dict:
-    """class_weights=True: inverse-frequency weighted cross-entropy (Task 3)."""
+    """class_weights=True: inverse-frequency weighted cross-entropy."""
     if class_weights and balancing == "augmentation only":
         balancing = "class-weighted CE"
     run_id = f"{task}|{model}|{pipeline}|{variant}" + ("|cw" if class_weights else "")

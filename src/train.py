@@ -14,7 +14,7 @@ from tqdm.auto import tqdm
 
 def build_loss(name: str = "ce", class_weights: torch.Tensor | None = None,
                label_smoothing: float = 0.0) -> nn.Module:
-    """Loss factory. Task 3 adds 'focal' etc. here; `class_weights` enables weighted CE."""
+    """Loss factory. Other balancing losses ('focal' etc.) are added here; `class_weights` enables weighted CE."""
     if name == "ce":
         return nn.CrossEntropyLoss(weight=class_weights, label_smoothing=label_smoothing)
     raise ValueError(f"Unknown loss: {name}")
@@ -109,6 +109,6 @@ def fit(model, train_loader, val_loader, device, ckpt_path: str | Path, epochs: 
 
 
 def class_weights_from_targets(targets: np.ndarray, num_classes: int) -> torch.Tensor:
-    """Inverse-frequency weights (n_samples / (n_classes * count)), used by Task 3."""
+    """Inverse-frequency weights (n_samples / (n_classes * count)), for class-weighted CE."""
     counts = np.bincount(targets, minlength=num_classes).astype(float)
     return torch.tensor(len(targets) / (num_classes * counts), dtype=torch.float32)

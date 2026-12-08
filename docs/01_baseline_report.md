@@ -1,4 +1,4 @@
-# Task 1: Dataset analysis and baseline (base-paper pipeline)
+# Baseline: dataset analysis and base-paper reproduction
 
 **Project:** Enhanced Multiclass Brain Tumor Classification Using Deep Learning with Improved Class Balancing
 (Mohan Babu University, batch A6-14)

@@ -1,7 +1,7 @@
 """Image pre-processing pipelines.
 
 `base_paper` reproduces Pilaoon et al. (IEEE 2025): morphological skull/artifact removal + CLAHE.
-Our improved pipelines (Task 1: richer morphology, Task 2: gamma / unsharp / denoise + CLAHE)
+Our improved pipelines (richer morphology; gamma / unsharp / denoise + CLAHE)
 will be added to PIPELINES so every experiment can switch pipelines by name.
 """
 from __future__ import annotations
@@ -113,9 +113,9 @@ def pipeline_base_paper(img: np.ndarray) -> np.ndarray:
     return pad_to_square(clahe(brain))
 
 
-# --------------------------------------------------------------------------- Task 1: our morphology
+# --------------------------------------------------------------------------- our morphology
 # Each operation works on the skull-stripped, cropped brain. Kernel sizes scale with the image so a
-# 512 px and a 256 px slice are treated alike. CLAHE is applied afterwards in every Task 1 pipeline,
+# 512 px and a 256 px slice are treated alike. CLAHE is applied afterwards in every morphology pipeline,
 # exactly as in the base paper, so the ONLY difference from `base_paper` is the morphology step.
 def _scaled_kernel(gray: np.ndarray, frac: float, minimum: int = 3) -> int:
     return max(minimum, int(round(min(gray.shape[:2]) * frac)) | 1)  # odd
@@ -162,7 +162,7 @@ def _make_pipeline(*ops: Callable[[np.ndarray], np.ndarray]) -> Callable[[np.nda
     return pipeline
 
 
-# --------------------------------------------------------------------------- Task 2: our enhancement
+# --------------------------------------------------------------------------- our enhancement
 # Applied to the skull-stripped brain BEFORE CLAHE, so each pipeline = base paper + one extra step.
 def gamma_correction(gray: np.ndarray, gamma: float = 0.8) -> np.ndarray:
     """Power-law intensity mapping. gamma < 1 brightens dark/mid tones (dark tumour cores, oedema)."""
@@ -189,12 +189,12 @@ def denoise_nlm(gray: np.ndarray) -> np.ndarray:
 PIPELINES: dict[str, Callable[[np.ndarray], np.ndarray]] = {
     "none": pipeline_none,
     "base_paper": pipeline_base_paper,
-    # Task 1: morphology (ours)
+    # morphology (ours)
     "ours_open_close": _make_pipeline(morph_open_close),
     "ours_tophat": _make_pipeline(morph_tophat_contrast),
     "ours_gradient": _make_pipeline(morph_gradient_edges),
     "ours_morph_combined": _make_pipeline(morph_open_close, morph_tophat_contrast, morph_gradient_edges),
-    # Task 2: enhancement (ours), each followed by the base paper's CLAHE
+    # enhancement (ours), each followed by the base paper's CLAHE
     "ours_gamma_clahe": _make_pipeline(gamma_correction),
     "ours_unsharp_clahe": _make_pipeline(unsharp_mask),
     "ours_bilateral_clahe": _make_pipeline(denoise_bilateral),

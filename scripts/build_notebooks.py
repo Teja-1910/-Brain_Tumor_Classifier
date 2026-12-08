@@ -295,16 +295,16 @@ for p in sorted(OUT.rglob("*")):
 
 
 # =============================================================================================== 02
-def nb02_first_version_cells():
+def nb02_proposed_methods_cells():
     return [
-md("""# 02 · First version of the guide's 4 points (base paper vs ours)
+md("""# 02 · Proposed methods: preliminary experiments (base paper vs ours)
 
-| Guide's point | This first version | Full version (later) |
-|---|---|---|
-| 1. Morphological ops | Base (skull removal) + 2 of ours (top-hat/black-hat, gradient): before/after images | all ops compared by accuracy |
-| 2. Enhancement | CLAHE vs 2 of ours (gamma + CLAHE, unsharp masking + CLAHE): image comparison + image-quality measures | full metric comparison |
-| 3. Augmentation vs statistical | augmentation only vs **class-weighted loss** (InceptionV3, imbalanced set) | focal loss, SMOTE, Mixup … |
-| 4. New models | InceptionV3 vs **ConvNeXt V2**, short training, imbalanced vs balanced: accuracy, F1, AUC | 2–3 models, full training |
+| Component | Base paper | Proposed (this notebook) | Planned extension |
+|---|---|---|---|
+| 1. Morphological operations | skull/artifact removal | + top-hat/black-hat, + morphological gradient: before/after images | accuracy for every operation |
+| 2. Contrast enhancement | CLAHE | gamma + CLAHE, unsharp masking + CLAHE: images + image-quality measures | accuracy for every method |
+| 3. Class balancing | augmentation only | + class-weighted loss (InceptionV3, imbalanced set) | focal loss, weighted sampling, SMOTE, Mixup |
+| 4. Model | InceptionV3 | ConvNeXt V2, short training, imbalanced vs balanced: accuracy, F1, AUC | DINOv3, full training |
 
 Everything uses the fixed split, preprocessing and test set of notebook 01, so the baseline is the first row of every table.
 If the baseline results are not in `results/results.csv` yet, this notebook trains the baseline too.
@@ -483,7 +483,7 @@ SENS = {f"sensitivity_{c}": f"recall {c}" for c in CLASSES}
 p3 = pd.DataFrame({"Base: augmentation only": row(base_jobs[0]["run_id"]), "Ours: + class-weighted loss": row(cw_job["run_id"])}).T
 p3 = p3[[*METRICS, *[c for c in SENS if c in p3]]].rename(columns={**METRICS, **SENS}).astype(float)
 p3.loc["Δ (pts)"] = (p3.iloc[1] - p3.iloc[0]) * 100
-p3.to_csv(TAB / "balancing_first_version.csv")
+p3.to_csv(TAB / "balancing_comparison.csv")
 print("Point 3 · InceptionV3, imbalanced training set, test set")
 display(p3.round(4))
 
@@ -496,7 +496,7 @@ for v in VARIANTS:
             p4.append({"training set": v, "model": label, **{METRICS[k]: r[k] for k in METRICS},
                        "params (M)": r["params_M"], "epochs": r["epochs_run"], "train min": r["train_minutes"]})
 p4 = pd.DataFrame(p4).set_index(["training set", "model"])
-p4.to_csv(TAB / "models_first_version.csv")
+p4.to_csv(TAB / "model_comparison.csv")
 print("\\nPoint 4 · test set (ConvNeXt V2: short training)")
 display(p4.round(4))
 
@@ -510,7 +510,7 @@ for ax in axes:
     ax.set_ylim(max(0, lo - 0.05), 1.0)
     for c in ax.containers:
         ax.bar_label(c, fmt="%.3f", fontsize=7)
-fig.tight_layout(); fig.savefig(FIG / "first_version_training_comparison.png", dpi=200); plt.show()"""),
+fig.tight_layout(); fig.savefig(FIG / "training_comparison.png", dpi=200); plt.show()"""),
 
 code("""for job in [cw_job, *new_jobs]:
     rec = load_json(MET / f"{job['tag']}_metrics.json")
@@ -522,7 +522,7 @@ code("""for job in [cw_job, *new_jobs]:
 md("## Summary"),
 
 code("""b, c = p3.iloc[0], p3.iloc[1]
-lines = ["First version done (same split, preprocessing and test set as the baseline)."]
+lines = ["Proposed methods: preliminary results (same split, preprocessing and test set as the baseline)."]
 lines.append(f"1. Morphology: base skull removal vs our top-hat/black-hat and gradient: before/after images in figures/morphology_*.png.")
 lines.append("2. Enhancement: CLAHE vs gamma + CLAHE and unsharp + CLAHE: images + quality measures "
              f"(sharpness: CLAHE {iq.loc['Base: CLAHE', 'sharpness (Laplacian var.)']:.0f}, "
@@ -535,12 +535,12 @@ for v in VARIANTS:
         t = p4.loc[v]
         lines.append(f"4. {v} set: InceptionV3 F1 {t['F1 (macro)'].iloc[0]:.4f} / AUC {t['AUC'].iloc[0]:.4f} vs "
                      f"ConvNeXt V2 F1 {t['F1 (macro)'].iloc[-1]:.4f} / AUC {t['AUC'].iloc[-1]:.4f} (short training).")
-lines.append("Next: full versions (all ops by accuracy, focal loss / SMOTE / Mixup, DINOv3 + Swin V2, full training).")
+lines.append("Next: accuracy for every morphology / enhancement method, focal loss / weighted sampling / SMOTE / Mixup, DINOv3, full training.")
 print("\\n".join(lines))"""),
 ]
 
 
-def nb_morphology_full_cells():  # full version of point 1 (all ops compared by accuracy): not built yet
+def nb_morphology_full_cells():  # all morphology ops compared by accuracy: not built yet
     return [
 md("""# 02 · Our morphological operations vs the base paper
 
@@ -747,8 +747,8 @@ A pipeline that wins on *both* the imbalanced and the balanced set, with matchin
 
 NOTEBOOKS = {
     "01_baseline.ipynb": nb01_cells,
-    "02_first_version.ipynb": nb02_first_version_cells,
-    # "03_morphology_full.ipynb": nb_morphology_full_cells,   # full version of point 1, later
+    "02_proposed_methods.ipynb": nb02_proposed_methods_cells,
+    # "03_morphology_full.ipynb": nb_morphology_full_cells,   # all morphology ops by accuracy, later
 }
 
 if __name__ == "__main__":

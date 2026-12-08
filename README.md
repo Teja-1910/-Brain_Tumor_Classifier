@@ -62,13 +62,13 @@ CLAUDE.md                     project notes and conventions
 data/splits/                  the fixed split: train.csv, train_balanced.csv, val.csv, test.csv (committed)
 notebooks/
   01_baseline.ipynb           dataset analysis, base-paper preprocessing, split, InceptionV3 baseline
-  02_first_version.ipynb      first version of the guide's 4 points
+  02_proposed_methods.ipynb   proposed methods: morphology, enhancement, class weights, ConvNeXt V2
 results/                      figures/, tables/, metrics/, splits/, results.csv; checkpoints/*.pth (git-ignored)
 src/
   config.py                   classes, paths, dataset auto-location (local / Kaggle / Colab)
   data.py                     discovery, de-duplication, fixed split, Dataset, augmentation
   preprocessing.py            pipelines: base_paper, our morphology and enhancement pipelines
-  models.py                   timm model zoo: InceptionV3, ConvNeXt V2, DINOv3, Swin V2
+  models.py                   timm models: InceptionV3, ConvNeXt V2, DINOv3
   train.py                    AdamW + warmup/cosine, AMP, early stopping on val macro-F1, class-weighted loss
   evaluate.py                 metrics incl. specificity & AUC, confusion matrix / ROC / curves, results log
   experiment.py               one training run; runs several in parallel on 2 GPUs
@@ -77,7 +77,7 @@ app.py                        live demo (Gradio): upload an MRI -> prediction + 
 examples/                     8 test MRIs (2 per class) for the demo
 scripts/build_notebooks.py    regenerates the notebooks
 scripts/download_models.py    fetches the trained models (*.pth) from the GitHub Release
-docs/base_vs_ours.md          comparison tracker for the guide
+docs/                         reports (01_baseline, 02_proposed_methods), base_vs_ours.md comparison table
 ```
 
 ## How to run
@@ -100,6 +100,6 @@ _Research demo for a student project, not a medical device._
 
 ## Roadmap
 - [x] 01 Baseline: dataset analysis, cleaning, fixed 70/15/15 split, base-paper preprocessing, InceptionV3
-- [ ] 02 First version of the 4 points: morphology + enhancement images, class weights, ConvNeXt V2 (short)
-- [ ] Full versions: all morphology/enhancement ops by accuracy, focal loss / SMOTE / Mixup, DINOv3
-- [ ] Grad-CAM + unseen-image prediction + Gradio demo
+- [x] 02 Proposed methods (preliminary): morphology + enhancement images, class weights, ConvNeXt V2 (short training)
+- [ ] Next: all morphology/enhancement ops by accuracy, focal loss / SMOTE / Mixup, DINOv3
+- [x] Grad-CAM + unseen-image prediction + Gradio demo

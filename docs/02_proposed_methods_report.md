@@ -1,14 +1,14 @@
-# First version of the guide's 4 points (base paper vs ours)
+# Proposed methods: preliminary experiments (base paper vs ours)
 
-**Notebook:** `notebooks/02_first_version.ipynb` · **Outputs:** `results/` · same fixed 70/15/15 split, same base-paper
-preprocessing and the same 1,174-image test set as the baseline (`docs/task1_report.md`).
+**Notebook:** `notebooks/02_proposed_methods.ipynb` · **Outputs:** `results/` · same fixed 70/15/15 split, same base-paper
+preprocessing and the same 1,174-image test set as the baseline (`docs/01_baseline_report.md`).
 
-| Guide's point | First version (this report) | Full version (next) |
+| Component | Preliminary experiments (this report) | Planned extension |
 |---|---|---|
 | 1. Morphological ops | base skull removal vs our top-hat/black-hat and gradient: before/after images | all ops compared by accuracy |
 | 2. Enhancement | CLAHE vs our gamma + CLAHE and unsharp masking + CLAHE: images + image-quality measures | full metric comparison |
 | 3. Augmentation vs statistical | augmentation only vs **class-weighted loss** (InceptionV3, imbalanced set) | focal loss, SMOTE, Mixup … |
-| 4. New models | InceptionV3 vs **ConvNeXt V2-Tiny**, short training, imbalanced and balanced | 2–3 models, full training |
+| 4. New models | InceptionV3 vs **ConvNeXt V2-Tiny**, short training, imbalanced and balanced | DINOv3, full training |
 
 ## How to read small differences
 The baseline was trained twice with identical settings (notebook 01 and again inside notebook 02). On the imbalanced set it
@@ -38,7 +38,7 @@ Mean over 200 test images (50 per class), brain region only:
 * CLAHE doubles the contrast of the raw brain image (0.110 → 0.218).
 * **Gamma + CLAHE** gives the highest contrast (+7 % over CLAHE): dark tumour cores and oedema become brighter.
 * **Unsharp masking + CLAHE** more than doubles sharpness (+134 % over CLAHE) and keeps the most information (entropy).
-* Higher image-quality numbers do not automatically mean higher classification accuracy: that is tested in the full version.
+* Higher image-quality numbers do not automatically mean higher classification accuracy: that is tested in the next experiments.
 
 Figures: `results/figures/enhancement_before_after.png`, `results/figures/enhancement_image_quality.png`.
 
@@ -54,7 +54,7 @@ costs about 5× more than a missed glioma.
 
 **Finding:** class weights perform **on par** with the baseline (between the two baseline runs; no change in no-tumor recall,
 78/80 in all three runs). With the baseline already at ~99 %, the 5.3 : 1 imbalance costs little when the model is trained on
-all images; the clear loss comes from **undersampling** (96.76 %, Task 1). The full version tests stronger methods (focal loss,
+all images; the clear loss comes from **undersampling** (96.76 %, see the baseline report). The next experiments test stronger methods (focal loss,
 weighted sampling, SMOTE, Mixup) and repeats runs to separate real gains from noise.
 
 ## 4. New model: ConvNeXt V2-Tiny vs InceptionV3
@@ -74,15 +74,15 @@ InceptionV3 (base paper, 21.8 M parameters): up to 25 epochs.
 * On the **balanced (small) training set** ConvNeXt V2 is the **best model** on every metric, with 40 % of the epochs and the
   shortest training time (3.5 min): the modern, ImageNet-22k-pretrained model learns more from little data.
 * On the **imbalanced (full) set** it comes within 0.2–0.5 points of InceptionV3 after only 10 epochs. Validation accuracy
-  had levelled off by epoch 7 (98.7 %), so the full version tunes the recipe (higher resolution, stronger regularisation)
+  had levelled off by epoch 7 (98.7 %), so the next experiments tune the recipe (higher resolution, stronger regularisation)
   rather than just training longer.
 
-Figures: `results/figures/first_version_training_comparison.png`, `results/figures/models_convnextv2_tiny_*` and
+Figures: `results/figures/training_comparison.png`, `results/figures/models_convnextv2_tiny_*` and
 `results/figures/balancing_inceptionv3_*` (confusion matrices, training curves).
 
 ## Summary
-First version done. Morphology and enhancement: our top-hat/black-hat, gradient, gamma and unsharp-masking pipelines are
+Preliminary results. Morphology and enhancement: our top-hat/black-hat, gradient, gamma and unsharp-masking pipelines are
 implemented and compared visually; unsharp + CLAHE doubles sharpness and gamma + CLAHE gives the highest contrast versus the
 base paper's CLAHE. Class-weighted loss matches the base paper's augmentation (99.40 % vs 99.15–99.49 %). ConvNeXt V2 beats
 InceptionV3 on the balanced set (97.02 % vs 96.00–96.76 %, AUC 0.998) and is close on the full set with short training.
-Next: full versions (all methods by accuracy, focal loss / SMOTE / Mixup, DINOv3 as the second new model, full training, repeated runs).
+Next: accuracy for every method, focal loss / SMOTE / Mixup, DINOv3 as the second new model, full training, repeated runs).
