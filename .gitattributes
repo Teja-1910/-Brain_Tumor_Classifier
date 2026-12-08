@@ -1,0 +1,8 @@
+# Never convert line endings in binary files (a Windows checkout would corrupt them)
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.pth   binary
+*.npy   binary
+*.zip   binary
