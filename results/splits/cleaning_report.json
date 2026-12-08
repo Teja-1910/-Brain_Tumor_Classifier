@@ -1,0 +1,22 @@
+{
+  "files_found": 9257,
+  "class_counts_raw": {
+    "glioma": 3293,
+    "meningioma": 3593,
+    "notumor": 811,
+    "pituitary": 1560
+  },
+  "label_conflict_images_dropped": 0,
+  "exact_duplicates_dropped": 1336,
+  "near_duplicate_label_conflicts_dropped": 94,
+  "near_duplicate_groups": 261,
+  "images_in_near_duplicate_groups": 740,
+  "images_kept": 7827,
+  "class_counts_clean": {
+    "glioma": 3155,
+    "meningioma": 3057,
+    "notumor": 594,
+    "pituitary": 1021
+  },
+  "imbalance_ratio_max_to_min": 5.31
+}

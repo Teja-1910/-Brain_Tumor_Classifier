@@ -1,0 +1,9 @@
+,value
+files_found,9257.0
+label_conflict_images_dropped,0.0
+exact_duplicates_dropped,1336.0
+near_duplicate_label_conflicts_dropped,94.0
+near_duplicate_groups,261.0
+images_in_near_duplicate_groups,740.0
+images_kept,7827.0
+imbalance_ratio_max_to_min,5.31

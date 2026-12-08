@@ -72,7 +72,11 @@ src/
   train.py                    AdamW + warmup/cosine, AMP, early stopping on val macro-F1, class-weighted loss
   evaluate.py                 metrics incl. specificity & AUC, confusion matrix / ROC / curves, results log
   experiment.py               one training run; runs several in parallel on 2 GPUs
+  inference.py                load a trained checkpoint, predict a new MRI, Grad-CAM heatmap
+app.py                        live demo (Gradio): upload an MRI -> prediction + Grad-CAM
+examples/                     8 test MRIs (2 per class) for the demo
 scripts/build_notebooks.py    regenerates the notebooks
+scripts/download_models.py    fetches the trained models (*.pth) from the GitHub Release
 docs/base_vs_ours.md          comparison tracker for the guide
 ```
 
@@ -86,6 +90,13 @@ Check that the configuration cell prints `device=cuda`. Download `results/` from
 
 **Local:** `pip install -r requirements.txt`, then `jupyter lab notebooks/`. Set `SMOKE_TEST=1` for a quick CPU
 check that everything runs (writes to `results_smoke/`, never to `results/`).
+
+**Demo (any laptop, no GPU):** step-by-step guide in `docs/Laptop_Setup_Guide.pdf`.
+```
+python scripts/download_models.py   # trained models from the GitHub Release -> results/checkpoints/
+python app.py                       # opens http://127.0.0.1:7860: upload an MRI -> class + confidence + Grad-CAM
+```
+_Research demo for a student project, not a medical device._
 
 ## Roadmap
 - [x] 01 Baseline: dataset analysis, cleaning, fixed 70/15/15 split, base-paper preprocessing, InceptionV3

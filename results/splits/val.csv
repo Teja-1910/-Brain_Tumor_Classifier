@@ -1,0 +1,1175 @@
+relpath,label,y,md5
+test/test/Glioma/images/gg (135).jpg,glioma,0,7b32b59065f8bd7cab6f87baadf479e6
+test/test/Glioma/images/gg (227).jpg,glioma,0,bf82352f5b0367cde6e7e7ab4e77c060
+test/test/Glioma/images/gg (239).jpg,glioma,0,59e38b55a26092287a1932056b967a99
+test/test/Glioma/images/gg (277).jpg,glioma,0,abf4ecf4ec6f4894884838a5571c0d86
+test/test/Glioma/images/gg (31).jpg,glioma,0,d2bb0bc66781b08ae6f3d3da5ea7a258
+test/test/Glioma/images/gg (33).jpg,glioma,0,57912ea85db5fef8f695ba7b6f8afd02
+test/test/Glioma/images/gg (342).jpg,glioma,0,2f18bad54d1524d60bee47fa2b98f47c
+test/test/Glioma/images/gg (35).jpg,glioma,0,e84dbdb6fbb8ebd0c48408921b499483
+test/test/Glioma/images/gg (362).jpg,glioma,0,9c141de92d2225bdeb4e010a6d9a652d
+test/test/Glioma/images/gg (37).jpg,glioma,0,d808f930740953ecd198d019c7054a2a
+test/test/Glioma/images/gg (427).jpg,glioma,0,07a9b13a2163d5ce41e7055d3fbb79c5
+test/test/Glioma/images/gg (487).jpg,glioma,0,5b9ec237f4a5a4bb58124ddc484b041d
+test/test/Glioma/images/gg (66).jpg,glioma,0,4bde67a17d625810e5a7681b48b1c587
+test/test/Glioma/images/gg (72).jpg,glioma,0,909eefa81766d83c4113b0a2e98c6c84
+test/test/Glioma/images/gg (9).jpg,glioma,0,ba2d2467be3d732cfc9fc7da254f0d13
+test/test/Glioma/images/Tr-gl_0375.jpg,glioma,0,b087afb6b705a1a7052046d1e1c62c41
+test/test/Glioma/images/Tr-gl_0507.jpg,glioma,0,dd00fb26e6e10f907c94cc1a19c4c765
+test/test/Glioma/images/Tr-gl_0675.jpg,glioma,0,6567c628e07d77e055d93c0b76c2fbb8
+test/test/Glioma/images/Tr-gl_0969.jpg,glioma,0,4583a3b977f682fcbc32ef89d9b48fa6
+test/test/Glioma/images/Tr-gl_1134.jpg,glioma,0,838b1fab973b212c2f447bc3666ce5ac
+test/test/Glioma/images/Tr-gl_1171.jpg,glioma,0,d1086641843d874e55d4ae8833ee69cd
+test/test/Glioma/images/Tr-gl_1289.jpg,glioma,0,1c7eaea9b2d0f5bf45d87b2a529ad153
+test/test/Meningioma/images/m (100).jpg,meningioma,1,e06f111f0ecc232b7e8ae38096aa7d13
+test/test/Meningioma/images/m (125).jpg,meningioma,1,c7be046e697a720f76932842c45f4832
+test/test/Meningioma/images/m (141).jpg,meningioma,1,43d1abc44433584162a6667c18d0a832
+test/test/Meningioma/images/m (175).jpg,meningioma,1,e45a7a532c8830a57f08fca8b300bfd9
+test/test/Meningioma/images/m (19).jpg,meningioma,1,d693c2dae601c96e748bbadb559c96ce
+test/test/Meningioma/images/m (60).jpg,meningioma,1,46a689f545ca8bdd8e27f5c9894e3d59
+test/test/Meningioma/images/m1(196).jpg,meningioma,1,b41f5c6d2d27eaf8ba9059884dfaf150
+test/test/Meningioma/images/m1(46).jpg,meningioma,1,63f26c0e8446497e001ea21600b34840
+test/test/Meningioma/images/m1(73).jpg,meningioma,1,d60fd0bca159d6e73d3d2fb26d17387e
+test/test/Meningioma/images/m2 (101).jpg,meningioma,1,ce703250d344390d3bacacfff4b1aa4c
+test/test/Meningioma/images/m2 (153).jpg,meningioma,1,f87759fd9cd5b0d65548978d4db735e8
+test/test/Meningioma/images/m3 (150).jpg,meningioma,1,9d5dc684e5f820dbb0a9009fe9ad69ca
+test/test/Meningioma/images/m3 (17).jpg,meningioma,1,a328d929ba436ca4c907c7357fd5df2d
+test/test/Meningioma/images/Tr-me_0062.jpg,meningioma,1,1d953cf35c57480925ffddcaa7dd157e
+test/test/Meningioma/images/Tr-me_0427.jpg,meningioma,1,5ef04e113c4099a9e06bd012b2baa5ad
+test/test/Meningioma/images/Tr-me_1159.jpg,meningioma,1,5748de28c77845163ff34f9790fb608c
+test/test/Meningioma/images/Tr-me_1187.jpg,meningioma,1,6f00dd77f703565d5c2e202b9580d36e
+test/test/Meningioma/images/Tr-me_1219.jpg,meningioma,1,6f6b1f170af16a2b4d2bb142e04b112a
+test/test/Meningioma/images/Tr-meTr_0000.jpg,meningioma,1,f2c76ad948d033db1274ff86aaea00cf
+test/test/No Tumor/images/image (32).jpg,notumor,2,70002894f13c8a26346d6453071d2494
+test/test/No Tumor/images/image (6).jpg,notumor,2,eb3ccb11fd49250218e47830e8f58773
+test/test/No Tumor/images/image (9).jpg,notumor,2,b3905360b422866cc9fd7ab95900f822
+test/test/No Tumor/images/image(125).jpg,notumor,2,8ae9f5d827f2145cbdadfcbb8d42ab55
+test/test/No Tumor/images/image(147).jpg,notumor,2,9b45493bb19ef42b7c01ba2a8249c6ce
+test/test/No Tumor/images/image(162).jpg,notumor,2,be979313d8730a67d6e98af76a31d20d
+test/test/No Tumor/images/image(17).jpg,notumor,2,be5ba993f511e6965ff3ced4fec3cc1c
+test/test/No Tumor/images/image(191).jpg,notumor,2,40881ffd0417f7d60164cbec5265be37
+test/test/No Tumor/images/image(195).jpg,notumor,2,61d0aeacb5768eca8d91ed7915c5648b
+test/test/No Tumor/images/image(221).jpg,notumor,2,879cb1806c88af383eb66731e8559585
+test/test/No Tumor/images/image(23).jpg,notumor,2,5cba73d939059697c0183cf830f339bd
+test/test/No Tumor/images/image(241).jpg,notumor,2,d52e77fd0e12cfd96d437f00bce28eef
+test/test/No Tumor/images/image(266).jpg,notumor,2,63a03f84b2d451d56d3ea36c97662478
+test/test/No Tumor/images/image(269).jpg,notumor,2,6d407474c15b3b63fb013633ad08ebc9
+test/test/No Tumor/images/image(3).jpg,notumor,2,ab557cb36fe189781cb124e8119945b1
+test/test/No Tumor/images/Tr-no_0048.jpg,notumor,2,e4919b2d20d5aabc8b17d194cd10ac9b
+test/test/No Tumor/images/Tr-no_0251.jpg,notumor,2,c87dbb8684ebdb40acbc8b63f000a7c8
+test/test/No Tumor/images/Tr-no_0421.jpg,notumor,2,175ff0141836821e49f636d49a556efa
+test/test/No Tumor/images/Tr-no_0444.jpg,notumor,2,dbc0377d3a893f670d0b5136c4d4e6d5
+test/test/Pituitary/images/Te-pi_0018.jpg,pituitary,3,66c75b6f0f44cf5fd92940189e90b61c
+test/test/Pituitary/images/Te-pi_0041.jpg,pituitary,3,1ae51d9bd101c23ecd39bd4fb34da2af
+test/test/Pituitary/images/Tr-pi_0148.jpg,pituitary,3,28944eef43b770e024233f887eb22cdd
+test/test/Pituitary/images/Tr-pi_0327.jpg,pituitary,3,2a30ca3c77be0e4841ffd2965816f8a5
+test/test/Pituitary/images/Tr-pi_0485.jpg,pituitary,3,badecc8c9ae384add759db8291ce99a0
+test/test/Pituitary/images/Tr-pi_0526.jpg,pituitary,3,05c3caea567ffd77caf79c12654b87e5
+test/test/Pituitary/images/Tr-pi_0532.jpg,pituitary,3,4e40529acd13ce706ffe973191986ca9
+test/test/Pituitary/images/Tr-pi_0600.jpg,pituitary,3,f03d2b37633375245b84df4f0e0a7999
+test/test/Pituitary/images/Tr-pi_0818.jpg,pituitary,3,8b5fc172c1c3078f4e4225059116e480
+test/test/Pituitary/images/Tr-pi_0840.jpg,pituitary,3,6329b14a4e243021562c96e2757d67b3
+test/test/Pituitary/images/Tr-pi_0984.jpg,pituitary,3,beeed09efa63b5ba0dba313a8a770da7
+test/test/Pituitary/images/Tr-pi_1053.jpg,pituitary,3,3fce56aa035c634f41971ba6ecdbad1e
+test/test/Pituitary/images/Tr-pi_1091.jpg,pituitary,3,756b886693cd8e913d99156db8a34de4
+test/test/Pituitary/images/Tr-pi_1110.jpg,pituitary,3,f907ac4d23ba3ac193e87a7416c36508
+test/test/Pituitary/images/Tr-pi_1117.jpg,pituitary,3,dae956b8593298f240e2626abe856de9
+test/test/Pituitary/images/Tr-pi_1119.jpg,pituitary,3,4a747b7ffdf0ade0b5d70e52263e8962
+test/test/Pituitary/images/Tr-pi_1331.jpg,pituitary,3,1dddd394035c336b44877eb0caff1985
+test/test/Pituitary/images/Tr-pi_1416.jpg,pituitary,3,80c382f02b14db32f8e3aa884136b3cf
+test/test/Pituitary/images/Tr-pi_1430.jpg,pituitary,3,25edfde03bdf69db7654f1be885112da
+test/test/Pituitary/images/Tr-pi_1436.jpg,pituitary,3,c4b72424eacd1bd479fae33990d10898
+test/test/Pituitary/images/Tr-pi_1442.jpg,pituitary,3,32b06d83cab643e4cf1d4d0538be514c
+Train/Train/Glioma/images/brain_glioma_0003.jpg,glioma,0,59abce7ca2eb709969a31ab8e34e09f3
+Train/Train/Glioma/images/brain_glioma_0006.jpg,glioma,0,93821d5cc4fe8e7751836f21a59d057d
+Train/Train/Glioma/images/brain_glioma_0010.jpg,glioma,0,4f87c5e3acb333c5fa1c95fefa5f6ac7
+Train/Train/Glioma/images/brain_glioma_0011.jpg,glioma,0,d50c86ab55c5b872d1f67efdd4f5e157
+Train/Train/Glioma/images/brain_glioma_0016.jpg,glioma,0,87f242d758da5cfa54b4577a026a0a26
+Train/Train/Glioma/images/brain_glioma_0019.jpg,glioma,0,51b9fac9a06a19c14c51d46fd2003ac2
+Train/Train/Glioma/images/brain_glioma_0026.jpg,glioma,0,f17d936834be14f48cd90a2ddd0cfd45
+Train/Train/Glioma/images/brain_glioma_0038.jpg,glioma,0,53817e2b130ced59366b883896cf8f5b
+Train/Train/Glioma/images/brain_glioma_0059.jpg,glioma,0,87047c586c624b15810586b69ce90c51
+Train/Train/Glioma/images/brain_glioma_0062.jpg,glioma,0,ba54cfb1226411fc575ff556b4305476
+Train/Train/Glioma/images/brain_glioma_0066.jpg,glioma,0,1fd9cd9fe6ceee0828d6dedab1c92532
+Train/Train/Glioma/images/brain_glioma_0075.jpg,glioma,0,baeec2e0aa5e29d2419063a0ebf109d6
+Train/Train/Glioma/images/brain_glioma_0077.jpg,glioma,0,fb2f63a5211aeed603403ba491848ecd
+Train/Train/Glioma/images/brain_glioma_0089.jpg,glioma,0,e8968d71c5c0fe3360400c8d7b5775a0
+Train/Train/Glioma/images/brain_glioma_0097.jpg,glioma,0,ea9a505ab17a7fd1dc2eee4926d11e29
+Train/Train/Glioma/images/brain_glioma_0101.jpg,glioma,0,b147f1e98273bb91f2e778632412fa4d
+Train/Train/Glioma/images/brain_glioma_0107.jpg,glioma,0,4888d8a6822f61da73c0bb8c500839c4
+Train/Train/Glioma/images/brain_glioma_0115.jpg,glioma,0,b07ce85bd89eb48a885615c33581a769
+Train/Train/Glioma/images/brain_glioma_0118.jpg,glioma,0,3bd437efa9b34550d61603320efaee23
+Train/Train/Glioma/images/brain_glioma_0121.jpg,glioma,0,306e2b2bbd2a7b77a44599e0ae88f6ad
+Train/Train/Glioma/images/brain_glioma_0133.jpg,glioma,0,70fce882e773a312a3e70904a944b0be
+Train/Train/Glioma/images/brain_glioma_0135.jpg,glioma,0,fbcfc4a26097846248e7593c9252ee43
+Train/Train/Glioma/images/brain_glioma_0137.jpg,glioma,0,353eec60d5497c366bf53e8fcb072f95
+Train/Train/Glioma/images/brain_glioma_0141.jpg,glioma,0,b36ea423da0357814a33d8b9d03457dd
+Train/Train/Glioma/images/brain_glioma_0153.jpg,glioma,0,29abc63bf6fb437e65647c545aad8277
+Train/Train/Glioma/images/brain_glioma_0166.jpg,glioma,0,8871b3851f8ea64514817c285c395476
+Train/Train/Glioma/images/brain_glioma_0190.jpg,glioma,0,02da0e2bc41ef60991b56cfc25c4f95b
+Train/Train/Glioma/images/brain_glioma_0192.jpg,glioma,0,4ea26552002a6341376070a40bbcd9c9
+Train/Train/Glioma/images/brain_glioma_0203.jpg,glioma,0,36767b17779857b853394392a0f8788e
+Train/Train/Glioma/images/brain_glioma_0206.jpg,glioma,0,4681b39505c5ceee9008344ef42f8c47
+Train/Train/Glioma/images/brain_glioma_0208.jpg,glioma,0,c6ec34f690de350b782fe132cfcb8290
+Train/Train/Glioma/images/brain_glioma_0209.jpg,glioma,0,d404b2a2e6b48ea15f584d8a2a6c7a4f
+Train/Train/Glioma/images/brain_glioma_0230.jpg,glioma,0,ca0ea52315a8e03a6c04366cd8d9cd78
+Train/Train/Glioma/images/brain_glioma_0231.jpg,glioma,0,bd9463ba06c743d31b19125e9df2b063
+Train/Train/Glioma/images/brain_glioma_0238.jpg,glioma,0,41cd52286a8644d3c9f5acfcb8ebe8a9
+Train/Train/Glioma/images/brain_glioma_0243.jpg,glioma,0,d3cde16196a255c9effdabdd6c6cb382
+Train/Train/Glioma/images/brain_glioma_0246.jpg,glioma,0,b713a7c1ad2aa57b35d3efc993b5800a
+Train/Train/Glioma/images/brain_glioma_0249.jpg,glioma,0,215be6ac5b353b9152368e0ca96a9128
+Train/Train/Glioma/images/brain_glioma_0252.jpg,glioma,0,2de0e7f69763c515d2711485e6ec10a3
+Train/Train/Glioma/images/brain_glioma_0265.jpg,glioma,0,f4d194ec59301099d439785f5062b6f7
+Train/Train/Glioma/images/brain_glioma_0269.jpg,glioma,0,ddb50a5b6c5867ead55ad114d46278c6
+Train/Train/Glioma/images/brain_glioma_0271.jpg,glioma,0,28a7bf4230c2324b8d14e60380b58e27
+Train/Train/Glioma/images/brain_glioma_0274.jpg,glioma,0,57b41e857c879d833ccdb16485d6a92d
+Train/Train/Glioma/images/brain_glioma_0278.jpg,glioma,0,e3a834e297328ed8a22b6c1ab9cd18a2
+Train/Train/Glioma/images/brain_glioma_0291.jpg,glioma,0,7a671eddfe96f33af2ec9ac9aab25ac8
+Train/Train/Glioma/images/brain_glioma_0292.jpg,glioma,0,d78f7e59054e9ee1ca776ceaaf428b24
+Train/Train/Glioma/images/brain_glioma_0308.jpg,glioma,0,492e5071ca5b97c4eacc492955b717ec
+Train/Train/Glioma/images/brain_glioma_0311.jpg,glioma,0,ab8317de9b6093b94a10643a9626ec31
+Train/Train/Glioma/images/brain_glioma_0322.jpg,glioma,0,ba87e530a143586f4f69174fafa64bc8
+Train/Train/Glioma/images/brain_glioma_0326.jpg,glioma,0,77dbe87935bdf5788df570c5c3ac9b6f
+Train/Train/Glioma/images/brain_glioma_0340.jpg,glioma,0,d513594f5e2f65792f6b0f65c506c966
+Train/Train/Glioma/images/brain_glioma_0341.jpg,glioma,0,88ff4920aeabe3dfd439516a50f8d014
+Train/Train/Glioma/images/brain_glioma_0344.jpg,glioma,0,823bf07efcf1e5b4ee5d9091685f4f14
+Train/Train/Glioma/images/brain_glioma_0348.jpg,glioma,0,ba952ec0cbade22c8986e4cc3f244efa
+Train/Train/Glioma/images/brain_glioma_0361.jpg,glioma,0,cf5301608c11a3742d05aa904423d9a7
+Train/Train/Glioma/images/brain_glioma_0362.jpg,glioma,0,7cfde31c11bee522cd2b6f70cece3e4a
+Train/Train/Glioma/images/brain_glioma_0366.jpg,glioma,0,d7c9c83972f15516a3d3054cf9d2d0d0
+Train/Train/Glioma/images/brain_glioma_0373.jpg,glioma,0,eb8ef1032ae7945b119087813a6eb109
+Train/Train/Glioma/images/brain_glioma_0376.jpg,glioma,0,6b7e43564155dd881740b8eaf9f097ac
+Train/Train/Glioma/images/brain_glioma_0378.jpg,glioma,0,d43592cd34c6d7d030651b1d4b4cd1c7
+Train/Train/Glioma/images/brain_glioma_0397.jpg,glioma,0,088914f2c2d80b55e9c39a8e28d254a0
+Train/Train/Glioma/images/brain_glioma_0398.jpg,glioma,0,5ac04b54e7047f9b75e52e691cd4cc4f
+Train/Train/Glioma/images/brain_glioma_0399.jpg,glioma,0,0771adb5537f3ebcacb67ebd2fff879b
+Train/Train/Glioma/images/brain_glioma_0405.jpg,glioma,0,a1027c91120641d0b6cf32e7a4d641c6
+Train/Train/Glioma/images/brain_glioma_0411.jpg,glioma,0,e4e41b78ecfa162a5158d81b29655beb
+Train/Train/Glioma/images/brain_glioma_0413.jpg,glioma,0,4ee1438b30fcff491533fff1bd84cb0f
+Train/Train/Glioma/images/brain_glioma_0414.jpg,glioma,0,8e295a618198dcb9cd37aec4f6f9d7b8
+Train/Train/Glioma/images/brain_glioma_0424.jpg,glioma,0,456bd18cb0f1b136561a360656aa793a
+Train/Train/Glioma/images/brain_glioma_0432.jpg,glioma,0,362084aa3e18116122545b5919d02f42
+Train/Train/Glioma/images/brain_glioma_0443.jpg,glioma,0,21631091a93711a49a58ea3a4db33a02
+Train/Train/Glioma/images/brain_glioma_0448.jpg,glioma,0,ad6b5fbb64066407fa82f20f1b9a4f3b
+Train/Train/Glioma/images/brain_glioma_0454.jpg,glioma,0,8a2475ac79d69515c4d0d3bc60dc55fc
+Train/Train/Glioma/images/brain_glioma_0469.jpg,glioma,0,66e04322ba9704223114c273b29b43e7
+Train/Train/Glioma/images/brain_glioma_0490.jpg,glioma,0,f898ee2b8fa81c7dfdbc2886b9fe222b
+Train/Train/Glioma/images/brain_glioma_0496.jpg,glioma,0,1995add1799f5c4be42dde019819955e
+Train/Train/Glioma/images/brain_glioma_0498.jpg,glioma,0,f9a037eefc194f65e79500083acc624f
+Train/Train/Glioma/images/brain_glioma_0499.jpg,glioma,0,464e1700475f2cd601f117e78bf5071d
+Train/Train/Glioma/images/brain_glioma_0501.jpg,glioma,0,a7916f061938d2831d9b4617c5eeacd0
+Train/Train/Glioma/images/brain_glioma_0507.jpg,glioma,0,757c32773865b140bb89783730ff886f
+Train/Train/Glioma/images/brain_glioma_0509.jpg,glioma,0,3a628b86c73f51ccbed532dec47599be
+Train/Train/Glioma/images/brain_glioma_0514.jpg,glioma,0,807524aea297a0e75c733f55d9b6a58b
+Train/Train/Glioma/images/brain_glioma_0523.jpg,glioma,0,3407f573d1c7112df6bc83f00ef9f773
+Train/Train/Glioma/images/brain_glioma_0527.jpg,glioma,0,808c3c81a0052d2699633d76258e9d56
+Train/Train/Glioma/images/brain_glioma_0546.jpg,glioma,0,667c4848ee0863a761389ef135b14312
+Train/Train/Glioma/images/brain_glioma_0558.jpg,glioma,0,7c8acf3e40a95e1b5e6d216bd67db691
+Train/Train/Glioma/images/brain_glioma_0559.jpg,glioma,0,c1f00e2d604b7931ae689c275dd2a045
+Train/Train/Glioma/images/brain_glioma_0563.jpg,glioma,0,acd5c8bd1cded6238f50c73761458daf
+Train/Train/Glioma/images/brain_glioma_0564.jpg,glioma,0,429d2716dd48f07e7e1157bc5ec6ea09
+Train/Train/Glioma/images/brain_glioma_0573.jpg,glioma,0,8373cf96ba62aeb821b5512f80139d9b
+Train/Train/Glioma/images/brain_glioma_0574.jpg,glioma,0,41c320aea5bbc7300bba5aa04bf29218
+Train/Train/Glioma/images/brain_glioma_0577.jpg,glioma,0,73fe3363ac26403d55b129a5fc7e9ae2
+Train/Train/Glioma/images/brain_glioma_0583.jpg,glioma,0,a043e67452b515ffbcadab47bf03341f
+Train/Train/Glioma/images/brain_glioma_0588.jpg,glioma,0,1137f94936678ce58de34b44921aaffd
+Train/Train/Glioma/images/brain_glioma_0591.jpg,glioma,0,4376da7146d096cbd681665ca0c4c4a6
+Train/Train/Glioma/images/brain_glioma_0599.jpg,glioma,0,e9705eed55e1c6ecee28b36c2a27913b
+Train/Train/Glioma/images/brain_glioma_0603.jpg,glioma,0,bd0ffae5d9e4a061a072b9cda3b74b89
+Train/Train/Glioma/images/brain_glioma_0622.jpg,glioma,0,148e33fb6ebb72dbb256c8ca3f2cdc48
+Train/Train/Glioma/images/brain_glioma_0641.jpg,glioma,0,7f46581235965401e5c797e375018c00
+Train/Train/Glioma/images/brain_glioma_0645.jpg,glioma,0,af2b7c0557f520e351d5a996195c9205
+Train/Train/Glioma/images/brain_glioma_0654.jpg,glioma,0,d68af0966e20f5c22c098e507a7c190e
+Train/Train/Glioma/images/brain_glioma_0659.jpg,glioma,0,2f985965990d6084f9d5bc8bf6e1521f
+Train/Train/Glioma/images/brain_glioma_0666.jpg,glioma,0,2d01bce5b5578c255bceb1fe68ba9a86
+Train/Train/Glioma/images/brain_glioma_0670.jpg,glioma,0,b866295fe872b5d621e68a6a73660b40
+Train/Train/Glioma/images/brain_glioma_0689.jpg,glioma,0,724a163161e11f72a12f7d07fd2e321a
+Train/Train/Glioma/images/brain_glioma_0698.jpg,glioma,0,ec9863cf0015a76a5adc8a0a63f6a45d
+Train/Train/Glioma/images/brain_glioma_0700.jpg,glioma,0,74960ee4af64a937019feb01cd69ec69
+Train/Train/Glioma/images/brain_glioma_0703.jpg,glioma,0,a2b17b47f77017cad3815d8111edc299
+Train/Train/Glioma/images/brain_glioma_0705.jpg,glioma,0,53c5cb71985a1acce44f0cf0b9a3236b
+Train/Train/Glioma/images/brain_glioma_0710.jpg,glioma,0,63b2479f112113d201f1189521aae6e5
+Train/Train/Glioma/images/brain_glioma_0726.jpg,glioma,0,280fc1914a9ab7810cf25362de217f9e
+Train/Train/Glioma/images/brain_glioma_0727.jpg,glioma,0,da61e604d994553783448d474bdc2057
+Train/Train/Glioma/images/brain_glioma_0729.jpg,glioma,0,9c90bd8c0bb230226879725fe714d714
+Train/Train/Glioma/images/brain_glioma_0735.jpg,glioma,0,2f27b04d82efdfd1d8bbdf9ffffa7f46
+Train/Train/Glioma/images/brain_glioma_0755.jpg,glioma,0,4ef5db3057e9741eee194bbb9d52e197
+Train/Train/Glioma/images/brain_glioma_0757.jpg,glioma,0,1327cd3092095eb28642c468a5a9a3ea
+Train/Train/Glioma/images/brain_glioma_0769.jpg,glioma,0,10c366f9a7904ba3c7e7c43522a1b501
+Train/Train/Glioma/images/brain_glioma_0774.jpg,glioma,0,ff40f12ab09efb9b1ccd12c31f67c972
+Train/Train/Glioma/images/brain_glioma_0795.jpg,glioma,0,e9d3112aebf722f8b3a59ac3b04a7621
+Train/Train/Glioma/images/brain_glioma_0821.jpg,glioma,0,f02a3b9aab37578b30990859ed152f0f
+Train/Train/Glioma/images/brain_glioma_0828.jpg,glioma,0,64118f0e084d2351448e209e999ad3d0
+Train/Train/Glioma/images/brain_glioma_0829.jpg,glioma,0,8a92c67ed337a7e12e5b315e5befab4e
+Train/Train/Glioma/images/brain_glioma_0830.jpg,glioma,0,2fd3725c0d0d1c1f1d62a321403a7540
+Train/Train/Glioma/images/brain_glioma_0842.jpg,glioma,0,c8657d9ec156a5085c50e3d8a2ce3503
+Train/Train/Glioma/images/brain_glioma_0846.jpg,glioma,0,6a174e4eeef078971b82a12d6e4f266b
+Train/Train/Glioma/images/brain_glioma_0870.jpg,glioma,0,49e91e8ec13826b6ef3b32b66497ce1a
+Train/Train/Glioma/images/brain_glioma_0871.jpg,glioma,0,cb188e001c5b0749b35cf279338f0da0
+Train/Train/Glioma/images/brain_glioma_0883.jpg,glioma,0,4778c8ec475156bc68545a9f7cd6d19d
+Train/Train/Glioma/images/brain_glioma_0890.jpg,glioma,0,e7d20922aa5a89c7f3a1076c5d6d59e6
+Train/Train/Glioma/images/brain_glioma_0891.jpg,glioma,0,1475fbca1e556c6400fdbd1d6bf634e9
+Train/Train/Glioma/images/brain_glioma_0896.jpg,glioma,0,12ef0a08710eeaf2fa869522f7e60a36
+Train/Train/Glioma/images/brain_glioma_0901.jpg,glioma,0,bc9c0eb00528306b67985130d2cb8aa3
+Train/Train/Glioma/images/brain_glioma_0903.jpg,glioma,0,6f1c3616ed2a5acffdde8a11352d36b8
+Train/Train/Glioma/images/brain_glioma_0905.jpg,glioma,0,f396a52acce7a777bb257d8d3bfe3c94
+Train/Train/Glioma/images/brain_glioma_0906.jpg,glioma,0,7edf3dda6fda0d2674600e7452423fcd
+Train/Train/Glioma/images/brain_glioma_0920.jpg,glioma,0,8b1c701e82ad06d4e76ca179fddcfe37
+Train/Train/Glioma/images/brain_glioma_0926.jpg,glioma,0,029405adef4d35a02c1c84f26130da2c
+Train/Train/Glioma/images/brain_glioma_0934.jpg,glioma,0,94943e954960deb724a4aacc21265109
+Train/Train/Glioma/images/brain_glioma_0937.jpg,glioma,0,d3599fe5f39e54ecc56c3b8b80fef006
+Train/Train/Glioma/images/brain_glioma_0938.jpg,glioma,0,fdeb2f55e09a2e5543eb6e198f74b0f7
+Train/Train/Glioma/images/brain_glioma_0941.jpg,glioma,0,ce87d0e915c2216afbad9dc880f1648b
+Train/Train/Glioma/images/brain_glioma_0944.jpg,glioma,0,cbf4cd030c340488e070e1bc16689555
+Train/Train/Glioma/images/brain_glioma_0951.jpg,glioma,0,1517e0d58572050959af0fa8b679055c
+Train/Train/Glioma/images/brain_glioma_0952.jpg,glioma,0,3ed0f379ffcebad2e31cefdf63d7b3dd
+Train/Train/Glioma/images/brain_glioma_0954.jpg,glioma,0,f6a380eaf3c2a6552120ab14df98e850
+Train/Train/Glioma/images/brain_glioma_0967.jpg,glioma,0,8a734a17de831144cd6a6c2ced7241c7
+Train/Train/Glioma/images/brain_glioma_0970.jpg,glioma,0,b0d372c6ecddc256d7ad0a01d8592ea2
+Train/Train/Glioma/images/brain_glioma_1001.jpg,glioma,0,628845755ad4d0996230e02a2be81445
+Train/Train/Glioma/images/brain_glioma_1004.jpg,glioma,0,be5eeaeb06853d14d106fe24503b9301
+Train/Train/Glioma/images/brain_glioma_1016.jpg,glioma,0,d28e74f0564c1653e92d264759f88ef4
+Train/Train/Glioma/images/brain_glioma_1020.jpg,glioma,0,d0884d2c5d21d2d784d57479606937de
+Train/Train/Glioma/images/brain_glioma_1022.jpg,glioma,0,aaafc504c09b1866f54710fd46fb2d58
+Train/Train/Glioma/images/brain_glioma_1028.jpg,glioma,0,0f45ae0fc5d7b8f0f74a93be60405801
+Train/Train/Glioma/images/brain_glioma_1032.jpg,glioma,0,cbd79c1c9b0c56fb4f5a16d0b9cd60cf
+Train/Train/Glioma/images/brain_glioma_1042.jpg,glioma,0,ddcf6146cedf440037040d6b73d46ca4
+Train/Train/Glioma/images/brain_glioma_1043.jpg,glioma,0,4607bd6680b0abfcf0b6e1c377575951
+Train/Train/Glioma/images/brain_glioma_1045.jpg,glioma,0,048e6a84e2b73dadec16812c4e6b4646
+Train/Train/Glioma/images/brain_glioma_1048.jpg,glioma,0,7c4b370edeb4b3809df6ccfcb7a3f75f
+Train/Train/Glioma/images/brain_glioma_1060.jpg,glioma,0,5d1dd3c1c6c6f7136a60640707f27467
+Train/Train/Glioma/images/brain_glioma_1067.jpg,glioma,0,b24819ac78ad1adbb9ace7433afa0476
+Train/Train/Glioma/images/brain_glioma_1091.jpg,glioma,0,fc6a7dd5cae66cb325eff1a0486f15fc
+Train/Train/Glioma/images/brain_glioma_1095.jpg,glioma,0,d03af3dc225285434dbc3fe0000ad3a4
+Train/Train/Glioma/images/brain_glioma_1103.jpg,glioma,0,0bee9e4d45aa92226aaaaf570b3107c3
+Train/Train/Glioma/images/brain_glioma_1114.jpg,glioma,0,76b1dcf1d4625c25d52e5e27d52b3d62
+Train/Train/Glioma/images/brain_glioma_1119.jpg,glioma,0,7246d5269f6f451c539d939341d3e113
+Train/Train/Glioma/images/brain_glioma_1128.jpg,glioma,0,52cccb17ca0c2db4668390ec2229d246
+Train/Train/Glioma/images/brain_glioma_1138.jpg,glioma,0,b44cb50272892224912f6e7f8e2a4e41
+Train/Train/Glioma/images/brain_glioma_1143.jpg,glioma,0,ac82ccb167c0b3735ce630090997bd9c
+Train/Train/Glioma/images/brain_glioma_1156.jpg,glioma,0,17d8ae8792feb4b3de565b3e3875e40a
+Train/Train/Glioma/images/brain_glioma_1170.jpg,glioma,0,65fa134f86d4246d422578dd218f9120
+Train/Train/Glioma/images/brain_glioma_1176.jpg,glioma,0,f92c80ac9dfaa2c0932bcfe6f423735c
+Train/Train/Glioma/images/brain_glioma_1181.jpg,glioma,0,740bd9af7549d94843a9eb55d431f554
+Train/Train/Glioma/images/brain_glioma_1188.jpg,glioma,0,5d86d33d6747940ae099910d5b829e5a
+Train/Train/Glioma/images/brain_glioma_1190.jpg,glioma,0,0fd38d843ae1e7b98ad61fb1565df195
+Train/Train/Glioma/images/brain_glioma_1195.jpg,glioma,0,247a02631b285888651be7f62c943fda
+Train/Train/Glioma/images/brain_glioma_1200.jpg,glioma,0,4b0c377bcdb22556f0bf22fa8a680915
+Train/Train/Glioma/images/brain_glioma_1203.jpg,glioma,0,fc2b16c77f6c7f951eeb534df6621ea8
+Train/Train/Glioma/images/brain_glioma_1205.jpg,glioma,0,4f1b7f861123c1f32d2b7406d6c951c4
+Train/Train/Glioma/images/brain_glioma_1207.jpg,glioma,0,8d5c23d909d7843bc471b497e7201be7
+Train/Train/Glioma/images/brain_glioma_1211.jpg,glioma,0,4ae39f468eef3de0115974d85c27c04d
+Train/Train/Glioma/images/brain_glioma_1229.jpg,glioma,0,cd4213319a9b5330b620d0032d118fd6
+Train/Train/Glioma/images/brain_glioma_1230.jpg,glioma,0,2f67f506a497f545b2e87fc0869bcefa
+Train/Train/Glioma/images/brain_glioma_1234.jpg,glioma,0,da88b628b3db944cf4ceb54810d3b164
+Train/Train/Glioma/images/brain_glioma_1239.jpg,glioma,0,0a6ef45a07131a98bf473dd2b2ac63b4
+Train/Train/Glioma/images/brain_glioma_1241.jpg,glioma,0,06f336668b7cb1e540fa58a884fe9b4f
+Train/Train/Glioma/images/brain_glioma_1243.jpg,glioma,0,ff6f4a30f37dfdfaa83679efa10810bc
+Train/Train/Glioma/images/brain_glioma_1245.jpg,glioma,0,57ab6b6c0934e797999e3c031d568292
+Train/Train/Glioma/images/brain_glioma_1247.jpg,glioma,0,b5cea31ae7b6de4bd43256849c8c6143
+Train/Train/Glioma/images/brain_glioma_1260.jpg,glioma,0,d46c5ad9f51b751113a27d3976894a22
+Train/Train/Glioma/images/brain_glioma_1266.jpg,glioma,0,feef95d6832ae41110bf5696be240d92
+Train/Train/Glioma/images/brain_glioma_1276.jpg,glioma,0,aab260f8be822aec17d93b6fa8c892da
+Train/Train/Glioma/images/brain_glioma_1284.jpg,glioma,0,d7862c5a27eb1b32f0da6734b8dd7f17
+Train/Train/Glioma/images/brain_glioma_1285.jpg,glioma,0,7c95516acee028480d5bdf5cd3eee630
+Train/Train/Glioma/images/brain_glioma_1291.jpg,glioma,0,c984b2222d071113f86476aad9cb6538
+Train/Train/Glioma/images/brain_glioma_1292.jpg,glioma,0,bb09cb658ba7a548f4b3c608d45cb32f
+Train/Train/Glioma/images/brain_glioma_1309.jpg,glioma,0,e48c019a55e7470cd00941cddd6b1afa
+Train/Train/Glioma/images/brain_glioma_1310.jpg,glioma,0,e4063cd4a1a2e7b8a87f18fc25cee7b6
+Train/Train/Glioma/images/brain_glioma_1315.jpg,glioma,0,fe2cab882f3416bd390476908a680f91
+Train/Train/Glioma/images/brain_glioma_1340.jpg,glioma,0,45f592993ddac5741eb8b3abd5f7e7b8
+Train/Train/Glioma/images/brain_glioma_1345.jpg,glioma,0,f704a460d496265ded56f9bf9abb43b6
+Train/Train/Glioma/images/brain_glioma_1354.jpg,glioma,0,7c10ce0646a012d51f4117e68691f92a
+Train/Train/Glioma/images/brain_glioma_1368.jpg,glioma,0,0bbd1823ea543accba0972c1719ebf0e
+Train/Train/Glioma/images/brain_glioma_1369.jpg,glioma,0,1cf54f39d5c8104808525d07067fea59
+Train/Train/Glioma/images/brain_glioma_1371.jpg,glioma,0,d4d282c026005a10174b92fd3ffe244b
+Train/Train/Glioma/images/brain_glioma_1376.jpg,glioma,0,44901613b3ec6b0d9e4fcddfcf94976c
+Train/Train/Glioma/images/brain_glioma_1391.jpg,glioma,0,60cc904250afe1f3b2b506d25398d5f3
+Train/Train/Glioma/images/brain_glioma_1392.jpg,glioma,0,295e786b2d56dc84a1a13e14a516eed3
+Train/Train/Glioma/images/brain_glioma_1402.jpg,glioma,0,5a572fe66465f19f7329e5be1f67fa85
+Train/Train/Glioma/images/brain_glioma_1403.jpg,glioma,0,3dc62d5f063ae961cd66a1acd4b7c5c8
+Train/Train/Glioma/images/brain_glioma_1404.jpg,glioma,0,ecd79bfb64ac22d864c79d675bdba923
+Train/Train/Glioma/images/brain_glioma_1405.jpg,glioma,0,9646200f58261ad64fad76147d5acc3e
+Train/Train/Glioma/images/brain_glioma_1416.jpg,glioma,0,c0b27b9fc41f1128b2261445e903c8d9
+Train/Train/Glioma/images/brain_glioma_1417.jpg,glioma,0,11ec7e59ddc7f7b8eb218ab7780b2598
+Train/Train/Glioma/images/brain_glioma_1418.jpg,glioma,0,31a3757ea3885f35694465a62f21cf94
+Train/Train/Glioma/images/brain_glioma_1424.jpg,glioma,0,33fe2b749e5e1eea8486a15a889eeef3
+Train/Train/Glioma/images/brain_glioma_1425.jpg,glioma,0,6c7e718ed12dedad8db09c7e6c063764
+Train/Train/Glioma/images/brain_glioma_1431.jpg,glioma,0,89c49171d98efc51575cd25dd28a2048
+Train/Train/Glioma/images/brain_glioma_1446.jpg,glioma,0,8aa504ea92f4e02f938fcfdbdec8aa64
+Train/Train/Glioma/images/brain_glioma_1447.jpg,glioma,0,3d68e49eb8df40bdff6543a4de564390
+Train/Train/Glioma/images/brain_glioma_1449.jpg,glioma,0,c9e0391a0cae64fb849fb4585f08afef
+Train/Train/Glioma/images/brain_glioma_1455.jpg,glioma,0,d1bdaef5c3243d402e6a03397d735ae1
+Train/Train/Glioma/images/brain_glioma_1457.jpg,glioma,0,17c39401fb6303c46d2f5651e7d8d427
+Train/Train/Glioma/images/brain_glioma_1471.jpg,glioma,0,e53319c6dcac009569cb059168cf3dc3
+Train/Train/Glioma/images/brain_glioma_1480.jpg,glioma,0,96fe2526e625bda1a4004575f1e6607c
+Train/Train/Glioma/images/brain_glioma_1494.jpg,glioma,0,3fd5dad36e2f2a0b3c3037cb0b68683a
+Train/Train/Glioma/images/brain_glioma_1496.jpg,glioma,0,a2c3de05fc5bd4e37ce0581338789012
+Train/Train/Glioma/images/brain_glioma_1506.jpg,glioma,0,a18cc0bc1544110c3849c9509fd13522
+Train/Train/Glioma/images/brain_glioma_1510.jpg,glioma,0,a5d169a9f0ea07ecdd56647009938908
+Train/Train/Glioma/images/brain_glioma_1511.jpg,glioma,0,feb3ae78428e49f2b0a31751dd5f23a4
+Train/Train/Glioma/images/brain_glioma_1512.jpg,glioma,0,a19f915bd2a6362a0e040fcf28f593c6
+Train/Train/Glioma/images/brain_glioma_1526.jpg,glioma,0,6433044ed0002161431a16ff7577217e
+Train/Train/Glioma/images/brain_glioma_1531.jpg,glioma,0,ef784c07a734e8c7cecc0c7deaa5eeed
+Train/Train/Glioma/images/brain_glioma_1538.jpg,glioma,0,c5399fff0976acc373ca7af4f90ec22c
+Train/Train/Glioma/images/brain_glioma_1541.jpg,glioma,0,b4b2068409cfefb8ce521ad36e8d4537
+Train/Train/Glioma/images/brain_glioma_1550.jpg,glioma,0,2e842af9fb7fb5e9e26d8a5fca49c168
+Train/Train/Glioma/images/brain_glioma_1556.jpg,glioma,0,ff42a15153a6941f04d20acd7f8621a1
+Train/Train/Glioma/images/brain_glioma_1557.jpg,glioma,0,3749252116a3d6038aa98d8793f094b7
+Train/Train/Glioma/images/brain_glioma_1559.jpg,glioma,0,85246809e07d1e806b7235bf662b1af0
+Train/Train/Glioma/images/brain_glioma_1575.jpg,glioma,0,286cf5bd86b1f6c2cb1e0a38d3e0f2cf
+Train/Train/Glioma/images/brain_glioma_1576.jpg,glioma,0,0f85d83dfda18856bd1a6c4edc931a6e
+Train/Train/Glioma/images/brain_glioma_1581.jpg,glioma,0,1168d6874bab311b1b0d81edb086d15b
+Train/Train/Glioma/images/brain_glioma_1582.jpg,glioma,0,024345a0b51c19c5d7e0bfa27c85d9df
+Train/Train/Glioma/images/brain_glioma_1584.jpg,glioma,0,e1f4aa04d6439549abf41ae20d47b6fc
+Train/Train/Glioma/images/brain_glioma_1596.jpg,glioma,0,4b7da8399f93760834d5dde09689bbb0
+Train/Train/Glioma/images/brain_glioma_1599.jpg,glioma,0,08e68139f2d371127096763211c69639
+Train/Train/Glioma/images/brain_glioma_1610.jpg,glioma,0,c252c7b64e0541adefea888dac71fc77
+Train/Train/Glioma/images/brain_glioma_1630.jpg,glioma,0,cfc17e56e9b2b894605a504046b0312e
+Train/Train/Glioma/images/brain_glioma_1632.jpg,glioma,0,445681975a11309b016da2a50f6b4264
+Train/Train/Glioma/images/brain_glioma_1634.jpg,glioma,0,635cd840af7cee1cb4169e4bb59a3569
+Train/Train/Glioma/images/brain_glioma_1635.jpg,glioma,0,77689290030c06a11a80e214b775cf6b
+Train/Train/Glioma/images/brain_glioma_1636.jpg,glioma,0,a2e32f00f47833f84f3e8ee8eb320118
+Train/Train/Glioma/images/brain_glioma_1638.jpg,glioma,0,d97712492653f59f9d11e616351ff538
+Train/Train/Glioma/images/brain_glioma_1645.jpg,glioma,0,73091aa15c111d1cb48524cead029ec2
+Train/Train/Glioma/images/brain_glioma_1651.jpg,glioma,0,9aef928008014583c19b5f9a9a4985d3
+Train/Train/Glioma/images/brain_glioma_1659.jpg,glioma,0,0f6e24894b4c4ee393fb65dc7ec336fd
+Train/Train/Glioma/images/brain_glioma_1663.jpg,glioma,0,476e9109781d4c7fb26c013e2463d1c9
+Train/Train/Glioma/images/brain_glioma_1665.jpg,glioma,0,9b0743576edce4e9dd5342fabdb25aa2
+Train/Train/Glioma/images/brain_glioma_1672.jpg,glioma,0,e030c3308a5f24cb6323e294daf1e609
+Train/Train/Glioma/images/brain_glioma_1674.jpg,glioma,0,1e3b52e18d057d889d477f5f361d5c3b
+Train/Train/Glioma/images/brain_glioma_1680.jpg,glioma,0,cfe20d65a9fefeb05ed79293eeadfada
+Train/Train/Glioma/images/brain_glioma_1688.jpg,glioma,0,c939e20185fffd2ebfb06f024ad800a0
+Train/Train/Glioma/images/brain_glioma_1694.jpg,glioma,0,602ff93b87c7be0cb2181ebf35a7a708
+Train/Train/Glioma/images/brain_glioma_1697.jpg,glioma,0,dd596eacc60202de321ce3036561b903
+Train/Train/Glioma/images/brain_glioma_1705.jpg,glioma,0,7766fd3fe4ee8d100f357b3aa4ce0ce9
+Train/Train/Glioma/images/brain_glioma_1706.jpg,glioma,0,1f8c5149c6849c494b557d1d3e3bd93d
+Train/Train/Glioma/images/brain_glioma_1714.jpg,glioma,0,0a9aec02afd0ca2b8dfae0026a8904ae
+Train/Train/Glioma/images/brain_glioma_1719.jpg,glioma,0,41fb38fc594b5ff363075452404ab2c8
+Train/Train/Glioma/images/brain_glioma_1721.jpg,glioma,0,4cc45e53ff6d3440d2aeebfaef5e1af7
+Train/Train/Glioma/images/brain_glioma_1729.jpg,glioma,0,0019c15fbb7bfb010d031cf29ca03952
+Train/Train/Glioma/images/brain_glioma_1730.jpg,glioma,0,46e5dbdac56b13b8b652b106de27f619
+Train/Train/Glioma/images/brain_glioma_1731.jpg,glioma,0,3398501bf96e39aaf06d582194012113
+Train/Train/Glioma/images/brain_glioma_1733.jpg,glioma,0,97be246e22a9e0d2f4cdc941ef1fc329
+Train/Train/Glioma/images/brain_glioma_1734.jpg,glioma,0,3fbc1c6fa98a3b7c6c87112580cec95b
+Train/Train/Glioma/images/brain_glioma_1760.jpg,glioma,0,d33802d606c2f5c941418399a51c3ce7
+Train/Train/Glioma/images/brain_glioma_1763.jpg,glioma,0,2fed8fc21e049ae2425d565204352f94
+Train/Train/Glioma/images/brain_glioma_1769.jpg,glioma,0,f800a27f0ed295cab220e1c5d86ad41b
+Train/Train/Glioma/images/brain_glioma_1774.jpg,glioma,0,a611d9d5991636d93fffd2d7a2b2f14b
+Train/Train/Glioma/images/brain_glioma_1782.jpg,glioma,0,56ab0e578a68285fdb0991bc2aedba20
+Train/Train/Glioma/images/brain_glioma_1787.jpg,glioma,0,67673ffde64968561f5be40f51d447fd
+Train/Train/Glioma/images/brain_glioma_1796.jpg,glioma,0,ef13bd3328cd245ec2c60146d169d16b
+Train/Train/Glioma/images/brain_glioma_1798.jpg,glioma,0,e17be490cee3e2a15ad66e6bb0d5c679
+Train/Train/Glioma/images/brain_glioma_1825.jpg,glioma,0,3eb3f44dac094b8644c31c870843249b
+Train/Train/Glioma/images/brain_glioma_1834.jpg,glioma,0,7eb8de7af665f14923633a92e9d89b85
+Train/Train/Glioma/images/brain_glioma_1838.jpg,glioma,0,2507e84551a5971e5f3afd3b4dbdaef0
+Train/Train/Glioma/images/brain_glioma_1853.jpg,glioma,0,eb4bb91115c0b9ac4c40f0e72cd3b772
+Train/Train/Glioma/images/brain_glioma_1855.jpg,glioma,0,9b61e40669133040bd55f4e02aa2917c
+Train/Train/Glioma/images/brain_glioma_1863.jpg,glioma,0,c9549c787935e547d32980ec6ce43998
+Train/Train/Glioma/images/brain_glioma_1875.jpg,glioma,0,a91bfb1c9961b65bfd23cbb2df3c84d5
+Train/Train/Glioma/images/brain_glioma_1879.jpg,glioma,0,6cc1a454db04192292d742242969beea
+Train/Train/Glioma/images/brain_glioma_1885.jpg,glioma,0,c7c53a921ee72359669d4cabb9c80201
+Train/Train/Glioma/images/brain_glioma_1900.jpg,glioma,0,d5934f579898bfff57663bbb46ba0886
+Train/Train/Glioma/images/brain_glioma_1905.jpg,glioma,0,bf5c632e8b8245813c6eb3d059716f86
+Train/Train/Glioma/images/brain_glioma_1906.jpg,glioma,0,af949cfbba85ee3fed432ec804caed59
+Train/Train/Glioma/images/brain_glioma_1917.jpg,glioma,0,5edcd371e6de7fc2903cde83fd54006f
+Train/Train/Glioma/images/brain_glioma_1926.jpg,glioma,0,fd242493de4c337dda365ba794a68202
+Train/Train/Glioma/images/brain_glioma_1931.jpg,glioma,0,ba74c73f2e55b0baa8a1199ed3ae9b02
+Train/Train/Glioma/images/brain_glioma_1934.jpg,glioma,0,a0da9f482211f5f57b457e86e4104968
+Train/Train/Glioma/images/brain_glioma_1935.jpg,glioma,0,32868924d6a0a627a45f452c82f2c452
+Train/Train/Glioma/images/brain_glioma_1939.jpg,glioma,0,f471cf1f480adf090611a223ced5d133
+Train/Train/Glioma/images/brain_glioma_1940.jpg,glioma,0,39fb53b4bac2189c845c732f87204868
+Train/Train/Glioma/images/brain_glioma_1949.jpg,glioma,0,c0ed856f6d6f236697a88a0fd316c3e0
+Train/Train/Glioma/images/brain_glioma_1951.jpg,glioma,0,aa479dd001cf7fee0fe1a69c09f952ea
+Train/Train/Glioma/images/brain_glioma_1953.jpg,glioma,0,a651d6d7ae22a86e61c9728ed55418b3
+Train/Train/Glioma/images/brain_glioma_1954.jpg,glioma,0,1f572439206ff76ea264d8e4d09caaac
+Train/Train/Glioma/images/brain_glioma_1955.jpg,glioma,0,27bc0dfcf4a128f137bd0be2738a4128
+Train/Train/Glioma/images/brain_glioma_1960.jpg,glioma,0,f39a9ded5200365d91469be7dc10b602
+Train/Train/Glioma/images/brain_glioma_1961.jpg,glioma,0,49b3af5c680b2e4bce83da9679378244
+Train/Train/Glioma/images/brain_glioma_1973.jpg,glioma,0,15e3fec725b46ee61c2efd5b065cd687
+Train/Train/Glioma/images/brain_glioma_1979.jpg,glioma,0,350375499facd7c6d7a521d3f34522d6
+Train/Train/Glioma/images/brain_glioma_1980.jpg,glioma,0,ecedda40383e80798a0ba04e90f5800a
+Train/Train/Glioma/images/brain_glioma_1984.jpg,glioma,0,dce8a1d3fef3fa1dbebcf82eb6f1a52f
+Train/Train/Glioma/images/brain_glioma_2004.jpg,glioma,0,510c1f1cded81158d454b7f40c56d6dd
+Train/Train/Glioma/images/gg (119).jpg,glioma,0,613d0c80e40cd785df5bf55c099ae784
+Train/Train/Glioma/images/gg (12).jpg,glioma,0,44ae55cbbbdae253d3155e09c04e1b98
+Train/Train/Glioma/images/gg (121).jpg,glioma,0,b2b0013fbb7a1cb8987b659a470d6d7e
+Train/Train/Glioma/images/gg (126).jpg,glioma,0,298899fe10bce8a89a9722c0ec89b9c5
+Train/Train/Glioma/images/gg (155).jpg,glioma,0,41e3e4e7e3461d64752aacc6e198ba3f
+Train/Train/Glioma/images/gg (17).jpg,glioma,0,134e7ba888649aa97286ec45129f1da4
+Train/Train/Glioma/images/gg (176).jpg,glioma,0,40ee05f78f586139f9113a0fe5f6fce6
+Train/Train/Glioma/images/gg (18).jpg,glioma,0,b75af14185efb05b05f98ce524dc32f2
+Train/Train/Glioma/images/gg (195).jpg,glioma,0,f4cd0126fe8f324d15f135f81f5ff2ec
+Train/Train/Glioma/images/gg (210).jpg,glioma,0,d752643ab3521b6db2f56bd94833219f
+Train/Train/Glioma/images/gg (213).jpg,glioma,0,07a619069d444c84ae8a8432aaf0d35c
+Train/Train/Glioma/images/gg (217).jpg,glioma,0,be380d864947f45383202ad144fb0691
+Train/Train/Glioma/images/gg (240).jpg,glioma,0,98dfaef2f5d992254858343f568a5d37
+Train/Train/Glioma/images/gg (274).jpg,glioma,0,38ba67d2de7030565accaff8b0e466a9
+Train/Train/Glioma/images/gg (290).jpg,glioma,0,1bd9bcda3f4b7de065691b04a3447cec
+Train/Train/Glioma/images/gg (323).jpg,glioma,0,ec38a3abcb7aa20e6eb23a4d0b1b5cc5
+Train/Train/Glioma/images/gg (339).jpg,glioma,0,0812093a04016c4246f51bc3534a2ebd
+Train/Train/Glioma/images/gg (36).jpg,glioma,0,8788117e6373fe728ce419f659fb4d78
+Train/Train/Glioma/images/gg (366).jpg,glioma,0,4bceb9b3b03647b08c2ec854399de64a
+Train/Train/Glioma/images/gg (370).jpg,glioma,0,81b619f642d7c488b02d39b90c65e7c5
+Train/Train/Glioma/images/gg (376).jpg,glioma,0,f8d858405aa30b2f9ca80c35c6e753e0
+Train/Train/Glioma/images/gg (396).jpg,glioma,0,30b3c3cf17479966811dffc382791f86
+Train/Train/Glioma/images/gg (401).jpg,glioma,0,546ba7b05c4addd69802f121763969f4
+Train/Train/Glioma/images/gg (415).jpg,glioma,0,e15bbcb0d089b5cc126132370c9240f4
+Train/Train/Glioma/images/gg (416).jpg,glioma,0,f61b0d23ae22acdad0b49da79a9fde9c
+Train/Train/Glioma/images/gg (435).jpg,glioma,0,511f232c80832c5090f25e709c2bf394
+Train/Train/Glioma/images/gg (437).jpg,glioma,0,c89637945175415186a0365d129d4414
+Train/Train/Glioma/images/gg (440).jpg,glioma,0,f306d63f533131c801961168c99ea02d
+Train/Train/Glioma/images/gg (443).jpg,glioma,0,6e346a0fb37b085120143e28e644d6c0
+Train/Train/Glioma/images/gg (465).jpg,glioma,0,a587446d3014165e92dc6ff04b727ac1
+Train/Train/Glioma/images/gg (468).jpg,glioma,0,3cc58d926b7dc6b94a2e82ca5afe4f7a
+Train/Train/Glioma/images/gg (484).jpg,glioma,0,244ab63d9b25cd61543e196ec0527085
+Train/Train/Glioma/images/gg (485).jpg,glioma,0,9057105067b1188cea5cc673b1cc7612
+Train/Train/Glioma/images/gg (488).jpg,glioma,0,d128069c3610887a4af19a85b5357e4e
+Train/Train/Glioma/images/gg (509).jpg,glioma,0,3ac1469859534d7644a08a1d7113971a
+Train/Train/Glioma/images/gg (522).jpg,glioma,0,fafc54f455ffdd34a5ef167b10f4a953
+Train/Train/Glioma/images/gg (543).jpg,glioma,0,7bda0b8c20f9a3b6be3b08e1198c012d
+Train/Train/Glioma/images/gg (570).jpg,glioma,0,eadffa3e04f3e4c658fdd1d72c9dd1f5
+Train/Train/Glioma/images/gg (586).jpg,glioma,0,7a370efec7e8892da5d0c2be9a149ad1
+Train/Train/Glioma/images/gg (596).jpg,glioma,0,807f61382121e1fcb33f6fc0675fa3f0
+Train/Train/Glioma/images/gg (60).jpg,glioma,0,636c26e499f379b837bbc4a5858e9f1f
+Train/Train/Glioma/images/gg (612).jpg,glioma,0,1bf3741b13da10c0a635dcc6c78d9efa
+Train/Train/Glioma/images/gg (619).jpg,glioma,0,d71d65a2ad3d0eec033942b43b4d494c
+Train/Train/Glioma/images/gg (621).jpg,glioma,0,3432e0cc708f246b808726d53e7e7c0a
+Train/Train/Glioma/images/gg (624).jpg,glioma,0,c15a084da48d1cb0174d8a1d5279a315
+Train/Train/Glioma/images/gg (625).jpg,glioma,0,24578a4a1b37e9ea9927c422c6bb3273
+Train/Train/Glioma/images/gg (633).jpg,glioma,0,f0682439d8e1330def2f327a7d81795a
+Train/Train/Glioma/images/gg (634).jpg,glioma,0,e2d5fcf92383c9f39f6a37bae03bc6af
+Train/Train/Glioma/images/gg (635).jpg,glioma,0,81740747435c325df7e5506e04abcb5f
+Train/Train/Glioma/images/gg (64).jpg,glioma,0,5774cc315d982cd98931fb14f70bd539
+Train/Train/Glioma/images/gg (653).jpg,glioma,0,5010cccfc40358013c4605bb99bd2d00
+Train/Train/Glioma/images/gg (654).jpg,glioma,0,c30b780632c07bc26e396164f5b188f6
+Train/Train/Glioma/images/gg (663).jpg,glioma,0,0f92615af0d4ad2ce5bc73cbebd3c6da
+Train/Train/Glioma/images/gg (668).jpg,glioma,0,a8d0cd32213885918dd3dfab5c0bab6b
+Train/Train/Glioma/images/gg (67).jpg,glioma,0,8c0eed3a864afa2b87e9281814ae15f5
+Train/Train/Glioma/images/gg (671).jpg,glioma,0,4dcabe886f99ea03f42b10066b9f3503
+Train/Train/Glioma/images/gg (682).jpg,glioma,0,8f76f6de87248914de65d2875c0db38d
+Train/Train/Glioma/images/gg (700).jpg,glioma,0,c55f36317b53547a4b2597c5ff3e0d8a
+Train/Train/Glioma/images/gg (703).jpg,glioma,0,91695480c4bc3f3358ba1b31574aad8a
+Train/Train/Glioma/images/gg (706).jpg,glioma,0,fbb86336b528d5186f8b752d9a1c89ca
+Train/Train/Glioma/images/gg (71).jpg,glioma,0,064a34fab128d906b62a6405955fdce7
+Train/Train/Glioma/images/gg (718).jpg,glioma,0,a7b00541b31b4817dd44da65aaea7ea3
+Train/Train/Glioma/images/gg (724).jpg,glioma,0,a926245325befe1eb61552593b76128e
+Train/Train/Glioma/images/gg (726).jpg,glioma,0,83d3f45ce3aa66793159fe843428cfdb
+Train/Train/Glioma/images/gg (727).jpg,glioma,0,a2d1c8de1b6ac81cefc36d18585ebcb8
+Train/Train/Glioma/images/gg (74).jpg,glioma,0,922baa6cfef2eea3ef48e270159fbee2
+Train/Train/Glioma/images/gg (748).jpg,glioma,0,4edd3133490c10fe2466825425dbd706
+Train/Train/Glioma/images/gg (757).jpg,glioma,0,47902ab25d44391609029141ee3a60a6
+Train/Train/Glioma/images/gg (76).jpg,glioma,0,eb59f4843eaf7444da63e94fb4103e9b
+Train/Train/Glioma/images/gg (764).jpg,glioma,0,6dff7dfebc3da48b65a287808a2c49cc
+Train/Train/Glioma/images/gg (765).jpg,glioma,0,0969337be030bbb613d386591155ee28
+Train/Train/Glioma/images/gg (77).jpg,glioma,0,afa059d79c28cda97262f4a184ebc20b
+Train/Train/Glioma/images/gg (776).jpg,glioma,0,51e080f025a4adde914274471abb2aff
+Train/Train/Glioma/images/gg (777).jpg,glioma,0,6d117186a36d34063ec5a726e44af98d
+Train/Train/Glioma/images/gg (778).jpg,glioma,0,d0f25b6b8b859104c76f0c9e033d8282
+Train/Train/Glioma/images/gg (779).jpg,glioma,0,2e69abebd1a487bd8bdebb80191dcb51
+Train/Train/Glioma/images/gg (785).jpg,glioma,0,a929043ea0e9910490c5961ba757e232
+Train/Train/Glioma/images/gg (795).jpg,glioma,0,37d009d8e3169dda4c9d047e32515de1
+Train/Train/Glioma/images/gg (8).jpg,glioma,0,75d0d7051448fccd2ead81feed136e0b
+Train/Train/Glioma/images/gg (80).jpg,glioma,0,d768df63acd70f0e586afa0386e674a6
+Train/Train/Glioma/images/gg (801).jpg,glioma,0,84fff2d40c12d0d51cff424b27040f7b
+Train/Train/Glioma/images/gg (809).jpg,glioma,0,41b3081e212f1982f6d1ae35447fca9c
+Train/Train/Glioma/images/gg (815).jpg,glioma,0,5b4b23d3e93716622adb5dd8bdaa479c
+Train/Train/Glioma/images/gg (819).jpg,glioma,0,def7744140230bbc93f6fb3b713bba5f
+Train/Train/Glioma/images/gg (83).jpg,glioma,0,c7286161ab4d3224a45383e0edac715a
+Train/Train/Glioma/images/Te-gl_0177.jpg,glioma,0,47e52a9116b0d56b65411ac631c002c0
+Train/Train/Glioma/images/Te-gl_0184.jpg,glioma,0,87997437a47a13da53e2fba43c116eea
+Train/Train/Glioma/images/Te-gl_0235.jpg,glioma,0,6cfcf1e3a67caf5dcf1a9f1e5ce8bcec
+Train/Train/Glioma/images/Te-gl_0250.jpg,glioma,0,1c8eb3d78daaa877c08200bcceb5597f
+Train/Train/Glioma/images/Te-gl_0259.jpg,glioma,0,1f487b8f08ecb387c487cbf6ce19d389
+Train/Train/Glioma/images/Te-gl_0284.jpg,glioma,0,6eeb9e536fa16f8f0986b05411fc8966
+Train/Train/Glioma/images/Te-gl_0293.jpg,glioma,0,1027dde589ba789793545c9fb955c315
+Train/Train/Glioma/images/Tr-gl_0129.jpg,glioma,0,786f5cc8af001a818bfe743227662b81
+Train/Train/Glioma/images/Tr-gl_0170.jpg,glioma,0,7090c46484cde24e5029bde13e3efbb6
+Train/Train/Glioma/images/Tr-gl_0200.jpg,glioma,0,83ee3739cf0f6559983df2cc258fbae1
+Train/Train/Glioma/images/Tr-gl_0201.jpg,glioma,0,e469f7ee965c3e63063c87c5a1611ef8
+Train/Train/Glioma/images/Tr-gl_0368.jpg,glioma,0,28b3a5c367e93ba9e80b2faf773f2f41
+Train/Train/Glioma/images/Tr-gl_0428.jpg,glioma,0,30098901b369f6eac1f2648d416e3f19
+Train/Train/Glioma/images/Tr-gl_0485.jpg,glioma,0,6b9bc0fd81bf6ab44f37867aad96ec1d
+Train/Train/Glioma/images/Tr-gl_0486.jpg,glioma,0,903ca7ce94f5a2e8f4ad116f209863fa
+Train/Train/Glioma/images/Tr-gl_0487.jpg,glioma,0,0c4bc7c0227b9b1aaca456ea7ef16772
+Train/Train/Glioma/images/Tr-gl_0500.jpg,glioma,0,9fdde3bbecc79cd1c55d9473a96c6308
+Train/Train/Glioma/images/Tr-gl_0501.jpg,glioma,0,0d4deb8ecc54c7c811a835bce899140d
+Train/Train/Glioma/images/Tr-gl_0542.jpg,glioma,0,750200138eb8490262397857e3291fa3
+Train/Train/Glioma/images/Tr-gl_0591.jpg,glioma,0,f704d56c2edc3439d5eddee7e3b080cb
+Train/Train/Glioma/images/Tr-gl_0593.jpg,glioma,0,bb6a0675cadbf4dd6b1af609b85f097a
+Train/Train/Glioma/images/Tr-gl_0615.jpg,glioma,0,c68bd36a49ec513f06b6eb9ab2ea875d
+Train/Train/Glioma/images/Tr-gl_0619.jpg,glioma,0,6f9ca5af68945c2690996119adfa32d1
+Train/Train/Glioma/images/Tr-gl_0623.jpg,glioma,0,27b9289f930ee009fdfd0fae2ab7412a
+Train/Train/Glioma/images/Tr-gl_0643.jpg,glioma,0,0a95cdaf8fea811b575359b57c6588f2
+Train/Train/Glioma/images/Tr-gl_0676.jpg,glioma,0,37d539307ff1d8c64ecc8865fdfabf8f
+Train/Train/Glioma/images/Tr-gl_0793.jpg,glioma,0,ed1f548e8f149d4aaf365e6871a1cd19
+Train/Train/Glioma/images/Tr-gl_0810.jpg,glioma,0,cafedb198a3139e018f9095153cb70d0
+Train/Train/Glioma/images/Tr-gl_0823.jpg,glioma,0,bce53b2bfee388abf2ea58d70d1e1ace
+Train/Train/Glioma/images/Tr-gl_0863.jpg,glioma,0,fcfe18379e3bb34a26cfc667bf60bb6a
+Train/Train/Glioma/images/Tr-gl_0864.jpg,glioma,0,55244c967c30e1a15a672ea0dde0b26d
+Train/Train/Glioma/images/Tr-gl_0917.jpg,glioma,0,3d9dc7c1a1d24e0d278b1346f31a1c0d
+Train/Train/Glioma/images/Tr-gl_0944.jpg,glioma,0,bb851716cea976e438a0dc8936ed5557
+Train/Train/Glioma/images/Tr-gl_0946.jpg,glioma,0,1991dc3045bf999de88c5eaf2388f731
+Train/Train/Glioma/images/Tr-gl_0962.jpg,glioma,0,bee359ea4d6e7bfb72cf1e24307c3f6b
+Train/Train/Glioma/images/Tr-gl_0965.jpg,glioma,0,0285e982c40248a99280748bc1c99ab5
+Train/Train/Glioma/images/Tr-gl_0970.jpg,glioma,0,8e97f16b088be045a1961b323d6d9132
+Train/Train/Glioma/images/Tr-gl_0976.jpg,glioma,0,66d0f5cdef4d2b26da69f679f88e8569
+Train/Train/Glioma/images/Tr-gl_0999.jpg,glioma,0,19330ae2b64457dc8eab1e01e8ed56db
+Train/Train/Glioma/images/Tr-gl_1007.jpg,glioma,0,e4c342966c6c3bc6ae1ef8d36e869882
+Train/Train/Glioma/images/Tr-gl_1019.jpg,glioma,0,9790913f6fad6eb81c007eca925b8fba
+Train/Train/Glioma/images/Tr-gl_1040.jpg,glioma,0,d9bd436d416ec3197eaf52e28113db19
+Train/Train/Glioma/images/Tr-gl_1041.jpg,glioma,0,8cf91e71e39d017746a0ab926ee276c4
+Train/Train/Glioma/images/Tr-gl_1061.jpg,glioma,0,bd8e4bf13a4055762827fa8401fcd7e5
+Train/Train/Glioma/images/Tr-gl_1096.jpg,glioma,0,c59a51180d4313aa20ea04063c08abe9
+Train/Train/Glioma/images/Tr-gl_1097.jpg,glioma,0,ad51ed0dd64869f8176032acf89aa587
+Train/Train/Glioma/images/Tr-gl_1120.jpg,glioma,0,3d1051c4429fcb8cd0e70b5c31f169ca
+Train/Train/Glioma/images/Tr-gl_1133.jpg,glioma,0,34c75e70dfce1261ed38730c73a58d17
+Train/Train/Glioma/images/Tr-gl_1135.jpg,glioma,0,8788e912668ea5bf3ee090780479190c
+Train/Train/Glioma/images/Tr-gl_1136.jpg,glioma,0,77fe9647a1d0f8eb9a87ec78f8916312
+Train/Train/Glioma/images/Tr-gl_1140.jpg,glioma,0,ee9fc86baae4b272ef1b2bb4f4c739b3
+Train/Train/Glioma/images/Tr-gl_1155.jpg,glioma,0,53d01e530faa0807d05d74ef37ee391c
+Train/Train/Glioma/images/Tr-gl_1161.jpg,glioma,0,6d5f60d8603024d508baacc864dea41a
+Train/Train/Glioma/images/Tr-gl_1186.jpg,glioma,0,27c25034437bb37d4ebbf9b47ea23e1a
+Train/Train/Glioma/images/Tr-gl_1197.jpg,glioma,0,8877bc54e2d170b015cdfdc115531931
+Train/Train/Glioma/images/Tr-gl_1247.jpg,glioma,0,3e9c13b57c7935a4c786494f94c84b1f
+Train/Train/Glioma/images/Tr-gl_1279.jpg,glioma,0,02f595c9a0613273773fcb167a17e5df
+Train/Train/Meningioma/images/brain_menin_0005.jpg,meningioma,1,5ce936e3f9a979e3ed9240e36840dba0
+Train/Train/Meningioma/images/brain_menin_0015.jpg,meningioma,1,6c23ef4fa48c61b82a846aa14ec877e8
+Train/Train/Meningioma/images/brain_menin_0026.jpg,meningioma,1,6d5ef8a12ffd769055e218539b470ca0
+Train/Train/Meningioma/images/brain_menin_0033.jpg,meningioma,1,e77c8d2f3f010758fa7525bac93b555f
+Train/Train/Meningioma/images/brain_menin_0036.jpg,meningioma,1,5a8a169f7e76867ab2879862b5f19cae
+Train/Train/Meningioma/images/brain_menin_0038.jpg,meningioma,1,1762c99308b8e2830368a766cc7e78a6
+Train/Train/Meningioma/images/brain_menin_0044.jpg,meningioma,1,0c6b4776e33a0a95f61aa66749ee5dcf
+Train/Train/Meningioma/images/brain_menin_0061.jpg,meningioma,1,ccee37f7af19289081d9aa27a7908545
+Train/Train/Meningioma/images/brain_menin_0065.jpg,meningioma,1,8f6311e6c3715ca493548984ce865342
+Train/Train/Meningioma/images/brain_menin_0068.jpg,meningioma,1,8de9401aa33f962c1debd19f659b94a3
+Train/Train/Meningioma/images/brain_menin_0071.jpg,meningioma,1,826cdd5cdde52bc737916e52ce3d5e05
+Train/Train/Meningioma/images/brain_menin_0074.jpg,meningioma,1,5a35399af6624277d0e58194335cf7f4
+Train/Train/Meningioma/images/brain_menin_0075.jpg,meningioma,1,4c0e5c1721a961c2872499d70bf16f82
+Train/Train/Meningioma/images/brain_menin_0086.jpg,meningioma,1,ea5d5f075d7a6a705ea6d2b2bd118004
+Train/Train/Meningioma/images/brain_menin_0088.jpg,meningioma,1,5532a0305a79dd94c45860ad6e361db6
+Train/Train/Meningioma/images/brain_menin_0089.jpg,meningioma,1,0cbb622e150c8427d46b77762c610da7
+Train/Train/Meningioma/images/brain_menin_0098.jpg,meningioma,1,5ee2689d23998dc415fc00793633f9fa
+Train/Train/Meningioma/images/brain_menin_0108.jpg,meningioma,1,a0ad834d1d0e1047ba5ea3444a358fb6
+Train/Train/Meningioma/images/brain_menin_0118.jpg,meningioma,1,ff637c70899efe0ffd1f080720872a85
+Train/Train/Meningioma/images/brain_menin_0127.jpg,meningioma,1,d2074fcdc3e98d80d68df536b174dcd3
+Train/Train/Meningioma/images/brain_menin_0130.jpg,meningioma,1,414294f3c11d9b1bce244915102b4e9d
+Train/Train/Meningioma/images/brain_menin_0140.jpg,meningioma,1,1f7100be0929fa18ab541fe794f0a287
+Train/Train/Meningioma/images/brain_menin_0141.jpg,meningioma,1,70bf08d732ed6042b12fd43d3858058b
+Train/Train/Meningioma/images/brain_menin_0145.jpg,meningioma,1,afacedf9bccdfff5c7a8ffff64a4843e
+Train/Train/Meningioma/images/brain_menin_0150.jpg,meningioma,1,105dd2181ac364650373646b11e0633a
+Train/Train/Meningioma/images/brain_menin_0156.jpg,meningioma,1,e0434e171ebfd4003853e202c675976d
+Train/Train/Meningioma/images/brain_menin_0163.jpg,meningioma,1,9b651742bf6038a697b6a34096a79c18
+Train/Train/Meningioma/images/brain_menin_0179.jpg,meningioma,1,32e0927aa04e3a52bd9bf064888c5ddd
+Train/Train/Meningioma/images/brain_menin_0186.jpg,meningioma,1,d3a77c25a798e5490b9ae6c05f480d60
+Train/Train/Meningioma/images/brain_menin_0188.jpg,meningioma,1,d86ea8933d58bb9081eb67af56b1986f
+Train/Train/Meningioma/images/brain_menin_0204.jpg,meningioma,1,79b366fc4c7dde5cb57f63a1bc88a9aa
+Train/Train/Meningioma/images/brain_menin_0231.jpg,meningioma,1,efcd51fc4c0665d0af05fab07c5aaee2
+Train/Train/Meningioma/images/brain_menin_0235.jpg,meningioma,1,2ef7d478228c1ec536437143cc940da9
+Train/Train/Meningioma/images/brain_menin_0248.jpg,meningioma,1,96eef9358a0bbb3fdfcae0fd6f20b540
+Train/Train/Meningioma/images/brain_menin_0256.jpg,meningioma,1,fb6a6ef8d3a9ea55a2fa4f65cb171f71
+Train/Train/Meningioma/images/brain_menin_0260.jpg,meningioma,1,5b5456c6a2d071c70e91ce913fdb3134
+Train/Train/Meningioma/images/brain_menin_0263.jpg,meningioma,1,5ef96ca4638a7107d0bdbf2ba5a479ca
+Train/Train/Meningioma/images/brain_menin_0271.jpg,meningioma,1,ed5f914c8d36b2eb95848909b0bdedfc
+Train/Train/Meningioma/images/brain_menin_0280.jpg,meningioma,1,bd32b95bf885a7a314934ce5c08f2416
+Train/Train/Meningioma/images/brain_menin_0301.jpg,meningioma,1,979bf53a1ce9fab0fd9d9e49d03a1ec9
+Train/Train/Meningioma/images/brain_menin_0307.jpg,meningioma,1,44b1269d82eb55c3e7e18874704644ed
+Train/Train/Meningioma/images/brain_menin_0316.jpg,meningioma,1,d2e6b7a8b80b2f293c3129aaa7aeb284
+Train/Train/Meningioma/images/brain_menin_0323.jpg,meningioma,1,658d133a7147f6fb3098936256327cef
+Train/Train/Meningioma/images/brain_menin_0324.jpg,meningioma,1,b06586853014ea5256c86b644d1bafd3
+Train/Train/Meningioma/images/brain_menin_0325.jpg,meningioma,1,684cf47062c1f3948218202f65ed9d9d
+Train/Train/Meningioma/images/brain_menin_0330.jpg,meningioma,1,e6366e80022a0c1c65d82a53ad915126
+Train/Train/Meningioma/images/brain_menin_0335.jpg,meningioma,1,d9be650c1225ac00c2d95127c167e1e5
+Train/Train/Meningioma/images/brain_menin_0344.jpg,meningioma,1,87a4a9a24a44813b0ebe1cd3a5aa0934
+Train/Train/Meningioma/images/brain_menin_0349.jpg,meningioma,1,c7505a527932a742222974a386a3b6b2
+Train/Train/Meningioma/images/brain_menin_0366.jpg,meningioma,1,2f307e32573ca29063c18fd225444fa4
+Train/Train/Meningioma/images/brain_menin_0368.jpg,meningioma,1,8bd358af95538589c449ed7e64c2db28
+Train/Train/Meningioma/images/brain_menin_0393.jpg,meningioma,1,1844dbf5cd216d96f252fc7fee908bde
+Train/Train/Meningioma/images/brain_menin_0396.jpg,meningioma,1,eafad7fdd96c7db740d1b8482054c5c3
+Train/Train/Meningioma/images/brain_menin_0406.jpg,meningioma,1,387ade2bfe615c90ba4761bdf1ade2d4
+Train/Train/Meningioma/images/brain_menin_0425.jpg,meningioma,1,cc4c4a40bd1fc6783766ab92bbc6840d
+Train/Train/Meningioma/images/brain_menin_0434.jpg,meningioma,1,821c57b83d36d8b1a1e8cbd0587acd92
+Train/Train/Meningioma/images/brain_menin_0452.jpg,meningioma,1,0e35761d4f3ea6eb474b2716d620ead1
+Train/Train/Meningioma/images/brain_menin_0454.jpg,meningioma,1,8c27a4caaf4ac63775770885f5bc768e
+Train/Train/Meningioma/images/brain_menin_0455.jpg,meningioma,1,85c065df8cd67f1bd534f618c615f663
+Train/Train/Meningioma/images/brain_menin_0457.jpg,meningioma,1,be9a3bda21cae919a090784df8e266e0
+Train/Train/Meningioma/images/brain_menin_0467.jpg,meningioma,1,318593b4cadcd877f3b01f3e880a533e
+Train/Train/Meningioma/images/brain_menin_0468.jpg,meningioma,1,2614ac86b968a815aab7d99542f9cde0
+Train/Train/Meningioma/images/brain_menin_0477.jpg,meningioma,1,4020904a167e8ab0f0f9347a3936e9b4
+Train/Train/Meningioma/images/brain_menin_0488.jpg,meningioma,1,0f397e5e7fc0932586e5d689a8918fda
+Train/Train/Meningioma/images/brain_menin_0492.jpg,meningioma,1,3403a3b8a5d42e2ee0c8273beae6b63b
+Train/Train/Meningioma/images/brain_menin_0505.jpg,meningioma,1,df1e9761827ef068647d1b0039956e86
+Train/Train/Meningioma/images/brain_menin_0522.jpg,meningioma,1,9a1c1f2a77269fb73e4ea232b35423e3
+Train/Train/Meningioma/images/brain_menin_0524.jpg,meningioma,1,704bf135e4734b8a2fde30aa41930c45
+Train/Train/Meningioma/images/brain_menin_0530.jpg,meningioma,1,07858d0512b3e06fb3740fd0c33f08e8
+Train/Train/Meningioma/images/brain_menin_0532.jpg,meningioma,1,730f68e2e9ca68dda26046639e65195c
+Train/Train/Meningioma/images/brain_menin_0534.jpg,meningioma,1,ce721489bde89f5c63a2fc42200c86dd
+Train/Train/Meningioma/images/brain_menin_0556.jpg,meningioma,1,818933b5fd6fa2c7cd0bc29a5dc95f51
+Train/Train/Meningioma/images/brain_menin_0558.jpg,meningioma,1,4b22f55862ff28d76699948fa5bde42c
+Train/Train/Meningioma/images/brain_menin_0559.jpg,meningioma,1,cc5a2f6030580077d16768e565f3e977
+Train/Train/Meningioma/images/brain_menin_0566.jpg,meningioma,1,1e9963e0e596190f0adb117090178dc7
+Train/Train/Meningioma/images/brain_menin_0568.jpg,meningioma,1,c524be74cb1251a7fb475cb4da10021c
+Train/Train/Meningioma/images/brain_menin_0569.jpg,meningioma,1,fcc9056ec40644968da71e44f291e042
+Train/Train/Meningioma/images/brain_menin_0577.jpg,meningioma,1,ac88d1aa2fbf52ea57bc2fb99d0cdbf7
+Train/Train/Meningioma/images/brain_menin_0588.jpg,meningioma,1,ac04a2bf1708f985cbecab1a77767e96
+Train/Train/Meningioma/images/brain_menin_0593.jpg,meningioma,1,3426de9f81099dd263c07fde29ccbb2a
+Train/Train/Meningioma/images/brain_menin_0599.jpg,meningioma,1,53a8e51f8676a6aca05fa9a247d33daf
+Train/Train/Meningioma/images/brain_menin_0613.jpg,meningioma,1,823580cbf3150a87a063c24240ef126d
+Train/Train/Meningioma/images/brain_menin_0666.jpg,meningioma,1,a889f54e88d3f2c4f77b7d31c44ff845
+Train/Train/Meningioma/images/brain_menin_0675.jpg,meningioma,1,b8f30190b517534e524137145a762c2e
+Train/Train/Meningioma/images/brain_menin_0691.jpg,meningioma,1,a6142fffb08ef4511c9016d828277e3a
+Train/Train/Meningioma/images/brain_menin_0694.jpg,meningioma,1,be461a4100c8383b55b1a1fb032a1e05
+Train/Train/Meningioma/images/brain_menin_0695.jpg,meningioma,1,66452375129f6319e741dbed0b24adff
+Train/Train/Meningioma/images/brain_menin_0713.jpg,meningioma,1,3438ab94dcb1edaa120bc693f5dd6be6
+Train/Train/Meningioma/images/brain_menin_0717.jpg,meningioma,1,cf3033ed367732f09989c58c4e3b4eea
+Train/Train/Meningioma/images/brain_menin_0723.jpg,meningioma,1,88e96e9811156da71b325308f1bd59bd
+Train/Train/Meningioma/images/brain_menin_0724.jpg,meningioma,1,e6c86fe49a0a9384c8fcba9c62b7a927
+Train/Train/Meningioma/images/brain_menin_0737.jpg,meningioma,1,eee041ee36db1c5e5aeac03b455f5485
+Train/Train/Meningioma/images/brain_menin_0743.jpg,meningioma,1,58f81aea911b245c618ffd65d9225b9b
+Train/Train/Meningioma/images/brain_menin_0745.jpg,meningioma,1,89ed378345aefe63797cc2eb9f94dcd3
+Train/Train/Meningioma/images/brain_menin_0746.jpg,meningioma,1,e0f3271350e518196cefd5298357635b
+Train/Train/Meningioma/images/brain_menin_0747.jpg,meningioma,1,b07003a170b64a9a4e46d62cff24d428
+Train/Train/Meningioma/images/brain_menin_0757.jpg,meningioma,1,849ad8d653ab40c4b5e0c70957ca3010
+Train/Train/Meningioma/images/brain_menin_0761.jpg,meningioma,1,7187bc7d53e545df9b27252b31bce264
+Train/Train/Meningioma/images/brain_menin_0762.jpg,meningioma,1,1e92566f5db76b4177207cae90eaa70d
+Train/Train/Meningioma/images/brain_menin_0764.jpg,meningioma,1,ca1ff0449bff328dcf9b22bae2b18fb1
+Train/Train/Meningioma/images/brain_menin_0780.jpg,meningioma,1,24270e62fc3577beafe37543126ba764
+Train/Train/Meningioma/images/brain_menin_0783.jpg,meningioma,1,daa48451b46e45762afc000035edda3e
+Train/Train/Meningioma/images/brain_menin_0786.jpg,meningioma,1,861a2e09b4f245b916f8cbc4f1bb5cae
+Train/Train/Meningioma/images/brain_menin_0802.jpg,meningioma,1,861473c88fc2576511fc6c5b8580b2e3
+Train/Train/Meningioma/images/brain_menin_0809.jpg,meningioma,1,7c0fb948e2286f0e5171b28ba04bb97b
+Train/Train/Meningioma/images/brain_menin_0813.jpg,meningioma,1,6d27788189c97eeaf437df8ced053376
+Train/Train/Meningioma/images/brain_menin_0815.jpg,meningioma,1,767cdfef7e34837023141bc905925f07
+Train/Train/Meningioma/images/brain_menin_0820.jpg,meningioma,1,b1744000ada275135603c5ab50911f8f
+Train/Train/Meningioma/images/brain_menin_0832.jpg,meningioma,1,ce0ecc5cd893bb50331bdfa1e0ec3cb5
+Train/Train/Meningioma/images/brain_menin_0846.jpg,meningioma,1,d0f0fdc11f53595f0d202431fb5aa658
+Train/Train/Meningioma/images/brain_menin_0850.jpg,meningioma,1,7daa5af33d88e1ceff1d0a5decc1f83c
+Train/Train/Meningioma/images/brain_menin_0853.jpg,meningioma,1,d1bdc099e58c97957f1a420b82ac4b41
+Train/Train/Meningioma/images/brain_menin_0861.jpg,meningioma,1,fec6a73533891b313ee9a73947f6bf35
+Train/Train/Meningioma/images/brain_menin_0863.jpg,meningioma,1,37eb7c0b91bf07ac6fddf8a0ac4906cf
+Train/Train/Meningioma/images/brain_menin_0867.jpg,meningioma,1,abda6ed9e01054d3ab81d93c0f4b09d6
+Train/Train/Meningioma/images/brain_menin_0873.jpg,meningioma,1,419b0b25bf1b81bc05981ecf4837cee5
+Train/Train/Meningioma/images/brain_menin_0877.jpg,meningioma,1,48f80934c64318901081120e78de2a5d
+Train/Train/Meningioma/images/brain_menin_0909.jpg,meningioma,1,1caa6c68c9e028d656073c4e3b05391f
+Train/Train/Meningioma/images/brain_menin_0925.jpg,meningioma,1,b0e1521d2c98e80701ad0795e343bdc8
+Train/Train/Meningioma/images/brain_menin_0927.jpg,meningioma,1,1667225a6e82917d71ecac98297f1b82
+Train/Train/Meningioma/images/brain_menin_0936.jpg,meningioma,1,f45f1a299e27aba5eb26bda505deaea8
+Train/Train/Meningioma/images/brain_menin_0946.jpg,meningioma,1,3da5e0f28c3ac6f1da721de775c2827f
+Train/Train/Meningioma/images/brain_menin_0962.jpg,meningioma,1,a264652a1902f75aaa39ec62ce3ca24c
+Train/Train/Meningioma/images/brain_menin_0963.jpg,meningioma,1,f67771ef9db9da79b462799879958fc5
+Train/Train/Meningioma/images/brain_menin_0976.jpg,meningioma,1,93b350e203b78183862a95656d154848
+Train/Train/Meningioma/images/brain_menin_0978.jpg,meningioma,1,f793494256e2b8d038d79e0c4d05edbd
+Train/Train/Meningioma/images/brain_menin_0980.jpg,meningioma,1,b05cf172c188644ebef6e7fb391cfc9a
+Train/Train/Meningioma/images/brain_menin_0981.jpg,meningioma,1,c17d7edd4093086dc2917d49ae832301
+Train/Train/Meningioma/images/brain_menin_0984.jpg,meningioma,1,547775af9e060afa5945be473a8d8b92
+Train/Train/Meningioma/images/brain_menin_0987.jpg,meningioma,1,0141781dd187b481691d5292bff5b4ee
+Train/Train/Meningioma/images/brain_menin_1001.jpg,meningioma,1,ead946b2060efd71ae78ded9c5d5293d
+Train/Train/Meningioma/images/brain_menin_1009.jpg,meningioma,1,90779e723aa864165f9b9f16a7b4ffbb
+Train/Train/Meningioma/images/brain_menin_1010.jpg,meningioma,1,498f80842af750566e96c62509166f47
+Train/Train/Meningioma/images/brain_menin_1014.jpg,meningioma,1,6a85ab4f082fca4cf17e80122151492e
+Train/Train/Meningioma/images/brain_menin_1015.jpg,meningioma,1,8da27635ccabcbc754536cfdacbe42d9
+Train/Train/Meningioma/images/brain_menin_1020.jpg,meningioma,1,f7481e16c4db989bdfb9a3febae77a14
+Train/Train/Meningioma/images/brain_menin_1021.jpg,meningioma,1,4b5ee7e1f6c26c8e625ada503e165755
+Train/Train/Meningioma/images/brain_menin_1038.jpg,meningioma,1,33a639e150715fed4e61d70fe4d37774
+Train/Train/Meningioma/images/brain_menin_1052.jpg,meningioma,1,3b1396c42173ad15ddeaf4fc414f9d99
+Train/Train/Meningioma/images/brain_menin_1053.jpg,meningioma,1,2f21fd85279a77c43695bc416788e2ee
+Train/Train/Meningioma/images/brain_menin_1059.jpg,meningioma,1,cbdf18b3b027e895ed15fe391278fdfb
+Train/Train/Meningioma/images/brain_menin_1090.jpg,meningioma,1,86f49c0ab7571b6d0295d079ac3bb8b0
+Train/Train/Meningioma/images/brain_menin_1101.jpg,meningioma,1,7da75e56c2caf3646d67b2b526ce0950
+Train/Train/Meningioma/images/brain_menin_1102.jpg,meningioma,1,b4bfb1dd4b5b198585c266aff043de23
+Train/Train/Meningioma/images/brain_menin_1110.jpg,meningioma,1,58f54d3d72392e051f9a813d43aaee20
+Train/Train/Meningioma/images/brain_menin_1111.jpg,meningioma,1,e843edd1962a154079d6ebb6cb27487c
+Train/Train/Meningioma/images/brain_menin_1112.jpg,meningioma,1,c7be3ad91aa9a7c1da17a7d01eba9cad
+Train/Train/Meningioma/images/brain_menin_1113.jpg,meningioma,1,7d0b32e03abd4b295a97c55a89f2a2bd
+Train/Train/Meningioma/images/brain_menin_1123.jpg,meningioma,1,93fb69e5c5d84770a455399f328402a0
+Train/Train/Meningioma/images/brain_menin_1125.jpg,meningioma,1,87d590b92bcc7ce8d7a6cd9bb27dcce6
+Train/Train/Meningioma/images/brain_menin_1131.jpg,meningioma,1,f85d213db329e6b3955711c9e2c5431b
+Train/Train/Meningioma/images/brain_menin_1133.jpg,meningioma,1,8812d4e15b60529223916b84a44660e3
+Train/Train/Meningioma/images/brain_menin_1167.jpg,meningioma,1,67df022fa1cfe3e13e2eecdd9083de96
+Train/Train/Meningioma/images/brain_menin_1170.jpg,meningioma,1,f4d4c8d0e22a52b03f26c3dc91d4a704
+Train/Train/Meningioma/images/brain_menin_1175.jpg,meningioma,1,c35c045c3ebf361d8f5c7149f29cec97
+Train/Train/Meningioma/images/brain_menin_1181.jpg,meningioma,1,c19ef19da410b12bec5b0c3803db481d
+Train/Train/Meningioma/images/brain_menin_1183.jpg,meningioma,1,5404acbaae9f9b591dab9e26e7106a18
+Train/Train/Meningioma/images/brain_menin_1187.jpg,meningioma,1,cc303dd8a59092971ba6805ad338da08
+Train/Train/Meningioma/images/brain_menin_1188.jpg,meningioma,1,79aba1ec56cfed6a4c795619ae3ae312
+Train/Train/Meningioma/images/brain_menin_1190.jpg,meningioma,1,13a201b94afbc5186f88e91cc94f58a9
+Train/Train/Meningioma/images/brain_menin_1199.jpg,meningioma,1,63d92b88633d9a73ba0be7ce9c8c95f9
+Train/Train/Meningioma/images/brain_menin_1205.jpg,meningioma,1,a88c22787e3050fe02d927bd330a69fe
+Train/Train/Meningioma/images/brain_menin_1215.jpg,meningioma,1,ba5c5e03a266d8974193e136dea62943
+Train/Train/Meningioma/images/brain_menin_1220.jpg,meningioma,1,64976164230fce5b690574b2b1668d61
+Train/Train/Meningioma/images/brain_menin_1221.jpg,meningioma,1,c3c3225d776a04e341b9e63a522b33b0
+Train/Train/Meningioma/images/brain_menin_1223.jpg,meningioma,1,8aec393063daa13e2f479d0185bf287c
+Train/Train/Meningioma/images/brain_menin_1230.jpg,meningioma,1,62ff740ca33bbcf25cf248ff81715108
+Train/Train/Meningioma/images/brain_menin_1237.jpg,meningioma,1,9cc41c5cf6b16921cb48b5459ea4ddb5
+Train/Train/Meningioma/images/brain_menin_1241.jpg,meningioma,1,eeb81ff6b50345cc27ef293a406bb11e
+Train/Train/Meningioma/images/brain_menin_1251.jpg,meningioma,1,ee8577184c5516a495c94a74c55ad720
+Train/Train/Meningioma/images/brain_menin_1252.jpg,meningioma,1,1a7a5552c10e83653bc9f7a96152f8f6
+Train/Train/Meningioma/images/brain_menin_1273.jpg,meningioma,1,21193f410f21103a6c2975753db0e737
+Train/Train/Meningioma/images/brain_menin_1275.jpg,meningioma,1,9f17eac5e742dca3ac25de8b9243a0c5
+Train/Train/Meningioma/images/brain_menin_1276.jpg,meningioma,1,9cf0413015c8e335bcd76bb2d8ee2cf0
+Train/Train/Meningioma/images/brain_menin_1277.jpg,meningioma,1,42f7255423c8aa656a2fed34e517af2f
+Train/Train/Meningioma/images/brain_menin_1287.jpg,meningioma,1,b8e016017f46697714237177294cc8a0
+Train/Train/Meningioma/images/brain_menin_1289.jpg,meningioma,1,139642fadef60eaa383df457a1614b72
+Train/Train/Meningioma/images/brain_menin_1291.jpg,meningioma,1,ce6bc7c3ea6c1317f6bffcd4e3555618
+Train/Train/Meningioma/images/brain_menin_1296.jpg,meningioma,1,e4087b5b9cd4b38c659ad2bb16125b6f
+Train/Train/Meningioma/images/brain_menin_1298.jpg,meningioma,1,94a71607af7ee1cc315635a95bb341bb
+Train/Train/Meningioma/images/brain_menin_1301.jpg,meningioma,1,1cb63ccf8a5b75404aad81947dc90762
+Train/Train/Meningioma/images/brain_menin_1303.jpg,meningioma,1,20912872402c7af1cd40624292bcb8f2
+Train/Train/Meningioma/images/brain_menin_1313.jpg,meningioma,1,ccd6df30b35f4e8c96cccb1c13e32ac5
+Train/Train/Meningioma/images/brain_menin_1316.jpg,meningioma,1,ad45e1b39dee4bf6c9ed3df798879c04
+Train/Train/Meningioma/images/brain_menin_1318.jpg,meningioma,1,eb331d61098994510e1fee852fb24b0a
+Train/Train/Meningioma/images/brain_menin_1321.jpg,meningioma,1,b951317a2554408fcc2bf1ca9b833b90
+Train/Train/Meningioma/images/brain_menin_1329.jpg,meningioma,1,eb1a38fb9c43a6c0be8cd804e7be031c
+Train/Train/Meningioma/images/brain_menin_1331.jpg,meningioma,1,91e73faa49f48b8e5fa8f99a50d4c58b
+Train/Train/Meningioma/images/brain_menin_1338.jpg,meningioma,1,9559e4065e14e529433e06898d768b2d
+Train/Train/Meningioma/images/brain_menin_1343.jpg,meningioma,1,668ff2607804e37eb14083318b177e65
+Train/Train/Meningioma/images/brain_menin_1349.jpg,meningioma,1,44c933b06a6e9090159eac2d316ff13a
+Train/Train/Meningioma/images/brain_menin_1356.jpg,meningioma,1,aa8335d7cfe1f29f8cddfd116420d79e
+Train/Train/Meningioma/images/brain_menin_1363.jpg,meningioma,1,975d715efde9f86b118ca11a66f2ba4c
+Train/Train/Meningioma/images/brain_menin_1364.jpg,meningioma,1,bda58bac218838f28b2c524d0206d89d
+Train/Train/Meningioma/images/brain_menin_1371.jpg,meningioma,1,f4d5bd74cd06de7926e8c8094bed3dae
+Train/Train/Meningioma/images/brain_menin_1380.jpg,meningioma,1,aa5c522eead5600967a9aed34f15cf46
+Train/Train/Meningioma/images/brain_menin_1384.jpg,meningioma,1,26525b7dc3adaa3f62f7ea673aa7b268
+Train/Train/Meningioma/images/brain_menin_1398.jpg,meningioma,1,dc225a86307a4f09d980f78ee43b8858
+Train/Train/Meningioma/images/brain_menin_1408.jpg,meningioma,1,3cfc39e56521747dd58979b4218c81d2
+Train/Train/Meningioma/images/brain_menin_1411.jpg,meningioma,1,a8abc9d04d95be1f9d8e11bb605f0ebf
+Train/Train/Meningioma/images/brain_menin_1412.jpg,meningioma,1,05eaa2509e606ca13c7ea4f113ac7743
+Train/Train/Meningioma/images/brain_menin_1423.jpg,meningioma,1,926a30fd87362f2aae44b147a5e7b883
+Train/Train/Meningioma/images/brain_menin_1425.jpg,meningioma,1,9935859b4620d007196e9ef7d36d772d
+Train/Train/Meningioma/images/brain_menin_1426.jpg,meningioma,1,edd2e99e67bfafc88b3ce5dce89d3bca
+Train/Train/Meningioma/images/brain_menin_1437.jpg,meningioma,1,005a218fb280708145a07d0c43c86502
+Train/Train/Meningioma/images/brain_menin_1441.jpg,meningioma,1,9cc29ffc0916d46772ae563c21f9ed3c
+Train/Train/Meningioma/images/brain_menin_1446.jpg,meningioma,1,7d64efae02160fee288d7c6690eaf546
+Train/Train/Meningioma/images/brain_menin_1450.jpg,meningioma,1,0135e645ae5590b014081d2e94c3d382
+Train/Train/Meningioma/images/brain_menin_1451.jpg,meningioma,1,c4ee2b808f17edc8c8ec2074bb9b00a4
+Train/Train/Meningioma/images/brain_menin_1457.jpg,meningioma,1,856ef52dab4ad1d5dfbf510c5f9aa2b9
+Train/Train/Meningioma/images/brain_menin_1463.jpg,meningioma,1,c0292d5309b2f925be54a87bca909381
+Train/Train/Meningioma/images/brain_menin_1466.jpg,meningioma,1,af3a02e4cb9f3d0cd6562f1a909a8ab6
+Train/Train/Meningioma/images/brain_menin_1468.jpg,meningioma,1,28822b78d1edafd5e223f1348d75592e
+Train/Train/Meningioma/images/brain_menin_1479.jpg,meningioma,1,0a1214776be8c5b03a2970da973fc388
+Train/Train/Meningioma/images/brain_menin_1498.jpg,meningioma,1,bbf4079d8b31e54d755a1d68c72a9bc3
+Train/Train/Meningioma/images/brain_menin_1501.jpg,meningioma,1,b54ef963dfe985322a1f575fe1e798f0
+Train/Train/Meningioma/images/brain_menin_1503.jpg,meningioma,1,6c429072aefd9eeb6e2bc27ff3c6d250
+Train/Train/Meningioma/images/brain_menin_1510.jpg,meningioma,1,5be3674c0b6a25e242a93ebfca089251
+Train/Train/Meningioma/images/brain_menin_1516.jpg,meningioma,1,2990ef69125e2702c852e8bd25150cf9
+Train/Train/Meningioma/images/brain_menin_1535.jpg,meningioma,1,fcf3c62fe0990296a94da377d01d6c85
+Train/Train/Meningioma/images/brain_menin_1554.jpg,meningioma,1,4cac32eff74d1d8301fecee495340f2d
+Train/Train/Meningioma/images/brain_menin_1571.jpg,meningioma,1,a75a4908aae3da359a5068fd1aa196bf
+Train/Train/Meningioma/images/brain_menin_1579.jpg,meningioma,1,eb7b1982a25eaeb2fc8d476473fbd8a2
+Train/Train/Meningioma/images/brain_menin_1582.jpg,meningioma,1,53a071dacf6f8fa75c7581dc3736c170
+Train/Train/Meningioma/images/brain_menin_1588.jpg,meningioma,1,7ffdc2721e592c86d470a12d88593ba6
+Train/Train/Meningioma/images/brain_menin_1596.jpg,meningioma,1,1e28e327e2251b43f6a3f1200375d654
+Train/Train/Meningioma/images/brain_menin_1597.jpg,meningioma,1,0b15dbc038a072cc29017e64b7e28542
+Train/Train/Meningioma/images/brain_menin_1598.jpg,meningioma,1,33805ba6996a4a8202906b773b108ae2
+Train/Train/Meningioma/images/brain_menin_1601.jpg,meningioma,1,38694d56ab874f7b4a50973a26c7c514
+Train/Train/Meningioma/images/brain_menin_1605.jpg,meningioma,1,7bd189dd48300537b8ba66e03959eab6
+Train/Train/Meningioma/images/brain_menin_1613.jpg,meningioma,1,17092214286756cd1f703371d1824c28
+Train/Train/Meningioma/images/brain_menin_1620.jpg,meningioma,1,01a969ecca69b4421420e8ef68e2182d
+Train/Train/Meningioma/images/brain_menin_1626.jpg,meningioma,1,e22684b319bf1fe5d257746b7b12ffc4
+Train/Train/Meningioma/images/brain_menin_1631.jpg,meningioma,1,280e43c7befbeb34e11cadd7247d315a
+Train/Train/Meningioma/images/brain_menin_1633.jpg,meningioma,1,b560f4dd42bc6df43419a33649ab0e74
+Train/Train/Meningioma/images/brain_menin_1648.jpg,meningioma,1,55615adf6c96da0f227a6d112ed34ce9
+Train/Train/Meningioma/images/brain_menin_1650.jpg,meningioma,1,92a5be4e9ff6e2c18b72ff9bdde4e4f0
+Train/Train/Meningioma/images/brain_menin_1661.jpg,meningioma,1,8d587597d583887b9d2f70f063911a14
+Train/Train/Meningioma/images/brain_menin_1667.jpg,meningioma,1,4d7c2b599ac3b0c852d186574fd5e809
+Train/Train/Meningioma/images/brain_menin_1673.jpg,meningioma,1,cc1d04c7ee1dc0aeb416b4e405e72015
+Train/Train/Meningioma/images/brain_menin_1682.jpg,meningioma,1,c977f36fdcae7a13254fb493a092bbcc
+Train/Train/Meningioma/images/brain_menin_1689.jpg,meningioma,1,f51686fbd1e03e84e3ab57d140cd0b4b
+Train/Train/Meningioma/images/brain_menin_1693.jpg,meningioma,1,687204b7a2fef51fc3dc1c393b9d7124
+Train/Train/Meningioma/images/brain_menin_1696.jpg,meningioma,1,680fe768d4239c67ac3bcce415f777ce
+Train/Train/Meningioma/images/brain_menin_1698.jpg,meningioma,1,1a9f3d56bdf0110574cf8864794350fa
+Train/Train/Meningioma/images/brain_menin_1701.jpg,meningioma,1,221d568c344907d8f12e9d87a6054aa1
+Train/Train/Meningioma/images/brain_menin_1704.jpg,meningioma,1,e0378f3be5e81ca95f3942d43f4b1c97
+Train/Train/Meningioma/images/brain_menin_1707.jpg,meningioma,1,e116246a927893d2a6c4309b40ae23f6
+Train/Train/Meningioma/images/brain_menin_1716.jpg,meningioma,1,8778da6465df3e28a13b9f8d5991e411
+Train/Train/Meningioma/images/brain_menin_1717.jpg,meningioma,1,8f471b54992562685beb8a1733b2a7c6
+Train/Train/Meningioma/images/brain_menin_1724.jpg,meningioma,1,a4968d391804dd11a6bbc64c6da6249c
+Train/Train/Meningioma/images/brain_menin_1729.jpg,meningioma,1,a1390162d308b83f2085bcea16f511b1
+Train/Train/Meningioma/images/brain_menin_1730.jpg,meningioma,1,1a97f760ab58f672d6d93325e7c9608c
+Train/Train/Meningioma/images/brain_menin_1737.jpg,meningioma,1,ee21e7992a9c27235f01c72c50365d7e
+Train/Train/Meningioma/images/brain_menin_1749.jpg,meningioma,1,cfb2c0c2f1287c2c15b9a067e367c050
+Train/Train/Meningioma/images/brain_menin_1752.jpg,meningioma,1,f9df5893688a93dd25c8028799b5e7d1
+Train/Train/Meningioma/images/brain_menin_1758.jpg,meningioma,1,ab875189bc5d248a641f495157237762
+Train/Train/Meningioma/images/brain_menin_1763.jpg,meningioma,1,6e299ef4f70a49fc9f1ce6359d606ba3
+Train/Train/Meningioma/images/brain_menin_1764.jpg,meningioma,1,148d04fa85ec614048b99c21d71ef2e7
+Train/Train/Meningioma/images/brain_menin_1774.jpg,meningioma,1,ac7b41afd65b13cf3494ce1b63cadde1
+Train/Train/Meningioma/images/brain_menin_1787.jpg,meningioma,1,50678577a44601ddceaa0be0d2fec90e
+Train/Train/Meningioma/images/brain_menin_1788.jpg,meningioma,1,5a35c59750fd5c2119c3c84291fcb347
+Train/Train/Meningioma/images/brain_menin_1794.jpg,meningioma,1,e10a3f31b0c2f6f0b7ea4ef701eca0eb
+Train/Train/Meningioma/images/brain_menin_1810.jpg,meningioma,1,8a6daa1ae842b2952e8faffdf1b1a788
+Train/Train/Meningioma/images/brain_menin_1811.jpg,meningioma,1,9be398d622b296534faf217799ef5660
+Train/Train/Meningioma/images/brain_menin_1821.jpg,meningioma,1,cfd9bc192e938bbf7b4eb6601c20f1e2
+Train/Train/Meningioma/images/brain_menin_1822.jpg,meningioma,1,30062b405afc9849b7c48275f81da581
+Train/Train/Meningioma/images/brain_menin_1824.jpg,meningioma,1,2e5eca4949811a68f230bc35311e05a8
+Train/Train/Meningioma/images/brain_menin_1831.jpg,meningioma,1,e287db2a369959ef13dfc1e5f9e2b36d
+Train/Train/Meningioma/images/brain_menin_1844.jpg,meningioma,1,36719eb82e4c411d88ee02704f4949db
+Train/Train/Meningioma/images/brain_menin_1856.jpg,meningioma,1,cdc5c61301766da63c7df0d60411f47f
+Train/Train/Meningioma/images/brain_menin_1862.jpg,meningioma,1,8f5127d9c83b77c3cafd213cd9d27f7c
+Train/Train/Meningioma/images/brain_menin_1865.jpg,meningioma,1,eb215eeb15b682901e88322c7a5b705d
+Train/Train/Meningioma/images/brain_menin_1868.jpg,meningioma,1,08958de0efa19042b09992d811c0156a
+Train/Train/Meningioma/images/brain_menin_1869.jpg,meningioma,1,74931e2cac4678dc42f8978f79a15f2d
+Train/Train/Meningioma/images/brain_menin_1872.jpg,meningioma,1,0911aa6cc2e134c0c68945c5d9407d5f
+Train/Train/Meningioma/images/brain_menin_1873.jpg,meningioma,1,3ba6cab096f67344b2ed00e8a98f66fc
+Train/Train/Meningioma/images/brain_menin_1875.jpg,meningioma,1,d34254a1e526262546f6bcf43904893c
+Train/Train/Meningioma/images/brain_menin_1879.jpg,meningioma,1,73259d9e6da61fe6df048164d5450c0a
+Train/Train/Meningioma/images/brain_menin_1880.jpg,meningioma,1,a8927f9bc76544bbd3e6a172bf093e29
+Train/Train/Meningioma/images/brain_menin_1885.jpg,meningioma,1,aaea0d1469c0fc3fb8cefd9b783b8cd8
+Train/Train/Meningioma/images/brain_menin_1889.jpg,meningioma,1,31d9d04541ab8b23eed96532c47a4a1b
+Train/Train/Meningioma/images/brain_menin_1890.jpg,meningioma,1,0981b53cd67fc6d65c049df7bf4d19d5
+Train/Train/Meningioma/images/brain_menin_1893.jpg,meningioma,1,2bb52b0f01380d70b09ea2e0987862ca
+Train/Train/Meningioma/images/brain_menin_1896.jpg,meningioma,1,bc3a116622044111ff87fcd1c3432d43
+Train/Train/Meningioma/images/brain_menin_1934.jpg,meningioma,1,78195a9a229a0bd0228de2c518c9c5dd
+Train/Train/Meningioma/images/brain_menin_1937.jpg,meningioma,1,ad1a488fbd873e86377237a53586e735
+Train/Train/Meningioma/images/brain_menin_1939.jpg,meningioma,1,00a087d343b08b9b1ba20fd038d7d0a0
+Train/Train/Meningioma/images/brain_menin_1953.jpg,meningioma,1,0b90a15e55c3b69815ff7e654a2df08b
+Train/Train/Meningioma/images/brain_menin_1963.jpg,meningioma,1,3edf4af46e56ac1765db2273e4d29a2a
+Train/Train/Meningioma/images/brain_menin_1967.jpg,meningioma,1,88a9e9253bd218dd8948227490c7963a
+Train/Train/Meningioma/images/brain_menin_1976.jpg,meningioma,1,24983d70af63dd969dc4a49807e447e4
+Train/Train/Meningioma/images/brain_menin_1997.jpg,meningioma,1,a5514dbeb14a7dffe6d2a20833b66375
+Train/Train/Meningioma/images/m (135).jpg,meningioma,1,1e48e28ea7a4a1673f5708ac62c9a14d
+Train/Train/Meningioma/images/m (136).jpg,meningioma,1,2c0dee0abda36291e494f0d5c9f41738
+Train/Train/Meningioma/images/m (147).jpg,meningioma,1,8dc4ad174f3be04f6e304dbf0bf3980f
+Train/Train/Meningioma/images/m (164).jpg,meningioma,1,b6e4a7cc53d212492cf1fd1b474261a0
+Train/Train/Meningioma/images/m (173).jpg,meningioma,1,02901351cdefc7442c9f0b3adf20f3ec
+Train/Train/Meningioma/images/m (174).jpg,meningioma,1,9c84bb5fa075f1615e9627d095e07622
+Train/Train/Meningioma/images/m (176).jpg,meningioma,1,a4ceb2a279f9acb59b7cf3daf50ec669
+Train/Train/Meningioma/images/m (192).jpg,meningioma,1,eb5571c9796744fd99cfa0a37a1e86b3
+Train/Train/Meningioma/images/m (197).jpg,meningioma,1,90d4463f41db3a528987535ff7ac7af3
+Train/Train/Meningioma/images/m (36).jpg,meningioma,1,0239209ee6590fb477087edc0685c560
+Train/Train/Meningioma/images/m (4).jpg,meningioma,1,3e3326be368c6318f3592d9131b2bf17
+Train/Train/Meningioma/images/m (42).jpg,meningioma,1,a3a8bde831fed58d66dcd84c836c7cf2
+Train/Train/Meningioma/images/m (55).jpg,meningioma,1,7cfa690c120818242e316917db3aec53
+Train/Train/Meningioma/images/m (56).jpg,meningioma,1,f617d7c99a49456dc00cbc7c74b90216
+Train/Train/Meningioma/images/m (62).jpg,meningioma,1,c43441371b6770c03a5a4fe7663f28b5
+Train/Train/Meningioma/images/m (64).jpg,meningioma,1,41d3e66a692f1b5b73ad9ad7b3fd4f70
+Train/Train/Meningioma/images/m (90).jpg,meningioma,1,9bddc55489570d45923469f3ac6ff0af
+Train/Train/Meningioma/images/m (98).jpg,meningioma,1,9d3a909367ad15d4c294ff10e2f24f77
+Train/Train/Meningioma/images/m1(10).jpg,meningioma,1,1db456ea3c66dc2f1856226065b601e6
+Train/Train/Meningioma/images/m1(105).jpg,meningioma,1,16f2a3d1ff82713cd26416530cbe8b32
+Train/Train/Meningioma/images/m1(108).jpg,meningioma,1,af3de6688114137f2269bfcc33972823
+Train/Train/Meningioma/images/m1(109).jpg,meningioma,1,da3c601dae40626a6b2ea828539814d8
+Train/Train/Meningioma/images/m1(113).jpg,meningioma,1,961e7d02591f7c946cf82e97ce45f1c7
+Train/Train/Meningioma/images/m1(116).jpg,meningioma,1,546d13394a216dca4e057415eee7468a
+Train/Train/Meningioma/images/m1(119).jpg,meningioma,1,48c2019d5697b897ee8549f2a4383d32
+Train/Train/Meningioma/images/m1(127).jpg,meningioma,1,7b5a4c468fb96a2a88022a453c5b7e11
+Train/Train/Meningioma/images/m1(138).jpg,meningioma,1,94851083e65e9740bdce56b434bacc79
+Train/Train/Meningioma/images/m1(142).jpg,meningioma,1,b77ae03ed117e3771edccacd35959ae4
+Train/Train/Meningioma/images/m1(143).jpg,meningioma,1,73cd656e3f62e426c4ec212d9d69113f
+Train/Train/Meningioma/images/m1(150).jpg,meningioma,1,33cf7be1f0f6d5e7cc54064875ffef28
+Train/Train/Meningioma/images/m1(153).jpg,meningioma,1,45460610c17c35e7baf9d13e3d7d54ac
+Train/Train/Meningioma/images/m1(167).jpg,meningioma,1,94638f4d66661073aeb9475d41f60bdf
+Train/Train/Meningioma/images/m1(181).jpg,meningioma,1,ee94e72dcadb6520681568914667ea78
+Train/Train/Meningioma/images/m1(188).jpg,meningioma,1,414159e7f2f9959e3d57abe139c9e5c3
+Train/Train/Meningioma/images/m1(19).jpg,meningioma,1,0c0590000393382f1012a881123f3f89
+Train/Train/Meningioma/images/m1(27).jpg,meningioma,1,5d52ef51c201e19da472a4ebfe2d6979
+Train/Train/Meningioma/images/m1(33).jpg,meningioma,1,cbe654f0a863d11cd0e9a285f5476980
+Train/Train/Meningioma/images/m1(36).jpg,meningioma,1,f0ad616ac5b3b070c06362ed1d2c3b65
+Train/Train/Meningioma/images/m1(38).jpg,meningioma,1,2c701900c34c70b607fde79b51c35bc1
+Train/Train/Meningioma/images/m1(4).jpg,meningioma,1,7325a7aaec4719cbef102db1ce66c991
+Train/Train/Meningioma/images/m1(43).jpg,meningioma,1,f0aa8f86a3002dabd4d996de2ed130c7
+Train/Train/Meningioma/images/m1(47).jpg,meningioma,1,96f2d8cdddd202797bf745485378d52f
+Train/Train/Meningioma/images/m1(50).jpg,meningioma,1,55017da461f5dbb04c2d84b3955c5bae
+Train/Train/Meningioma/images/m1(57).jpg,meningioma,1,8f34d3ff3048aff86758a13efd529b98
+Train/Train/Meningioma/images/m1(59).jpg,meningioma,1,d6a9a3dd12801af5f00653030b22dd3a
+Train/Train/Meningioma/images/m1(60).jpg,meningioma,1,52f3520fc01f0f852157551f5bb1b606
+Train/Train/Meningioma/images/m1(72).jpg,meningioma,1,eef95654225118f1cdb960392c071ccb
+Train/Train/Meningioma/images/m1(74).jpg,meningioma,1,0645be565c8e5d9b44824e790b983f4e
+Train/Train/Meningioma/images/m1(77).jpg,meningioma,1,ab5fa4af54b622d0d87635a6aef6ed54
+Train/Train/Meningioma/images/m1(79).jpg,meningioma,1,64575e39d433ad458a47667e64b2546a
+Train/Train/Meningioma/images/m2 (104).jpg,meningioma,1,606a2c87b9cc3ce2215beb10cf5e6447
+Train/Train/Meningioma/images/m2 (11).jpg,meningioma,1,f7b42f2117720ebd26449ba761477ebf
+Train/Train/Meningioma/images/m2 (136).jpg,meningioma,1,6914e9744d6603ca02c5f2ab944c9a4a
+Train/Train/Meningioma/images/m2 (137).jpg,meningioma,1,0707de62e65ddeba8cdeee0124584dc5
+Train/Train/Meningioma/images/m2 (147).jpg,meningioma,1,1758d1b8fb3cdc547fba9256a2cdea4f
+Train/Train/Meningioma/images/m2 (16).jpg,meningioma,1,dd3620967c3e91fc60e20e732fa3174b
+Train/Train/Meningioma/images/m2 (17).jpg,meningioma,1,0ff42d8b16c52ae00fcdbfbda2baa8eb
+Train/Train/Meningioma/images/m2 (171).jpg,meningioma,1,7606ba26048c358f5230b2f7b1c32c60
+Train/Train/Meningioma/images/m2 (18).jpg,meningioma,1,d8bf6a8bbdf0b9c13c04f6636d77bdc7
+Train/Train/Meningioma/images/m2 (26).jpg,meningioma,1,df350b04020f5e094079cedb709551ab
+Train/Train/Meningioma/images/m2 (35).jpg,meningioma,1,02ce190a311e14641b51bede1078c3ea
+Train/Train/Meningioma/images/m2 (4).jpg,meningioma,1,84be54bac57a94229c441974e31f9ed8
+Train/Train/Meningioma/images/m2 (52).jpg,meningioma,1,628100a306b30a6859c520b50851de12
+Train/Train/Meningioma/images/m2 (57).jpg,meningioma,1,48a87228e2ca5cd709a3076601f10481
+Train/Train/Meningioma/images/m2 (64).jpg,meningioma,1,76179cb748b86cf0207e9f35190bc1e9
+Train/Train/Meningioma/images/m2 (67).jpg,meningioma,1,1116385d11909b1a8d6e2a366004b65c
+Train/Train/Meningioma/images/m2 (69).jpg,meningioma,1,94fe1f3af6a7254882a7017260df2684
+Train/Train/Meningioma/images/m2 (7).jpg,meningioma,1,b782613ec00aba4115ba28db209131ac
+Train/Train/Meningioma/images/m2 (75).jpg,meningioma,1,34d31161e9c4662a01ceac0124913e79
+Train/Train/Meningioma/images/m2 (78).jpg,meningioma,1,c1879542ddaf5854c11b17a4b939da3c
+Train/Train/Meningioma/images/m2 (79).jpg,meningioma,1,746eda1cf99f17f481e8108ee0c73141
+Train/Train/Meningioma/images/m2 (83).jpg,meningioma,1,017f984430664167e6a6067963c77364
+Train/Train/Meningioma/images/m2 (90).jpg,meningioma,1,e961bd0d1d06339f92f608f4bc4dd1b4
+Train/Train/Meningioma/images/m2 (95).jpg,meningioma,1,76a3caac20289f5b67512b8cc379c206
+Train/Train/Meningioma/images/m2 (99).jpg,meningioma,1,e1780d3f4b6f35de601a61cbf81ff485
+Train/Train/Meningioma/images/m3 (100).jpg,meningioma,1,f2354e087f1be6a98c17bc6a2ade53e2
+Train/Train/Meningioma/images/m3 (120).jpg,meningioma,1,38ac89273cc9a8324018ae4d1680ba6f
+Train/Train/Meningioma/images/m3 (127).jpg,meningioma,1,faea627d99a4eb577d6dd413bb63fcf4
+Train/Train/Meningioma/images/m3 (133).jpg,meningioma,1,36f79996f732a2e3a6eca54c18fb5458
+Train/Train/Meningioma/images/m3 (137).jpg,meningioma,1,53f439ab757f6a5a77152133bd4f9173
+Train/Train/Meningioma/images/m3 (146).jpg,meningioma,1,0c713fdd2a027491be4fdf129c40421e
+Train/Train/Meningioma/images/m3 (148).jpg,meningioma,1,7347320ac0b2925c77e714f9c648aabc
+Train/Train/Meningioma/images/m3 (149).jpg,meningioma,1,ce5a85c0f4f140a1969fca8cd583d033
+Train/Train/Meningioma/images/m3 (153).jpg,meningioma,1,167ffd353522deb0593cc970d84d701d
+Train/Train/Meningioma/images/m3 (175).jpg,meningioma,1,975a315552b9a376be0f2a94a8a1e6ae
+Train/Train/Meningioma/images/m3 (179).jpg,meningioma,1,07bb7dd186d9c55d7aa73b579beb6811
+Train/Train/Meningioma/images/m3 (19).jpg,meningioma,1,04fb9169eca651531b3ceb258369be07
+Train/Train/Meningioma/images/m3 (205).jpg,meningioma,1,5630c52f2294b7bce31324b268119e7a
+Train/Train/Meningioma/images/m3 (208).jpg,meningioma,1,8631165e0277f7a8382446cd2623a557
+Train/Train/Meningioma/images/m3 (21).jpg,meningioma,1,0e56e0bf0ef70c65b7526c7f16337115
+Train/Train/Meningioma/images/m3 (212).jpg,meningioma,1,4c19e7f67b3527b36efab3221dced907
+Train/Train/Meningioma/images/m3 (232).jpg,meningioma,1,c39142101136c41f56c61fc14532e6ff
+Train/Train/Meningioma/images/m3 (238).jpg,meningioma,1,47d0da77bfedba8d8c2e0bbe228145e7
+Train/Train/Meningioma/images/m3 (239).jpg,meningioma,1,ba66e0983ed063c7accd4f6fb9be7120
+Train/Train/Meningioma/images/m3 (247).jpg,meningioma,1,6d64327436e3dc0bfc3e51d1e9aa781a
+Train/Train/Meningioma/images/m3 (30).jpg,meningioma,1,84219cfc206308360aac015674da6f33
+Train/Train/Meningioma/images/m3 (38).jpg,meningioma,1,441e0a989c0581bcbca1f5a8353d7f1f
+Train/Train/Meningioma/images/m3 (43).jpg,meningioma,1,5a762f00f0bd93b0fb9a1bc05af88785
+Train/Train/Meningioma/images/m3 (44).jpg,meningioma,1,6390f18a02fdc3940ae4fe5907311f67
+Train/Train/Meningioma/images/m3 (51).jpg,meningioma,1,4c175d53eaa7185eedff9d3c8a07288d
+Train/Train/Meningioma/images/m3 (59).jpg,meningioma,1,b4c5d04d2093c702cfeeae4aef7b6214
+Train/Train/Meningioma/images/m3 (62).jpg,meningioma,1,b6a7e993dcb08274d4354db087b5948f
+Train/Train/Meningioma/images/m3 (68).jpg,meningioma,1,4d05ccfcff306d08eb83f593ea22f42a
+Train/Train/Meningioma/images/m3 (71).jpg,meningioma,1,bc822366eeed4e0b4e546a0a8c73a295
+Train/Train/Meningioma/images/m3 (72).jpg,meningioma,1,afea7c9bb78fe874fc6dffccb536bb87
+Train/Train/Meningioma/images/m3 (84).jpg,meningioma,1,bddb2155384c3ec53c2d6fb88cc45f5d
+Train/Train/Meningioma/images/m3 (89).jpg,meningioma,1,eca903f336c6ac6b5dd3c1484ee1abe6
+Train/Train/Meningioma/images/m3 (97).jpg,meningioma,1,0fe205040b117369c5272e9c6082acdb
+Train/Train/Meningioma/images/Tr-me_0795.jpg,meningioma,1,192b45ac27f6cbe90393c22cced0adff
+Train/Train/Meningioma/images/Tr-me_0824.jpg,meningioma,1,fa0209cf9eb0c349cc768e1d3e822018
+Train/Train/Meningioma/images/Tr-me_0825.jpg,meningioma,1,6b80bae59b7bb95733b7edbb0b89095f
+Train/Train/Meningioma/images/Tr-me_0862.jpg,meningioma,1,54e6cc591f204f7165a6669a73a1804c
+Train/Train/Meningioma/images/Tr-me_0871.jpg,meningioma,1,b04cedb7e5ec9ef7749c0928ef92a93d
+Train/Train/Meningioma/images/Tr-me_0888.jpg,meningioma,1,0c0f86e8c22a933610fba6c86c68e205
+Train/Train/Meningioma/images/Tr-me_0890.jpg,meningioma,1,f999981aae3c669ca0d671f5cd944b82
+Train/Train/Meningioma/images/Tr-me_0894.jpg,meningioma,1,7c8013a90c45bd94ab6e07393952cead
+Train/Train/Meningioma/images/Tr-me_0903.jpg,meningioma,1,b2c2c904ec993450dc50fe75398ff587
+Train/Train/Meningioma/images/Tr-me_0904.jpg,meningioma,1,305cfe4edd44780f241e91611b8de8b0
+Train/Train/Meningioma/images/Tr-me_0913.jpg,meningioma,1,32dea6469aad66514669b33bb879345e
+Train/Train/Meningioma/images/Tr-me_0952.jpg,meningioma,1,13c7b3d8f4c5af03469766e685ec8031
+Train/Train/Meningioma/images/Tr-me_0955.jpg,meningioma,1,459eb921b9644e606c51247a3fdcebbe
+Train/Train/Meningioma/images/Tr-me_0962.jpg,meningioma,1,af490a6476f9799d9f038ca6bf206681
+Train/Train/Meningioma/images/Tr-me_0969.jpg,meningioma,1,f7bf89c957d6ea099818229a71a41326
+Train/Train/Meningioma/images/Tr-me_0971.jpg,meningioma,1,59e7725c63abd0dd7baf99008b3d7fb4
+Train/Train/Meningioma/images/Tr-me_0978.jpg,meningioma,1,116aae4ab8d83fa8b2b2fb5b51ee6aef
+Train/Train/Meningioma/images/Tr-me_1007.jpg,meningioma,1,e064eb4d082c1ecdaad2d678e41009dd
+Train/Train/Meningioma/images/Tr-me_1017.jpg,meningioma,1,590135a0ca53e2510d88fa02cf136730
+Train/Train/Meningioma/images/Tr-me_1031.jpg,meningioma,1,90c62d76f0861fe193042a397d8f8eb6
+Train/Train/Meningioma/images/Tr-me_1032.jpg,meningioma,1,f9a2e62e781ac29910e8fc1805eb6ef6
+Train/Train/Meningioma/images/Tr-me_1033.jpg,meningioma,1,e095d21247cd57306bc52b1dee331b67
+Train/Train/Meningioma/images/Tr-me_1074.jpg,meningioma,1,5488c09fced23c64dfd21ddeebb30de0
+Train/Train/Meningioma/images/Tr-me_1076.jpg,meningioma,1,9d6d7dc675779e17f8c2b56251220477
+Train/Train/Meningioma/images/Tr-me_1090.jpg,meningioma,1,8e8c7f5ac276bc21cfaeb60c595bfdfe
+Train/Train/Meningioma/images/Tr-me_1099.jpg,meningioma,1,0238f5fee327f2f26eac66704f18d4cd
+Train/Train/Meningioma/images/Tr-me_1103.jpg,meningioma,1,a203501398fe9d20db10971e44df98a1
+Train/Train/Meningioma/images/Tr-me_1111.jpg,meningioma,1,e277d51ad337ee9be14b03a2e5c70ce7
+Train/Train/Meningioma/images/Tr-me_1136.jpg,meningioma,1,b297184b6b00cbfe9b53c109acb2c15b
+Train/Train/Meningioma/images/Tr-me_1149.jpg,meningioma,1,4033191d30bae4c5709fe9c7254a33ec
+Train/Train/Meningioma/images/Tr-me_1168.jpg,meningioma,1,2af790f5defdb159da23feaced8be4b2
+Train/Train/Meningioma/images/Tr-me_1175.jpg,meningioma,1,7fb7aa3ce68228eed375ebb6ffa44569
+Train/Train/Meningioma/images/Tr-me_1182.jpg,meningioma,1,41259fc843c48663a4a45a0ca9a1eda4
+Train/Train/Meningioma/images/Tr-me_1189.jpg,meningioma,1,e7561f9bfe23cdb0f6748b8ebb7a4fc2
+Train/Train/Meningioma/images/Tr-me_1196.jpg,meningioma,1,a7b9a22bfb35115b4326750bc94682d8
+Train/Train/Meningioma/images/Tr-me_1197.jpg,meningioma,1,3185bb5ac09723709bf1e9f16de67166
+Train/Train/Meningioma/images/Tr-me_1218.jpg,meningioma,1,e32e01d116f43c68c5f1cce140d9de4b
+Train/Train/Meningioma/images/Tr-me_1237.jpg,meningioma,1,f3595e756ca08a09795173f594eed72e
+Train/Train/Meningioma/images/Tr-me_1307.jpg,meningioma,1,5609bf4bd69f26281fbf0ea940ec9731
+Train/Train/No Tumor/images/1.jpg,notumor,2,c4396f1df3b6050228d3d2d42fc1d7f1
+Train/Train/No Tumor/images/4.jpg,notumor,2,713df8b9d91cb6721c6e2478df82fc02
+Train/Train/No Tumor/images/7.jpg,notumor,2,961071052eb301a3e0cd452df5cfa975
+Train/Train/No Tumor/images/8.jpg,notumor,2,4c8a57ca4fda6790732ae397b23acfa3
+Train/Train/No Tumor/images/image (20).jpg,notumor,2,2c7025438fab31a227acfa917e126d33
+Train/Train/No Tumor/images/image (37).jpg,notumor,2,fdea69d8f1eaf6ad0933a4e4ba3cc4f6
+Train/Train/No Tumor/images/image (38).jpg,notumor,2,aa86a91e84f337895ac6c95378e5cc54
+Train/Train/No Tumor/images/image (41).jpg,notumor,2,55059c3698134cd82579dcff019f52e4
+Train/Train/No Tumor/images/image (44).jpg,notumor,2,a50b5fb2a4c2fd2a9b4df80a688f4beb
+Train/Train/No Tumor/images/image (57).jpg,notumor,2,6495fc05280819be82ed863052127a82
+Train/Train/No Tumor/images/image(103).jpg,notumor,2,208670d4d74e93c59795a71a6e8edaf1
+Train/Train/No Tumor/images/image(117).jpg,notumor,2,59e90cb112a04460c5980a90a54280bf
+Train/Train/No Tumor/images/image(159).jpg,notumor,2,385452ecc27a12ff66e36afc31e49048
+Train/Train/No Tumor/images/image(170).jpg,notumor,2,900bd079059b7918afcb43efe9ac5ebc
+Train/Train/No Tumor/images/image(175).jpg,notumor,2,9fd7bb93bb0e52f47db21ccdc091a9fc
+Train/Train/No Tumor/images/image(198).jpg,notumor,2,66d38e7bc779e99b60b0171058dd7ef0
+Train/Train/No Tumor/images/image(20).jpg,notumor,2,5562eae4e5ebc10b36e46caeb073fbc5
+Train/Train/No Tumor/images/image(250).jpg,notumor,2,1b2d322078b0e4fe2357333142491edd
+Train/Train/No Tumor/images/image(258).jpg,notumor,2,84482e0ddc1ea348e987987c7d9252dd
+Train/Train/No Tumor/images/image(295).jpg,notumor,2,b69911cbf8a9ff126740fa9e4b07da7b
+Train/Train/No Tumor/images/image(310).jpg,notumor,2,c95dcd1657bfd03889dac44cb6038d79
+Train/Train/No Tumor/images/image(316).jpg,notumor,2,1588d92e00b84f63cf7dc7ca5133d049
+Train/Train/No Tumor/images/image(57).jpg,notumor,2,c921d7f6620c88b5c5414b33a6e39f28
+Train/Train/No Tumor/images/image(74).jpg,notumor,2,3d6a646873b6adc93d8a4dbb68404da7
+Train/Train/No Tumor/images/image(85).jpg,notumor,2,c8d82716ca860a1dc3483555ce6be26d
+Train/Train/No Tumor/images/image(90).jpg,notumor,2,79aabb912ab1cb658dbbf9692d35bf27
+Train/Train/No Tumor/images/image(94).jpg,notumor,2,7d155aa15e05feb5fd008361b3b38db2
+Train/Train/No Tumor/images/Tr-no_0438.jpg,notumor,2,7011a5a9ae2d23d0086c38d4958c9516
+Train/Train/No Tumor/images/Tr-no_0442.jpg,notumor,2,5dbbf602cf194178ac838c68a0463861
+Train/Train/No Tumor/images/Tr-no_0451.jpg,notumor,2,b8d14f6b7bb7e7fd03437cc34fdc7bd9
+Train/Train/No Tumor/images/Tr-no_0452.jpg,notumor,2,7dad64ff79ea664162f6b10b5584ec23
+Train/Train/No Tumor/images/Tr-no_0488.jpg,notumor,2,918a98be9f62977fe9aeb3fd741e6584
+Train/Train/No Tumor/images/Tr-no_0551.jpg,notumor,2,fa656f0c1a51c3b4cbd5c9e712656cc8
+Train/Train/No Tumor/images/Tr-no_0565.jpg,notumor,2,3a85a9ad5cfffa52f7077dd285c0aa15
+Train/Train/No Tumor/images/Tr-no_0577.jpg,notumor,2,61e676baf05abcdf63de77990e42e059
+Train/Train/No Tumor/images/Tr-no_0588.jpg,notumor,2,125b924df493fde416f7b6a013263486
+Train/Train/No Tumor/images/Tr-no_0602.jpg,notumor,2,12411729e5e96ffecb768db392112ade
+Train/Train/No Tumor/images/Tr-no_0632.jpg,notumor,2,b3f76488f96669eb102600a9dd571bc6
+Train/Train/No Tumor/images/Tr-no_0641.jpg,notumor,2,467e1d92491f2b2d7ae13bd01f6887e7
+Train/Train/No Tumor/images/Tr-no_0646.jpg,notumor,2,2e12aa02d5e14f048e74ecc80ad43bc1
+Train/Train/No Tumor/images/Tr-no_0676.jpg,notumor,2,3ab7f4b4e96274e88a84e1984db4da44
+Train/Train/No Tumor/images/Tr-no_0748.jpg,notumor,2,e25f555e0aab054df7c21bdfab765bd1
+Train/Train/No Tumor/images/Tr-no_0751.jpg,notumor,2,c07735308845e8cd9bccb2faf612d456
+Train/Train/No Tumor/images/Tr-no_0759.jpg,notumor,2,5858cf40a10ec185becbe5f84c295ea0
+Train/Train/No Tumor/images/Tr-no_0778.jpg,notumor,2,aa82d22245d3899379a36767c0bc306d
+Train/Train/No Tumor/images/Tr-no_0810.jpg,notumor,2,10d71c4adf53f3d0790f00092cd7b099
+Train/Train/No Tumor/images/Tr-no_0850.jpg,notumor,2,52c920300f08a872032ae4c38cbfbf20
+Train/Train/No Tumor/images/Tr-no_0863.jpg,notumor,2,cd224714f16dd2c0f38cf7e374d341cb
+Train/Train/No Tumor/images/Tr-no_0947.jpg,notumor,2,8b68af150b7b772abdbfb177793a1764
+Train/Train/No Tumor/images/Tr-no_0948.jpg,notumor,2,c1e60cb0b6355d0c11173e3075abffa2
+Train/Train/No Tumor/images/Tr-no_0953.jpg,notumor,2,4150f9a0344a380177221b0c4d353a42
+Train/Train/No Tumor/images/Tr-no_0996.jpg,notumor,2,d7d9c66e4d2c772d6900dcc443c840f0
+Train/Train/No Tumor/images/Tr-no_1011.jpg,notumor,2,0fd660197f112597ad4225a48213405c
+Train/Train/No Tumor/images/Tr-no_1022.jpg,notumor,2,d017c4e724b25cb69d7f0b560e5f826d
+Train/Train/No Tumor/images/Tr-no_1025.jpg,notumor,2,ccfff7250b6b04676662c3a81d289782
+Train/Train/No Tumor/images/Tr-no_1053.jpg,notumor,2,2425479e1c8ff8a4f2f852c5e6957dad
+Train/Train/No Tumor/images/Tr-no_1054.jpg,notumor,2,72325cce2b3a1f3833d38e8e82a1e996
+Train/Train/No Tumor/images/Tr-no_1191.jpg,notumor,2,2e57c14bdd0c8f0c6c2916119e9ed027
+Train/Train/No Tumor/images/Tr-no_1200.jpg,notumor,2,8c081a6eefc508c837325b8c6f57a854
+Train/Train/No Tumor/images/Tr-no_1265.jpg,notumor,2,2fc07cb58872d90158afd40984b5e266
+Train/Train/No Tumor/images/Tr-no_1318.jpg,notumor,2,476ca633f490b6264da377597d56d799
+Train/Train/No Tumor/images/Tr-no_1324.jpg,notumor,2,e569f721cc2aa764b0f04cb85793653d
+Train/Train/No Tumor/images/Tr-no_1327.jpg,notumor,2,04cbc0687a49922eaad5d4ad1cac9cb1
+Train/Train/No Tumor/images/Tr-no_1329.jpg,notumor,2,0e43b455db097ad74940603293580d14
+Train/Train/No Tumor/images/Tr-no_1340.jpg,notumor,2,87e3454030fc6d077711f14b9f450119
+Train/Train/No Tumor/images/Tr-no_1404.jpg,notumor,2,1d39767cea25183914fa573a0107d307
+Train/Train/No Tumor/images/Tr-no_1414.jpg,notumor,2,9951c8e998cb2da2f8d5045e8fd6c804
+Train/Train/No Tumor/images/Tr-no_1424.jpg,notumor,2,e71ce456b9d3b690feda282db3caa5d9
+Train/Train/No Tumor/images/Tr-no_1427.jpg,notumor,2,7793024f235f4165b1dac6e5df4624de
+Train/Train/No Tumor/images/Tr-no_1461.jpg,notumor,2,076d89056521b295a8a28f79b31b58c3
+Train/Train/No Tumor/images/Tr-no_1476.jpg,notumor,2,26133a79a4a7cec78f32cc30438a8bc6
+Train/Train/No Tumor/images/Tr-no_1524.jpg,notumor,2,41b4f65fd85deb967817cf5a5a15355e
+Train/Train/No Tumor/images/Tr-no_1526.jpg,notumor,2,29cb422336a76cd92f949be508c4dc72
+Train/Train/No Tumor/images/Tr-no_1542.jpg,notumor,2,3c93781bb71169e89b19d3aac73db99d
+Train/Train/No Tumor/images/Tr-no_1555.jpg,notumor,2,f21be8a602b3c452302e3819116013e1
+Train/Train/No Tumor/images/Tr-no_1564.jpg,notumor,2,7944fbb7dd13e851b687b90e230a2976
+Train/Train/Pituitary/images/p (118).jpg,pituitary,3,ed8861eeff5c91a04c01f4f7f5a00a9c
+Train/Train/Pituitary/images/p (12).jpg,pituitary,3,abaa02f293f815152b173af89192d084
+Train/Train/Pituitary/images/p (128).jpg,pituitary,3,7cc334cf9c150fe0785001dc3c3f55c1
+Train/Train/Pituitary/images/p (131).jpg,pituitary,3,faca9659f282286c78c681286ccfcc0c
+Train/Train/Pituitary/images/p (133).jpg,pituitary,3,3ffee433f297021ef2f8e89596a14a74
+Train/Train/Pituitary/images/p (135).jpg,pituitary,3,61f1e9cb51889b296e6fea08867bc5d4
+Train/Train/Pituitary/images/p (138).jpg,pituitary,3,f99ec13fecab7561f5c978e964db0554
+Train/Train/Pituitary/images/p (145).jpg,pituitary,3,985b6372b2edc0ad424d8b92abb35d5e
+Train/Train/Pituitary/images/p (149).jpg,pituitary,3,530d37d5545c65dc113344d2f891c373
+Train/Train/Pituitary/images/p (155).jpg,pituitary,3,ca7257f3e174eebbd22f9a649e65e2c5
+Train/Train/Pituitary/images/p (159).jpg,pituitary,3,ad3d0090866a8da082ec7e35d16bb103
+Train/Train/Pituitary/images/p (161).jpg,pituitary,3,f57cff260c5ab9539d31ab92a1e985ff
+Train/Train/Pituitary/images/p (163).jpg,pituitary,3,ec6c95789bd838f8ab1864d334e054b6
+Train/Train/Pituitary/images/p (168).jpg,pituitary,3,cba1795bb5c183fd9700bf87061a8f14
+Train/Train/Pituitary/images/p (169).jpg,pituitary,3,c9c9ce6ea684fd6876a37cb04dd81e2d
+Train/Train/Pituitary/images/p (182).jpg,pituitary,3,9a12c0679ca50511da9612b19a6db6bc
+Train/Train/Pituitary/images/p (211).jpg,pituitary,3,35b9cea43e3de383594bfc679f4a882b
+Train/Train/Pituitary/images/p (218).jpg,pituitary,3,d3669c4a071f3fae7aaf28ac39abfa1d
+Train/Train/Pituitary/images/p (245).jpg,pituitary,3,8edd7c1e42fbec99ecf6b434bdf38ca9
+Train/Train/Pituitary/images/p (246).jpg,pituitary,3,175092b690a5c6a4031db4af8b8a2a12
+Train/Train/Pituitary/images/p (251).jpg,pituitary,3,9ac2bb858e51e57e9652feba3728004e
+Train/Train/Pituitary/images/p (258).jpg,pituitary,3,557c3e41f19b89175f8d7d6918b62b18
+Train/Train/Pituitary/images/p (267).jpg,pituitary,3,f81e1ad5077ea0af1a1f0f53c93589eb
+Train/Train/Pituitary/images/p (272).jpg,pituitary,3,1ee2d17432bcc76ed5f7c644628147e2
+Train/Train/Pituitary/images/p (276).jpg,pituitary,3,e7967551746f7c3329bccf3f4512be87
+Train/Train/Pituitary/images/p (277).jpg,pituitary,3,57317bd3e56dbf9c73d61a57ab7462e7
+Train/Train/Pituitary/images/p (279).jpg,pituitary,3,37675664e769daa0a87a5bb618e861b9
+Train/Train/Pituitary/images/p (311).jpg,pituitary,3,d0d8381c98c8a1ab0a04c9312e91b49f
+Train/Train/Pituitary/images/p (318).jpg,pituitary,3,ca2792d0ffcb38b03870997c6d50b331
+Train/Train/Pituitary/images/p (324).jpg,pituitary,3,fab41df33abfa85d624e44f15f8bdf83
+Train/Train/Pituitary/images/p (325).jpg,pituitary,3,dfddb28b40a802ad6a54416029c08536
+Train/Train/Pituitary/images/p (328).jpg,pituitary,3,ed0fc428e9a914919f20699333c5708e
+Train/Train/Pituitary/images/p (351).jpg,pituitary,3,50777c0ccb64467f0530ae82619f3d20
+Train/Train/Pituitary/images/p (353).jpg,pituitary,3,52dc34068dd818e43151164a466fc93e
+Train/Train/Pituitary/images/p (377).jpg,pituitary,3,e6c275fa53317f1cd90491a44b6a9a59
+Train/Train/Pituitary/images/p (398).jpg,pituitary,3,be4e6d1d9541ec812438634adb0868e1
+Train/Train/Pituitary/images/p (399).jpg,pituitary,3,730dd7284e9cefb4962ecf1db16641e0
+Train/Train/Pituitary/images/p (400).jpg,pituitary,3,995975e9381242f7186f0e9fdcff9eb9
+Train/Train/Pituitary/images/p (413).jpg,pituitary,3,b1d1eabf2094c27e65e3cd551c4fbb6d
+Train/Train/Pituitary/images/p (414).jpg,pituitary,3,e64cc84d54d3fa69b766719820b93661
+Train/Train/Pituitary/images/p (415).jpg,pituitary,3,58dbbe600f95a2cdd89c3f8ca587eac9
+Train/Train/Pituitary/images/p (423).jpg,pituitary,3,93313d0c290f1e00bf9726e8fe3be1c1
+Train/Train/Pituitary/images/p (424).jpg,pituitary,3,c1d0f0c76d5f180c96d3a93a1511c6bc
+Train/Train/Pituitary/images/p (427).jpg,pituitary,3,3acf5860ff852eed0d60c56904126e9e
+Train/Train/Pituitary/images/p (428).jpg,pituitary,3,3beeeb105d217b545c9b1e62b8497adf
+Train/Train/Pituitary/images/p (433).jpg,pituitary,3,3525fdc2d011353aeb69c292511d698c
+Train/Train/Pituitary/images/p (434).jpg,pituitary,3,7912950ce96728c38ce5ac89b5b11bfc
+Train/Train/Pituitary/images/p (45).jpg,pituitary,3,81ef3e6de26a504bdb2ec9826811a195
+Train/Train/Pituitary/images/p (452).jpg,pituitary,3,8b7b666492e551fbaacae5b23dc09ff2
+Train/Train/Pituitary/images/p (459).jpg,pituitary,3,08edcaa3d9fc46b98e09e6dc22b5a9dd
+Train/Train/Pituitary/images/p (46).jpg,pituitary,3,953289676af5b46079268ceaaa4a8288
+Train/Train/Pituitary/images/p (471).jpg,pituitary,3,289e45e8ff011ba74dd8718d8d85b74d
+Train/Train/Pituitary/images/p (475).jpg,pituitary,3,faf6112459e30a532b28ee70bb07599c
+Train/Train/Pituitary/images/p (484).jpg,pituitary,3,7930836846e6970e062210b571447c17
+Train/Train/Pituitary/images/p (486).jpg,pituitary,3,f46d95e3b47b861da13083937c7f4301
+Train/Train/Pituitary/images/p (491).jpg,pituitary,3,9bd98fe81c35e9798412ec50c2a86fd6
+Train/Train/Pituitary/images/p (505).jpg,pituitary,3,69d9ffd57d7fdbc68bc178f266ffdefc
+Train/Train/Pituitary/images/p (508).jpg,pituitary,3,3d86ddf09ce390af3511bef74f692042
+Train/Train/Pituitary/images/p (514).jpg,pituitary,3,a81d27e74c9ded89c75a3dc57eca2662
+Train/Train/Pituitary/images/p (52).jpg,pituitary,3,3ed85a4adcb6594aa8138eb61cc7ffc1
+Train/Train/Pituitary/images/p (520).jpg,pituitary,3,1006f5b3a9f89a00455f4ddb31e28102
+Train/Train/Pituitary/images/p (521).jpg,pituitary,3,f6414f0e2245d3c12a4270313e17b286
+Train/Train/Pituitary/images/p (525).jpg,pituitary,3,7f811fc48e26cd9dc03bce747297688d
+Train/Train/Pituitary/images/p (527).jpg,pituitary,3,3f8c114461eed8ebefde2800bdd8c387
+Train/Train/Pituitary/images/p (528).jpg,pituitary,3,af1c569cbbf647aa0a7605dbcd38c7e6
+Train/Train/Pituitary/images/p (530).jpg,pituitary,3,1c2dab36ed7e8f8c2970e55595cbce38
+Train/Train/Pituitary/images/p (531).jpg,pituitary,3,2b6426976119b8b65fb5c2e74341be3a
+Train/Train/Pituitary/images/p (539).jpg,pituitary,3,643cea3376f20f7bce463065ab243179
+Train/Train/Pituitary/images/p (541).jpg,pituitary,3,3b4774f5debca296f33daf6f368d1fcb
+Train/Train/Pituitary/images/p (544).jpg,pituitary,3,da520a37b39d74a87452a53b5ae35118
+Train/Train/Pituitary/images/p (545).jpg,pituitary,3,ab5434953407399ec87f273c8ee36e15
+Train/Train/Pituitary/images/p (570).jpg,pituitary,3,ea8bd10492e003137e816400c2aeceb1
+Train/Train/Pituitary/images/p (571).jpg,pituitary,3,b9522d51feeee4bd0ad24b5999f69cdb
+Train/Train/Pituitary/images/p (577).jpg,pituitary,3,0b09caa0fbd3cc55eba640c8c49b2010
+Train/Train/Pituitary/images/p (590).jpg,pituitary,3,b64a5693635080e5ed21bea423198bfc
+Train/Train/Pituitary/images/p (596).jpg,pituitary,3,ebc7a09e10cc253b78156253bc5d06e3
+Train/Train/Pituitary/images/p (604).jpg,pituitary,3,4f729d1f77bb9590069e778c4ea19c7a
+Train/Train/Pituitary/images/p (609).jpg,pituitary,3,49a0f6ee8e17eb2e2a3a8d612231f74a
+Train/Train/Pituitary/images/p (611).jpg,pituitary,3,e004a4fe5b219a898cd6fa61d9c8706d
+Train/Train/Pituitary/images/p (62).jpg,pituitary,3,481e36ec6798f3a743579a2dcbd3e2e4
+Train/Train/Pituitary/images/p (620).jpg,pituitary,3,4d2417fd4e72a5e5869d4fc0080790ef
+Train/Train/Pituitary/images/p (621).jpg,pituitary,3,2bb809e7ef036a66a67d3fc94729c2c4
+Train/Train/Pituitary/images/p (626).jpg,pituitary,3,5a521e8208c54b86d4c979defab45c48
+Train/Train/Pituitary/images/p (637).jpg,pituitary,3,ebd8b1bd13930659e06d649c88bffdc4
+Train/Train/Pituitary/images/p (641).jpg,pituitary,3,dcda7b4aff07b4a934d2035756b4b6a6
+Train/Train/Pituitary/images/p (650).jpg,pituitary,3,ebe47628ded4ee406ebfc7dc8ec7ba0e
+Train/Train/Pituitary/images/p (677).jpg,pituitary,3,70dcff3f12be3d0e595b33385709dfde
+Train/Train/Pituitary/images/p (686).jpg,pituitary,3,b704cbb788b8efa608f8b3221552c69c
+Train/Train/Pituitary/images/p (696).jpg,pituitary,3,f18d8e96d5b5219ddf85595363647e20
+Train/Train/Pituitary/images/p (699).jpg,pituitary,3,0d1551cac77563ae4fcbd36368b3f974
+Train/Train/Pituitary/images/p (711).jpg,pituitary,3,9b5020b95f2bde4b413e347e997bcf8d
+Train/Train/Pituitary/images/p (712).jpg,pituitary,3,247df33cd776f3d36c5ea876730c908f
+Train/Train/Pituitary/images/p (722).jpg,pituitary,3,ed0d62952b71f55088beee8693c3eb50
+Train/Train/Pituitary/images/p (727).jpg,pituitary,3,b272199810b609e5bcd02c691e5fd4ea
+Train/Train/Pituitary/images/p (73).jpg,pituitary,3,963c17b84217495d72c6b4655195fb82
+Train/Train/Pituitary/images/p (731).jpg,pituitary,3,ae03d6d8b5e790a74e2795bc0efb78e8
+Train/Train/Pituitary/images/p (732).jpg,pituitary,3,53956fb936543060f9fe24c29671d30c
+Train/Train/Pituitary/images/p (746).jpg,pituitary,3,9309ea52242d9172f04f9c5ab076c843
+Train/Train/Pituitary/images/p (756).jpg,pituitary,3,af0c38d4c6553cb81905488cd95db4ad
+Train/Train/Pituitary/images/p (786).jpg,pituitary,3,62d58706b1eb9aac46d6a395b524b578
+Train/Train/Pituitary/images/p (816).jpg,pituitary,3,8d660ee9a5f75254224ac71f3ff7973a
+Train/Train/Pituitary/images/p (819).jpg,pituitary,3,f9682c65d14760aaae63984bcf740df8
+Train/Train/Pituitary/images/p (94).jpg,pituitary,3,8cda4284dd7e3f6ccfbd4c798f015c65
+Train/Train/Pituitary/images/Tr-pi_0762.jpg,pituitary,3,6fe049a85d728e6030a40786f84ff83f
+Train/Train/Pituitary/images/Tr-pi_0777.jpg,pituitary,3,f9a823c9163eb96c3fb99b5a9b234aab
+Train/Train/Pituitary/images/Tr-pi_0807.jpg,pituitary,3,742c5a42bee357af9520218d81dd197d
+Train/Train/Pituitary/images/Tr-pi_0847.jpg,pituitary,3,7ca9d7836bf9bd9c6be7c67a5ef81a58
+Train/Train/Pituitary/images/Tr-pi_0854.jpg,pituitary,3,bd53cf2f12384a6a42794eb89fca35e2
+Train/Train/Pituitary/images/Tr-pi_0857.jpg,pituitary,3,c752cc4707ff9e1d688f347563f69bd9
+Train/Train/Pituitary/images/Tr-pi_0864.jpg,pituitary,3,3d9aad2ddf5eef8bbc1dfa939d221ff3
+Train/Train/Pituitary/images/Tr-pi_0868.jpg,pituitary,3,028ab5ee72c5c2ba5366195a23f2d770
+Train/Train/Pituitary/images/Tr-pi_0882.jpg,pituitary,3,8bc7190bf645697870696a234309124c
+Train/Train/Pituitary/images/Tr-pi_0925.jpg,pituitary,3,f5aa9697ff25fc4af5ace846abffa50e
+Train/Train/Pituitary/images/Tr-pi_0934.jpg,pituitary,3,21c242bd74c2a653353d106273279da1
+Train/Train/Pituitary/images/Tr-pi_0975.jpg,pituitary,3,9bf463b40be065d39dfd4769bdfd1cfd
+Train/Train/Pituitary/images/Tr-pi_0991.jpg,pituitary,3,bc44589553260f9c1965a1a7b07f14b8
+Train/Train/Pituitary/images/Tr-pi_1020.jpg,pituitary,3,9bb26c8ed72bef9e70d2bf2152278870
+Train/Train/Pituitary/images/Tr-pi_1055.jpg,pituitary,3,19fdc04fc5c6b76f4ce19becf66821d4
+Train/Train/Pituitary/images/Tr-pi_1081.jpg,pituitary,3,5c1604ee24bc160b3c4c814e89054beb
+Train/Train/Pituitary/images/Tr-pi_1115.jpg,pituitary,3,6d23de540f327b6cdfd807aa548c0ec0
+Train/Train/Pituitary/images/Tr-pi_1185.jpg,pituitary,3,6d9812290229d3c76fc17f5fe468e02e
+Train/Train/Pituitary/images/Tr-pi_1307.jpg,pituitary,3,a7d7aa01cd858fe8290ed872c4e9ba9e
+Train/Train/Pituitary/images/Tr-pi_1375.jpg,pituitary,3,ef11ef132520968e3ed003a2c3451613
+Train/Train/Pituitary/images/Tr-pi_1385.jpg,pituitary,3,8062a9486a64a44e4990c2d909a835be

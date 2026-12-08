@@ -1,0 +1,7 @@
+label,train,val,test,train (balanced)
+glioma,2203.0,475.0,477.0,419.0
+meningioma,2145.0,459.0,453.0,419.0
+notumor,419.0,95.0,80.0,419.0
+pituitary,712.0,145.0,164.0,419.0
+total,5479.0,1174.0,1174.0,1676.0
+% of images,70.0,15.0,15.0,

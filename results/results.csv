@@ -1,0 +1,3 @@
+run_id,task,model,preprocessing,balancing,data_variant,train_images,epochs_run,params_M,train_minutes,accuracy,precision_macro,sensitivity_macro,specificity_macro,f1_macro,auc_macro_ovr,sensitivity_glioma,sensitivity_meningioma,sensitivity_notumor,sensitivity_pituitary
+baseline|inceptionv3|base_paper|imbalanced,baseline,inceptionv3,base_paper,augmentation only,imbalanced,5479,25,21.8,15.4,0.9949,0.9939,0.9906,0.9982,0.9922,0.9991,0.9979,0.9956,0.975,0.9939
+baseline|inceptionv3|base_paper|balanced,baseline,inceptionv3,base_paper,augmentation only,balanced,1676,16,21.8,5.2,0.9676,0.9593,0.9683,0.9881,0.9637,0.9969,0.9832,0.9514,0.975,0.9634

@@ -6,8 +6,8 @@ The same split and test set are used for all rows.
 ## 0. Baseline: base-paper pipeline on 4 classes (InceptionV3)
 | Train set | Train images | Accuracy | Precision | Recall | Specificity | Macro-F1 | AUC |
 |---|---|---|---|---|---|---|---|
-| Imbalanced | 5,479 | | | | | | |
-| Balanced (undersampled) | 1,676 | | | | | | |
+| Imbalanced | 5,479 | 0.9949 | 0.9939 | 0.9906 | 0.9982 | 0.9922 | 0.9991 |
+| Balanced (undersampled) | 1,676 | 0.9676 | 0.9593 | 0.9683 | 0.9881 | 0.9637 | 0.9969 |
 
 ## 1. Morphological operations
 | Method | Accuracy | Macro-F1 | AUC |
