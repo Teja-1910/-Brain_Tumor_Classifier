@@ -55,17 +55,20 @@ md(f"""# 01 · Baseline: dataset analysis, fixed split, base-paper preprocessing
 (Mohan Babu University, batch A6-14)
 
 **Base paper:** Pilaoon et al., IEEE 2025: binary glioma classification, morphological skull/artifact removal + CLAHE + augmentation,
-InceptionV3 best (99.73 %). This notebook re-creates that pipeline on our **4-class** problem. Its results are the first row of every
-"base paper vs ours" comparison table in the later tasks.
+InceptionV3 best (99.73 %). This notebook reproduces that pipeline on a **4-class** problem. Its results are the reference row of
+every "base paper vs ours" comparison in the subsequent experiments.
 
-| Section | Deliverable | Saved in `results/` |
+**Keywords:** brain tumor classification, MRI, deep learning, transfer learning, InceptionV3, morphological preprocessing,
+skull stripping, CLAHE, class imbalance, data augmentation
+
+| Section | Content | Saved in `results/` |
 |---|---|---|
 | 1 | Dataset analysis: name, source, totals, class counts (bar chart), 5 sample MRIs per class | `figures/dataset_*.png`, `tables/dataset_class_counts.csv` |
 | 2 | Base-paper preprocessing: original → skull removed (morphology) → CLAHE, plus its code | `figures/preprocessing_base_paper.png` |
 | 3 | Fixed 70/15/15 split: train/val/test CSVs and their class counts | `splits/*.csv`, `tables/split_class_counts.csv` |
 | 4 | InceptionV3 baseline: trained model, accuracy/precision/recall/F1/AUC, confusion matrix, loss/accuracy curves | `checkpoints/*.pth`, `tables/baseline_metrics.csv`, `figures/baseline_*.png` |
 
-**How to run on Kaggle:** *Add Input* → the dataset ([link]({DATASET_URL})), or just keep Internet on (it downloads itself).
+**Reproducibility (Kaggle):** *Add Input* → the dataset ([link]({DATASET_URL})), or just keep Internet on (it downloads itself).
 *Settings* → Accelerator **GPU T4 x2**, Internet **on**. Then *Save Version → Save & Run All*.
 The configuration cell must print `device=cuda`. With 2 GPUs the two trainings run at the same time (about 15–20 min)."""),
 
@@ -279,15 +282,15 @@ plt.tight_layout(); plt.savefig(FIG / "baseline_comparison.png", dpi=200); plt.s
 md("## 5 · Summary"),
 
 code("""imb, bal = table.loc["imbalanced"], table.loc["balanced"]
-print(f\"\"\"Baseline done. InceptionV3 with the base paper's pipeline (morphological skull removal + CLAHE + augmentation)
+print(f\"\"\"Baseline results. InceptionV3 with the base paper's pipeline (morphological skull removal + CLAHE + augmentation)
 gives {imb['Accuracy']:.2%} accuracy on the 4-class test set ({N_TEST} images), macro-F1 {imb['F1 (macro)']:.4f},
 AUC {imb['AUC (macro, one-vs-rest)']:.4f} when trained on the imbalanced training set ({int(imb['Training images'])} images).
 Trained on the balanced (undersampled) set ({int(bal['Training images'])} images) it gives {bal['Accuracy']:.2%} accuracy,
 macro-F1 {bal['F1 (macro)']:.4f}, AUC {bal['AUC (macro, one-vs-rest)']:.4f}.
 Dataset: {report['images_kept']} images after cleaning, imbalance {report['imbalance_ratio_max_to_min']} : 1.
-Next: our new morphology and enhancement methods.\"\"\")
+Next: the proposed morphology and enhancement methods.\"\"\")
 
-print("\\nDeliverables in", OUT)
+print("\\nSaved outputs in", OUT)
 for p in sorted(OUT.rglob("*")):
     if p.is_file() and "logs" not in p.parts:
         print(f"  {p.relative_to(OUT)}  ({p.stat().st_size / 1e6:.1f} MB)" if p.suffix == ".pth" else f"  {p.relative_to(OUT)}")"""),
@@ -299,6 +302,12 @@ def nb02_proposed_methods_cells():
     return [
 md("""# 02 · Proposed methods: preliminary experiments (base paper vs ours)
 
+This notebook introduces the proposed improvements to each stage of the base-paper pipeline (morphology, contrast
+enhancement, class balancing and model) and compares each one with the reproduced baseline under identical conditions.
+
+**Keywords:** brain tumor classification, MRI, morphological operations, top-hat transform, morphological gradient,
+gamma correction, unsharp masking, CLAHE, class imbalance, class-weighted loss, ConvNeXt V2, transfer learning
+
 | Component | Base paper | Proposed (this notebook) | Planned extension |
 |---|---|---|---|
 | 1. Morphological operations | skull/artifact removal | + top-hat/black-hat, + morphological gradient: before/after images | accuracy for every operation |
@@ -309,7 +318,7 @@ md("""# 02 · Proposed methods: preliminary experiments (base paper vs ours)
 Everything uses the fixed split, preprocessing and test set of notebook 01, so the baseline is the first row of every table.
 If the baseline results are not in `results/results.csv` yet, this notebook trains the baseline too.
 
-**Run on Kaggle:** Accelerator **GPU T4 x2**, Internet **on**, *Save Version → Save & Run All* (about 20–35 min).
+**Reproducibility (Kaggle):** Accelerator **GPU T4 x2**, Internet **on**, *Save Version → Save & Run All* (about 20–35 min).
 The configuration cell must print `device=cuda`."""),
 
 code(SETUP),
@@ -438,11 +447,11 @@ fig.suptitle(f"Image-quality measures ({len(sample)} test images, higher = more 
 fig.tight_layout(); fig.savefig(FIG / "enhancement_image_quality.png", dpi=200); plt.show()"""),
 
 # ------------------------------------------------------------------------- 3 + 4 training runs
-md("""## 3 + 4 · Training runs
+md("""## 3 · Class balancing and 4 · Model comparison: training runs
 
-* **Point 3:** InceptionV3 on the **imbalanced** training set with an **inverse-frequency class-weighted** cross-entropy loss
+* **Class balancing:** InceptionV3 on the **imbalanced** training set with an **inverse-frequency class-weighted** cross-entropy loss
   (rare classes, e.g. *no tumor*, count more in the loss), compared with the baseline (augmentation only).
-* **Point 4:** **ConvNeXt V2-Tiny** (2023, ImageNet-22k pretrained, 224 px) on the imbalanced and the balanced set, *short training*
+* **Model comparison:** **ConvNeXt V2-Tiny** (2023, ImageNet-22k pretrained, 224 px) on the imbalanced and the balanced set, *short training*
   (max 10 epochs, patience 4, AdamW lr 1e-4), compared with the InceptionV3 baseline.
 
 All runs use the base-paper preprocessing (cached once) and augmentation. With 2 GPUs, two runs train at the same time."""),
@@ -484,7 +493,7 @@ p3 = pd.DataFrame({"Base: augmentation only": row(base_jobs[0]["run_id"]), "Ours
 p3 = p3[[*METRICS, *[c for c in SENS if c in p3]]].rename(columns={**METRICS, **SENS}).astype(float)
 p3.loc["Δ (pts)"] = (p3.iloc[1] - p3.iloc[0]) * 100
 p3.to_csv(TAB / "balancing_comparison.csv")
-print("Point 3 · InceptionV3, imbalanced training set, test set")
+print("3 · Class balancing: InceptionV3, imbalanced training set, test set")
 display(p3.round(4))
 
 # ---- point 4: InceptionV3 vs ConvNeXt V2, imbalanced vs balanced
@@ -497,7 +506,7 @@ for v in VARIANTS:
                        "params (M)": r["params_M"], "epochs": r["epochs_run"], "train min": r["train_minutes"]})
 p4 = pd.DataFrame(p4).set_index(["training set", "model"])
 p4.to_csv(TAB / "model_comparison.csv")
-print("\\nPoint 4 · test set (ConvNeXt V2: short training)")
+print("\\n4 · Model comparison: test set (ConvNeXt V2: short training)")
 display(p4.round(4))
 
 fig, axes = plt.subplots(1, 2, figsize=(14, 4))
@@ -559,7 +568,7 @@ morphology, which is used only for skull/artifact removal?
 the fixed train/val/test split and the test-set metrics are exactly those of the baseline (notebook 01).
 Every pipeline runs on the **imbalanced** and the **balanced** training set: 4 × 2 = 8 trainings.
 
-**Run on Kaggle:** Accelerator **GPU T4 x2**, Internet **on**, then *Save Version → Save & Run All*.
+**Reproducibility (Kaggle):** Accelerator **GPU T4 x2**, Internet **on**, then *Save Version → Save & Run All*.
 With 2 GPUs, two trainings run at the same time. Check that the configuration cell prints `device=cuda` and `GPUs=2`."""),
 
 code(SETUP),
