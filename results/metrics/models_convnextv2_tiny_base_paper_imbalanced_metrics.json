@@ -1,0 +1,203 @@
+{
+  "run_id": "models|convnextv2_tiny|base_paper|imbalanced",
+  "job": {
+    "run_id": "models|convnextv2_tiny|base_paper|imbalanced",
+    "tag": "models_convnextv2_tiny_base_paper_imbalanced",
+    "task": "models",
+    "model": "convnextv2_tiny",
+    "pipeline": "base_paper",
+    "variant": "imbalanced",
+    "balancing": "augmentation only",
+    "class_weights": false,
+    "img_dir": "/kaggle/working/data/processed/base_paper_384",
+    "out_dir": "/kaggle/working/results",
+    "split_dir": "/kaggle/working/project/data/splits",
+    "epochs": 10,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "patience": 4,
+    "smoke": false
+  },
+  "train_images": 5479,
+  "metrics": {
+    "accuracy": 0.989778534923339,
+    "precision_macro": 0.9879092288870293,
+    "sensitivity_macro": 0.98837007302817,
+    "specificity_macro": 0.9964105288183598,
+    "f1_macro": 0.9880180689846452,
+    "auc_macro_ovr": 0.9988572717428268,
+    "per_class": {
+      "glioma": {
+        "precision": 0.9957805907172996,
+        "sensitivity": 0.989517819706499,
+        "specificity": 0.9971305595408895,
+        "f1": 0.9926393270241851,
+        "auc": 0.9980659850993627,
+        "support": 477
+      },
+      "meningioma": {
+        "precision": 0.9911504424778761,
+        "sensitivity": 0.9889624724061811,
+        "specificity": 0.9944521497919556,
+        "f1": 0.9900552486187846,
+        "auc": 0.9983803461589097,
+        "support": 453
+      },
+      "notumor": {
+        "precision": 1.0,
+        "sensitivity": 0.975,
+        "specificity": 1.0,
+        "f1": 0.9873417721518988,
+        "auc": 0.9998400365630713,
+        "support": 80
+      },
+      "pituitary": {
+        "precision": 0.9647058823529412,
+        "sensitivity": 1.0,
+        "specificity": 0.994059405940594,
+        "f1": 0.9820359281437125,
+        "auc": 0.9991427191499638,
+        "support": 164
+      }
+    },
+    "confusion_matrix": [
+      [
+        472,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        448,
+        0,
+        4
+      ],
+      [
+        1,
+        1,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        164
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5110896463718331,
+      "train_acc": 0.7922149122807017,
+      "train_f1": 0.7710683189511032,
+      "val_loss": 0.21105454530839823,
+      "val_acc": 0.9335604770017035,
+      "val_f1": 0.9189687975612768,
+      "lr": 0.0001,
+      "seconds": 80.8061420917511
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.14223367470311143,
+      "train_acc": 0.953764619883041,
+      "train_f1": 0.9491519452641302,
+      "val_loss": 0.11763173453208357,
+      "val_acc": 0.9684838160136287,
+      "val_f1": 0.9558231311170876,
+      "lr": 9.698463103929542e-05,
+      "seconds": 59.1423237323761
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08480756925909143,
+      "train_acc": 0.9736842105263158,
+      "train_f1": 0.9704182968708135,
+      "val_loss": 0.1879052315653005,
+      "val_acc": 0.9608177172061328,
+      "val_f1": 0.9370289635142102,
+      "lr": 8.83022221559489e-05,
+      "seconds": 59.131633043289185
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03858214926127105,
+      "train_acc": 0.9890350877192983,
+      "train_f1": 0.9871195693431672,
+      "val_loss": 0.13770157308198727,
+      "val_acc": 0.9727427597955707,
+      "val_f1": 0.9626622492572658,
+      "lr": 7.500000000000001e-05,
+      "seconds": 59.083916664123535
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.027060316189339285,
+      "train_acc": 0.9926900584795322,
+      "train_f1": 0.992395390147019,
+      "val_loss": 0.1078749558998643,
+      "val_acc": 0.9761499148211243,
+      "val_f1": 0.9672379851775103,
+      "lr": 5.868240888334653e-05,
+      "seconds": 59.42524456977844
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.005235950609571056,
+      "train_acc": 0.998172514619883,
+      "train_f1": 0.9986118151633979,
+      "val_loss": 0.10828349212568501,
+      "val_acc": 0.9787052810902896,
+      "val_f1": 0.9707303448038592,
+      "lr": 4.131759111665349e-05,
+      "seconds": 59.28250741958618
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0033326741111905952,
+      "train_acc": 0.9992690058479532,
+      "train_f1": 0.9991857459027716,
+      "val_loss": 0.08076366685739214,
+      "val_acc": 0.9872231686541738,
+      "val_f1": 0.9808429719720794,
+      "lr": 2.500000000000001e-05,
+      "seconds": 58.61189889907837
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.001636918612390931,
+      "train_acc": 0.9996345029239766,
+      "train_f1": 0.9996507703778442,
+      "val_loss": 0.0863067436664051,
+      "val_acc": 0.9863713798977853,
+      "val_f1": 0.9792070990529753,
+      "lr": 1.1697777844051105e-05,
+      "seconds": 58.95653772354126
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0008856372047237486,
+      "train_acc": 0.9998172514619883,
+      "train_f1": 0.9997658899622057,
+      "val_loss": 0.08273361509013763,
+      "val_acc": 0.985519591141397,
+      "val_f1": 0.9792187723104275,
+      "lr": 3.0153689607045845e-06,
+      "seconds": 57.72504019737244
+    },
+    {
+      "epoch": 10,
+      "train_loss": 7.053900357575445e-05,
+      "train_acc": 1.0,
+      "train_f1": 1.0,
+      "val_loss": 0.0822993822562789,
+      "val_acc": 0.985519591141397,
+      "val_f1": 0.9792187723104275,
+      "lr": 0.0,
+      "seconds": 57.64522624015808
+    }
+  ]
+}
