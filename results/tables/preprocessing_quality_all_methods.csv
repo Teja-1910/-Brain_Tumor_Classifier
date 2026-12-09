@@ -1,0 +1,11 @@
+method,RMS contrast,sharpness (Laplacian var.),entropy (bits)
+no enhancement,0.11,263.532,6.37
+Base: CLAHE (base paper),0.218,424.78,6.252
+Ours: + opening/closing,0.211,244.79,6.167
+Ours: + top-hat/black-hat,0.247,1207.206,6.459
+Ours: + morphological gradient,0.221,516.379,6.297
+Ours: all three combined,0.242,805.525,6.46
+Ours: gamma + CLAHE,0.234,444.473,6.254
+Ours: unsharp masking + CLAHE,0.232,992.46,6.362
+Ours: bilateral denoise + CLAHE,0.214,216.782,6.303
+Ours: NLM denoise + CLAHE,0.212,343.239,6.145

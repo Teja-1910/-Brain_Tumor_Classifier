@@ -1,0 +1,7 @@
+training set,model,macro AUC,AUC: glioma,AUC: meningioma,AUC: notumor,AUC: pituitary
+imbalanced,Base paper: InceptionV3,0.9991,0.9992,0.9981,0.9999,0.9994
+imbalanced,Ours: ConvNeXt V2,0.9984,0.9987,0.9966,0.9999,0.9986
+imbalanced,Ours: DINOv3,0.9994,0.9995,0.9996,0.9988,0.9998
+balanced,Base paper: InceptionV3,0.9969,0.998,0.993,0.9995,0.9971
+balanced,Ours: ConvNeXt V2,0.9979,0.9969,0.996,0.9997,0.9991
+balanced,Ours: DINOv3,0.9975,0.9965,0.9951,0.9999,0.9985
