@@ -1,0 +1,6 @@
+training set,group,method,Accuracy,F1 (macro),AUC,Recall: notumor
+imbalanced,Augmentation only (base paper),Augmentation only (base paper),0.9949,0.9922,0.9991,0.975
+imbalanced,Best augmentation-based (ours),Mixup / CutMix,0.9898,0.988,0.9982,0.9875
+imbalanced,Best statistical (ours),SMOTE on CNN features,0.9957,0.9932,0.999,0.975
+balanced,Best augmentation-based (ours),Mixup / CutMix,0.9591,0.9581,0.9964,0.975
+balanced,Best statistical (ours),Undersampling + augmentation (balanced set),0.9676,0.9637,0.9969,0.975

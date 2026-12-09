@@ -10,3 +10,9 @@ ours_full|dinov3_vitb16|ours_unsharp_clahe|imbalanced|cw,ours_full,dinov3_vitb16
 ours_full|dinov3_vitb16|ours_unsharp_clahe|balanced,ours_full,dinov3_vitb16,ours_unsharp_clahe,augmentation only,balanced,1676,12,85.6,5.6,0.971,0.9682,0.9737,0.9891,0.9709,0.9975,0.9623,0.9757,0.975,0.9817
 ours_full|convnextv2_tiny|ours_unsharp_clahe|imbalanced|cw,ours_full,convnextv2_tiny,ours_unsharp_clahe,class-weighted CE,imbalanced,5479,15,27.9,15.0,0.9889,0.9884,0.9852,0.9959,0.9866,0.9984,0.9937,0.9845,0.9625,1.0
 ours_full|convnextv2_tiny|ours_unsharp_clahe|balanced,ours_full,convnextv2_tiny,ours_unsharp_clahe,augmentation only,balanced,1676,13,27.9,4.6,0.9727,0.9708,0.9773,0.99,0.9739,0.9979,0.9644,0.9757,0.9875,0.9817
+balancing|inceptionv3|base_paper|imbalanced|mix,balancing,inceptionv3,base_paper,Mixup/CutMix,imbalanced,5479,17,21.8,11.7,0.9898,0.9879,0.988,0.9962,0.988,0.9982,0.9937,0.989,0.9875,0.9817
+balancing|inceptionv3|base_paper|imbalanced|focal,balancing,inceptionv3,base_paper,focal loss,imbalanced,5479,24,21.8,14.7,0.9881,0.9876,0.9889,0.9956,0.9882,0.999,0.9895,0.9845,0.9875,0.9939
+balancing|inceptionv3|base_paper|balanced|focal,balancing,inceptionv3,base_paper,focal loss,balanced,1676,18,21.8,4.2,0.9549,0.9474,0.9686,0.9834,0.9575,0.9971,0.9455,0.947,1.0,0.9817
+balancing|inceptionv3|base_paper|imbalanced|sampler,balancing,inceptionv3,base_paper,weighted sampler,imbalanced,5479,15,21.8,10.4,0.9847,0.9742,0.9799,0.995,0.9768,0.9981,0.9916,0.9779,0.95,1.0
+balancing|inceptionv3|base_paper|balanced|mix,balancing,inceptionv3,base_paper,Mixup/CutMix,balanced,1676,25,21.8,7.4,0.9591,0.9499,0.9671,0.9852,0.9581,0.9964,0.9518,0.9536,0.975,0.9878
+balancing|inceptionv3|base_paper|imbalanced|smote,balancing,inceptionv3,base_paper,SMOTE on CNN features,imbalanced,5479,200,21.8,0.8,0.9957,0.9944,0.9921,0.9986,0.9932,0.999,0.9979,0.9956,0.975,1.0

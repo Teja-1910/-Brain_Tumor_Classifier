@@ -64,6 +64,7 @@ notebooks/
   02_proposed_methods.ipynb   proposed methods: morphology, enhancement, class weights, ConvNeXt V2
   03_new_models.ipynb         ConvNeXt V2 and DINOv3 on the proposed pipeline vs the base paper
   04_roc_and_preprocessing_methods.ipynb   ROC curves; every morphology and enhancement method with image quality
+  05_class_balancing.ipynb    augmentation (base paper) vs Mixup/CutMix, class weights, focal loss, weighted sampler, SMOTE
 results/                      figures/, tables/, metrics/, splits/, results.csv; checkpoints/*.pth (git-ignored)
 src/
   config.py                   classes, paths, dataset auto-location (local / Kaggle / Colab)
