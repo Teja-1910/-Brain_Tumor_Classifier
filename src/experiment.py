@@ -29,13 +29,24 @@ ROOT = Path(__file__).resolve().parent.parent
 def make_job(*, task: str, model: str, pipeline: str, variant: str, img_dir: str | Path, out_dir: str | Path,
              split_dir: str | Path, balancing: str = "augmentation only", epochs: int = 25, batch_size: int = 32,
              lr: float = 2e-4, weight_decay: float = 1e-4, patience: int = 6, smoke: bool = False,
-             class_weights: bool = False) -> dict:
-    """class_weights=True: inverse-frequency weighted cross-entropy."""
-    if class_weights and balancing == "augmentation only":
-        balancing = "class-weighted CE"
-    run_id = f"{task}|{model}|{pipeline}|{variant}" + ("|cw" if class_weights else "")
+             class_weights: bool = False, loss: str = "ce", sampler: bool = False, mix: bool = False,
+             smote: bool = False, backbone_ckpt: str | Path | None = None) -> dict:
+    """Balancing options (base paper = augmentation only, the default):
+    class_weights: inverse-frequency weighted cross-entropy      loss="focal": focal loss (gamma 2)
+    sampler: class-balanced WeightedRandomSampler                mix: Mixup / CutMix on every training batch
+    smote: SMOTE on CNN features of the trained model `backbone_ckpt`, then the final layer is retrained."""
+    names = [n for n, on in [("class-weighted CE", class_weights), ("focal loss", loss == "focal"),
+                             ("weighted sampler", sampler), ("Mixup/CutMix", mix),
+                             ("SMOTE on CNN features", smote)] if on]
+    if names and balancing == "augmentation only":
+        balancing = " + ".join(names)
+    suffix = "".join(s for s, on in [("|cw", class_weights), ("|focal", loss == "focal"), ("|sampler", sampler),
+                                      ("|mix", mix), ("|smote", smote)] if on)
+    run_id = f"{task}|{model}|{pipeline}|{variant}" + suffix
     return {"run_id": run_id, "tag": run_id.replace("|", "_"), "task": task, "model": model,
             "pipeline": pipeline, "variant": variant, "balancing": balancing, "class_weights": class_weights,
+            "loss": loss, "sampler": sampler, "mix": mix, "smote": smote,
+            "backbone_ckpt": str(backbone_ckpt) if backbone_ckpt else None,
             "img_dir": str(img_dir),
             "out_dir": str(out_dir), "split_dir": str(split_dir), "epochs": epochs, "batch_size": batch_size,
             "lr": lr, "weight_decay": weight_decay, "patience": patience, "smoke": smoke}
@@ -87,27 +98,43 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
     def ds(df, train):
         return MRIDataset(df, job["img_dir"], build_transforms(size, mean, std, train=train))
 
-    train_dl = DataLoader(ds(train_df, True), batch_size=bs, shuffle=True, drop_last=True, **common)
+    if job.get("sampler"):  # every class is drawn equally often (with replacement); epoch length unchanged
+        from torch.utils.data import WeightedRandomSampler
+        counts = np.bincount(train_df["y"], minlength=NUM_CLASSES)
+        weights = torch.as_tensor(1.0 / counts[train_df["y"].to_numpy()], dtype=torch.double)
+        gen = torch.Generator().manual_seed(SEED)
+        train_dl = DataLoader(ds(train_df, True), batch_size=bs, drop_last=True, generator=gen,
+                              sampler=WeightedRandomSampler(weights, len(train_df), replacement=True, generator=gen),
+                              **common)
+    else:
+        train_dl = DataLoader(ds(train_df, True), batch_size=bs, shuffle=True, drop_last=True, **common)
     val_dl = DataLoader(ds(splits["val"], False), batch_size=bs * 2, **common)
     test_dl = DataLoader(ds(splits["test"], False), batch_size=bs * 2, num_workers=num_workers)
 
     print(f"\n=== {job['run_id']} | train {len(train_df)} | {count_params(model):.1f}M params | "
           f"input {size}px | device {device} ===", flush=True)
-    criterion = None
+    w = None
     if job.get("class_weights"):
         w = class_weights_from_targets(train_df["y"].to_numpy(), NUM_CLASSES)
         print("class weights:", dict(zip(CLASSES, w.round(decimals=3).tolist())), flush=True)
-        criterion = build_loss("ce", class_weights=w)
+    criterion = build_loss(job.get("loss", "ce"), class_weights=w)
     t0 = time.time()
-    history = fit(model, train_dl, val_dl, device, ckpt_dir / f"{job['tag']}.pth", epochs=job["epochs"],
-                  lr=job["lr"], weight_decay=job["weight_decay"], patience=job["patience"], criterion=criterion,
-                  max_steps_per_epoch=2 if job["smoke"] else None)
+    extra = {}
+    if job.get("smote"):
+        # train set without augmentation, for feature extraction
+        feat_dl = DataLoader(ds(train_df, False), batch_size=bs * 2, num_workers=num_workers)
+        history, extra = smote_head(model, job, feat_dl, val_dl, device, ckpt_dir / f"{job['tag']}.pth")
+    else:
+        history = fit(model, train_dl, val_dl, device, ckpt_dir / f"{job['tag']}.pth", epochs=job["epochs"],
+                      lr=job["lr"], weight_decay=job["weight_decay"], patience=job["patience"], criterion=criterion,
+                      max_steps_per_epoch=2 if job["smoke"] else None, mix=job.get("mix", False))
     train_minutes = (time.time() - t0) / 60
 
     y_true, probs = predict(model, test_dl, device)
     m = compute_metrics(y_true, probs)
     pd.DataFrame(history).to_csv(res_dir / f"{job['tag']}_history.csv", index=False)
-    save_json({"run_id": job["run_id"], "job": job, "train_images": len(train_df), "metrics": m, "history": history},
+    save_json({"run_id": job["run_id"], "job": job, "train_images": len(train_df), **extra, "metrics": m,
+               "history": history},
               res_dir / f"{job['tag']}_metrics.json")
     np.save(res_dir / f"{job['tag']}_test_probs.npy", probs)
     np.save(res_dir / f"{job['tag']}_test_labels.npy", y_true)
@@ -122,6 +149,83 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
     if device.type == "cuda":
         torch.cuda.empty_cache()
     return m
+
+
+def _features(model, loader, device):
+    """Penultimate-layer CNN features (after global pooling) and labels for every image in `loader`."""
+    import torch
+    model.eval()
+    feats, ys = [], []
+    with torch.no_grad(), torch.autocast(device.type, enabled=device.type == "cuda"):
+        for x, y in loader:
+            f = model.forward_head(model.forward_features(x.to(device)), pre_logits=True)
+            feats.append(f.float().cpu())
+            ys.append(y)
+    return torch.cat(feats).numpy(), torch.cat(ys).numpy()
+
+
+def smote_head(model, job, feat_dl, val_dl, device, ckpt_path, epochs: int = 200, lr: float = 1e-3):
+    """SMOTE on CNN features.
+
+    1. Load the trained network `job["backbone_ckpt"]` (the base-paper model trained on the same data).
+    2. Extract its features for the training images and oversample the minority classes with SMOTE
+       (synthetic samples on the line between a sample and one of its 5 nearest same-class neighbours).
+    3. Retrain only the final (linear) layer on the balanced features; keep the epoch with the best
+       validation macro-F1. The convolutional layers are unchanged."""
+    import torch
+    import torch.nn as nn
+    from imblearn.over_sampling import SMOTE
+    from sklearn.metrics import f1_score
+    from .config import SEED
+
+    if job.get("backbone_ckpt") and Path(job["backbone_ckpt"]).exists():
+        model.load_state_dict(torch.load(job["backbone_ckpt"], map_location="cpu"))
+    elif not job["smoke"]:
+        raise FileNotFoundError(f"backbone checkpoint not found: {job.get('backbone_ckpt')}")
+    model.to(device)
+    xtr, ytr = _features(model, feat_dl, device)
+    xva, yva = _features(model, val_dl, device)
+    before = np.bincount(ytr, minlength=4).tolist()
+    k = max(1, min(5, int(np.bincount(ytr).min()) - 1))
+    xs, ys = SMOTE(k_neighbors=k, random_state=SEED).fit_resample(xtr, ytr)
+    after = np.bincount(ys, minlength=4).tolist()
+    print(f"SMOTE: class counts {before} -> {after} ({len(ys) - len(ytr)} synthetic feature vectors)", flush=True)
+
+    head = model.get_classifier()
+    xs_t, ys_t = torch.tensor(xs, device=device), torch.tensor(ys, device=device)
+    xva_t = torch.tensor(xva, device=device)
+    opt = torch.optim.AdamW(head.parameters(), lr=lr, weight_decay=1e-4)
+    ce = nn.CrossEntropyLoss()
+    gen = torch.Generator(device="cpu").manual_seed(SEED)
+    history, best = [], -1.0
+    for ep in range(1, epochs + 1):
+        head.train()
+        perm = torch.randperm(len(ys_t), generator=gen).to(device)
+        tot = 0.0
+        for i in range(0, len(perm), 256):
+            idx = perm[i:i + 256]
+            loss = ce(head(xs_t[idx]), ys_t[idx])
+            opt.zero_grad(set_to_none=True)
+            loss.backward()
+            opt.step()
+            tot += loss.item() * len(idx)
+        head.eval()
+        with torch.no_grad():
+            tr_pred = head(xs_t).argmax(1).cpu().numpy()
+            va_logits = head(xva_t)
+            va_loss = ce(va_logits, torch.tensor(yva, device=device)).item()
+            va_pred = va_logits.argmax(1).cpu().numpy()
+        row = {"epoch": ep, "train_loss": tot / len(ys_t), "train_acc": float((tr_pred == ys).mean()),
+               "train_f1": float(f1_score(ys, tr_pred, average="macro")), "val_loss": va_loss,
+               "val_acc": float((va_pred == yva).mean()), "val_f1": float(f1_score(yva, va_pred, average="macro")),
+               "lr": lr, "seconds": 0.0}
+        history.append(row)
+        if row["val_f1"] > best:
+            best = row["val_f1"]
+            torch.save(model.state_dict(), ckpt_path)
+    model.load_state_dict(torch.load(ckpt_path, map_location=device))
+    print(f"final layer retrained on SMOTE features: best val macro-F1 {best:.4f}", flush=True)
+    return history, {"smote_class_counts_before": before, "smote_class_counts_after": after}
 
 
 def merge_results(sources: list[Path], dest: str | Path) -> pd.DataFrame:
