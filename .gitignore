@@ -17,9 +17,3 @@ results_smoke/
 results/smoke_results*.csv
 results/results_worker*.csv
 outputs/
-
-# Local-only developer files (not part of the published project)
-CLAUDE.md
-scripts/build_notebooks.py
-scripts/document_notebooks.py
-docs/figures/
