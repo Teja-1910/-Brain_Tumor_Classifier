@@ -1,0 +1,7 @@
+training set,method,Accuracy,Precision,Recall,Specificity,F1 (macro),AUC,Recall: no tumor,params (M),epochs
+imbalanced,Base paper: InceptionV3,0.9949,0.9939,0.9906,0.9982,0.9922,0.9991,0.975,21.8,25
+imbalanced,Ours: DINOv3 ViT-B/16,0.9915,0.9916,0.9839,0.9968,0.9877,0.9994,0.9625,85.6,25
+imbalanced,Ours: ConvNeXt V2-Tiny,0.9889,0.9884,0.9852,0.9959,0.9866,0.9984,0.9625,27.9,15
+balanced,Base paper: InceptionV3,0.9676,0.9593,0.9683,0.9881,0.9637,0.9969,0.975,21.8,16
+balanced,Ours: DINOv3 ViT-B/16,0.971,0.9682,0.9737,0.9891,0.9709,0.9975,0.975,85.6,12
+balanced,Ours: ConvNeXt V2-Tiny,0.9727,0.9708,0.9773,0.99,0.9739,0.9979,0.9875,27.9,13
