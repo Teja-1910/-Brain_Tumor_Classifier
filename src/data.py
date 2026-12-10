@@ -184,8 +184,43 @@ class MRIDataset(Dataset):
 
 
 # --------------------------------------------------------------------------- transforms
+ADVANCED_AUGMENTATIONS = ("randaugment", "trivialaugment", "augmix")
+
+
+class _TorchvisionAugment:
+    """Learned / randomised augmentation policies for deep networks (torchvision), on top of a random resized crop.
+
+    randaugment    (Cubuk et al., 2020): 2 random operations from 14 (rotate, shear, contrast, equalize, ...) per image
+    trivialaugment (Muller & Hutter, 2021): 1 random operation with a random strength per image, no tuning needed
+    augmix         (Hendrycks et al., 2020): several augmentation chains mixed together, keeps the image realistic
+    random_erasing (Zhong et al., 2020): hides a random rectangle, so the model cannot rely on one small region
+    The batch-level CutMix / Mixup is applied in the training loop (train.mix_batch)."""
+
+    def __init__(self, img_size: int, mean, std, policy: str, random_erasing: float = 0.25):
+        import torch
+        from torchvision.transforms import v2 as T
+
+        auto = {"randaugment": lambda: T.RandAugment(num_ops=2, magnitude=9),
+                "trivialaugment": T.TrivialAugmentWide, "augmix": lambda: T.AugMix(severity=3)}[policy]()
+        self.tf = T.Compose([
+            T.ToImage(),
+            T.RandomResizedCrop(img_size, scale=(0.7, 1.0), ratio=(0.9, 1.1), antialias=True),
+            T.RandomHorizontalFlip(),
+            auto,
+            T.ToDtype(torch.float32, scale=True),
+            T.Normalize(mean=list(mean), std=list(std)),
+            T.RandomErasing(p=random_erasing, value=0),
+        ])
+
+    def __call__(self, image):
+        return {"image": self.tf(image).as_subclass(__import__("torch").Tensor)}
+
+
 def build_transforms(img_size: int, mean, std, train: bool, augment: str = "base_paper"):
-    """Albumentations pipelines. `base_paper` = rotation/flip/zoom/shift/brightness as in Pilaoon et al."""
+    """`base_paper` = rotation/flip/zoom/shift/brightness as in Pilaoon et al. (Albumentations).
+    `randaugment` / `trivialaugment` / `augmix` = advanced deep-learning augmentation (see _TorchvisionAugment)."""
+    if train and augment in ADVANCED_AUGMENTATIONS:
+        return _TorchvisionAugment(img_size, mean, std, augment)
     import albumentations as A
     from albumentations.pytorch import ToTensorV2
 

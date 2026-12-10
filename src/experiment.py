@@ -30,11 +30,16 @@ def make_job(*, task: str, model: str, pipeline: str, variant: str, img_dir: str
              split_dir: str | Path, balancing: str = "augmentation only", epochs: int = 25, batch_size: int = 32,
              lr: float = 2e-4, weight_decay: float = 1e-4, patience: int = 6, smoke: bool = False,
              class_weights: bool = False, loss: str = "ce", sampler: bool = False, mix: bool = False,
-             smote: bool = False, backbone_ckpt: str | Path | None = None) -> dict:
+             smote: bool = False, backbone_ckpt: str | Path | None = None, seed: int = 42,
+             augment: str = "base_paper", ema_decay: float | None = None, label_smoothing: float = 0.0,
+             mix_prob: float = 1.0, tta: bool = False, drop_path_rate: float | None = None) -> dict:
     """Balancing options (base paper = augmentation only, the default):
     class_weights: inverse-frequency weighted cross-entropy      loss="focal": focal loss (gamma 2)
     sampler: class-balanced WeightedRandomSampler                mix: Mixup / CutMix on every training batch
-    smote: SMOTE on CNN features of the trained model `backbone_ckpt`, then the final layer is retrained."""
+    smote: SMOTE on CNN features of the trained model `backbone_ckpt`, then the final layer is retrained.
+    Training recipe (defaults = the baseline): augment ('base_paper' or an advanced policy, see data.build_transforms),
+    ema_decay (weight averaging), label_smoothing, mix_prob (share of batches with Mixup/CutMix), tta (test-time
+    flip averaging), drop_path_rate (stochastic depth), seed (repeat a run with another random seed)."""
     names = [n for n, on in [("class-weighted CE", class_weights), ("focal loss", loss == "focal"),
                              ("weighted sampler", sampler), ("Mixup/CutMix", mix),
                              ("SMOTE on CNN features", smote)] if on]
@@ -42,6 +47,10 @@ def make_job(*, task: str, model: str, pipeline: str, variant: str, img_dir: str
         balancing = " + ".join(names)
     suffix = "".join(s for s, on in [("|cw", class_weights), ("|focal", loss == "focal"), ("|sampler", sampler),
                                       ("|mix", mix), ("|smote", smote)] if on)
+    if augment != "base_paper":
+        suffix += f"|{augment}"
+    if seed != 42:
+        suffix += f"|s{seed}"
     run_id = f"{task}|{model}|{pipeline}|{variant}" + suffix
     return {"run_id": run_id, "tag": run_id.replace("|", "_"), "task": task, "model": model,
             "pipeline": pipeline, "variant": variant, "balancing": balancing, "class_weights": class_weights,
@@ -49,7 +58,9 @@ def make_job(*, task: str, model: str, pipeline: str, variant: str, img_dir: str
             "backbone_ckpt": str(backbone_ckpt) if backbone_ckpt else None,
             "img_dir": str(img_dir),
             "out_dir": str(out_dir), "split_dir": str(split_dir), "epochs": epochs, "batch_size": batch_size,
-            "lr": lr, "weight_decay": weight_decay, "patience": patience, "smoke": smoke}
+            "lr": lr, "weight_decay": weight_decay, "patience": patience, "smoke": smoke, "seed": seed,
+            "augment": augment, "ema_decay": ema_decay, "label_smoothing": label_smoothing, "mix_prob": mix_prob,
+            "tta": tta, "drop_path_rate": drop_path_rate}
 
 
 def smoke_subset(splits: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
@@ -78,7 +89,7 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
     from .train import build_loss, class_weights_from_targets, fit
     from .utils import get_device, save_json, seed_everything
 
-    seed_everything(SEED)
+    seed_everything(job.get("seed", SEED))
     device = get_device()
     if num_workers is None:
         num_workers = 0 if os.name == "nt" else 4
@@ -88,7 +99,7 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
         d.mkdir(parents=True, exist_ok=True)
 
     splits = load_job_splits(job)
-    model, dcfg = build_model(job["model"], pretrained=True)
+    model, dcfg = build_model(job["model"], pretrained=True, drop_path_rate=job.get("drop_path_rate"))
     size, mean, std = dcfg["img_size"], dcfg["mean"], dcfg["std"]
     train_df = splits[f"train_{job['variant']}"]
     bs = job["batch_size"]
@@ -96,13 +107,14 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
                   persistent_workers=num_workers > 0)
 
     def ds(df, train):
-        return MRIDataset(df, job["img_dir"], build_transforms(size, mean, std, train=train))
+        return MRIDataset(df, job["img_dir"], build_transforms(size, mean, std, train=train,
+                                                               augment=job.get("augment", "base_paper")))
 
     if job.get("sampler"):  # every class is drawn equally often (with replacement); epoch length unchanged
         from torch.utils.data import WeightedRandomSampler
         counts = np.bincount(train_df["y"], minlength=NUM_CLASSES)
         weights = torch.as_tensor(1.0 / counts[train_df["y"].to_numpy()], dtype=torch.double)
-        gen = torch.Generator().manual_seed(SEED)
+        gen = torch.Generator().manual_seed(job.get("seed", SEED))
         train_dl = DataLoader(ds(train_df, True), batch_size=bs, drop_last=True, generator=gen,
                               sampler=WeightedRandomSampler(weights, len(train_df), replacement=True, generator=gen),
                               **common)
@@ -117,7 +129,7 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
     if job.get("class_weights"):
         w = class_weights_from_targets(train_df["y"].to_numpy(), NUM_CLASSES)
         print("class weights:", dict(zip(CLASSES, w.round(decimals=3).tolist())), flush=True)
-    criterion = build_loss(job.get("loss", "ce"), class_weights=w)
+    criterion = build_loss(job.get("loss", "ce"), class_weights=w, label_smoothing=job.get("label_smoothing", 0.0))
     t0 = time.time()
     extra = {}
     if job.get("smote"):
@@ -127,10 +139,11 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
     else:
         history = fit(model, train_dl, val_dl, device, ckpt_dir / f"{job['tag']}.pth", epochs=job["epochs"],
                       lr=job["lr"], weight_decay=job["weight_decay"], patience=job["patience"], criterion=criterion,
-                      max_steps_per_epoch=2 if job["smoke"] else None, mix=job.get("mix", False))
+                      max_steps_per_epoch=2 if job["smoke"] else None, mix=job.get("mix", False),
+                      mix_prob=job.get("mix_prob", 1.0), ema_decay=job.get("ema_decay"))
     train_minutes = (time.time() - t0) / 60
 
-    y_true, probs = predict(model, test_dl, device)
+    y_true, probs = predict(model, test_dl, device, tta=job.get("tta", False))
     m = compute_metrics(y_true, probs)
     pd.DataFrame(history).to_csv(res_dir / f"{job['tag']}_history.csv", index=False)
     save_json({"run_id": job["run_id"], "job": job, "train_images": len(train_df), **extra, "metrics": m,

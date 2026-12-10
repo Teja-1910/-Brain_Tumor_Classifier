@@ -14,14 +14,19 @@ from .config import CLASSES
 
 
 @torch.no_grad()
-def predict(model, loader, device) -> tuple[np.ndarray, np.ndarray]:
+def predict(model, loader, device, tta: bool = False) -> tuple[np.ndarray, np.ndarray]:
+    """Class probabilities for every image. tta=True: test-time augmentation, the probabilities of the image and of
+    its left-right mirror are averaged (the training used horizontal flips, so both views are equally valid)."""
     model.eval().to(device)
     probs, targets = [], []
     for x, y in loader:
         fmt = torch.channels_last if device.type == "cuda" else torch.contiguous_format
+        x = x.to(device, memory_format=fmt)
         with torch.autocast(device.type, enabled=device.type == "cuda"):
-            logits = model(x.to(device, memory_format=fmt))
-        probs.append(torch.softmax(logits.float(), 1).cpu())
+            p = torch.softmax(model(x).float(), 1)
+            if tta:
+                p = (p + torch.softmax(model(torch.flip(x, dims=[3])).float(), 1)) / 2
+        probs.append(p.cpu())
         targets.append(y)
     return torch.cat(targets).numpy(), torch.cat(probs).numpy()
 

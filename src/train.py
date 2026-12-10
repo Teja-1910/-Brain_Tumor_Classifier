@@ -74,7 +74,7 @@ def _cosine_with_warmup(optimizer, warmup_steps: int, total_steps: int):
 
 
 def run_epoch(model, loader, criterion, device, optimizer=None, scheduler=None, scaler=None, desc="",
-              mix: bool = False):
+              mix: bool = False, mix_prob: float = 1.0, ema=None):
     train = optimizer is not None
     model.train(train)
     use_amp = device.type == "cuda"
@@ -83,11 +83,12 @@ def run_epoch(model, loader, criterion, device, optimizer=None, scheduler=None, 
     for x, y in tqdm(loader, desc=desc, leave=False):
         x = x.to(device, non_blocking=True, memory_format=fmt)
         y = y.to(device, non_blocking=True)
-        if train and mix:  # Mixup / CutMix on the training batch
+        mixed = train and mix and np.random.rand() < mix_prob
+        if mixed:  # Mixup / CutMix on the training batch
             x, y_a, y_b, lam = mix_batch(x, y)
         with torch.set_grad_enabled(train), torch.autocast(device.type, enabled=use_amp):
             logits = model(x)
-            if train and mix:
+            if mixed:
                 loss = lam * criterion(logits, y_a) + (1 - lam) * criterion(logits, y_b)
             else:
                 loss = criterion(logits, y)
@@ -99,6 +100,8 @@ def run_epoch(model, loader, criterion, device, optimizer=None, scheduler=None, 
             scaler.step(optimizer)
             scaler.update()
             scheduler.step()
+            if ema is not None:
+                ema.update(model, step=scheduler.last_epoch)  # warm-up: short average at first
         total_loss += loss.item() * len(y)
         preds.append(logits.argmax(1).cpu())
         targets.append(y.cpu())
@@ -113,8 +116,11 @@ def run_epoch(model, loader, criterion, device, optimizer=None, scheduler=None, 
 def fit(model, train_loader, val_loader, device, ckpt_path: str | Path, epochs: int = 25,
         lr: float = 2e-4, weight_decay: float = 1e-4, warmup_epochs: int = 1, patience: int = 6,
         criterion: nn.Module | None = None, max_steps_per_epoch: int | None = None,
-        mix: bool = False) -> list[dict]:
-    """Train and keep the checkpoint with the best validation macro-F1. Returns per-epoch history."""
+        mix: bool = False, mix_prob: float = 1.0, ema_decay: float | None = None) -> list[dict]:
+    """Train and keep the checkpoint with the best validation macro-F1. Returns per-epoch history.
+
+    ema_decay: keep an exponential moving average of the weights (Polyak averaging, e.g. 0.999); the averaged model is
+    the one validated and saved. It is smoother than the last weights and usually generalises better."""
     # channels_last speeds up convolutions with mixed precision on tensor-core GPUs such as the T4.
     model.to(device, memory_format=torch.channels_last if device.type == "cuda" else torch.contiguous_format)
     criterion = (criterion or build_loss("ce")).to(device)
@@ -133,12 +139,18 @@ def fit(model, train_loader, val_loader, device, ckpt_path: str | Path, epochs: 
             def __len__(self): return min(len(self.dl), self.n)
         train_loader = _Trunc(train_loader, max_steps_per_epoch)
 
+    ema = None
+    if ema_decay:
+        from timm.utils import ModelEmaV3
+        ema = ModelEmaV3(model, decay=ema_decay, use_warmup=True)
+    eval_model = ema.module if ema is not None else model
+
     history, best_f1, bad_epochs = [], -1.0, 0
     for epoch in range(1, epochs + 1):
         t0 = time.time()
         tr = run_epoch(model, train_loader, criterion, device, optimizer, scheduler, scaler, f"train {epoch}",
-                       mix=mix)
-        va = run_epoch(model, val_loader, criterion, device, desc=f"val {epoch}")
+                       mix=mix, mix_prob=mix_prob, ema=ema)
+        va = run_epoch(eval_model, val_loader, criterion, device, desc=f"val {epoch}")
         row = {"epoch": epoch, "train_loss": tr["loss"], "train_acc": tr["acc"], "train_f1": tr["f1"],
                "val_loss": va["loss"], "val_acc": va["acc"], "val_f1": va["f1"],
                "lr": optimizer.param_groups[0]["lr"], "seconds": time.time() - t0}
@@ -146,7 +158,7 @@ def fit(model, train_loader, val_loader, device, ckpt_path: str | Path, epochs: 
         improved = va["f1"] > best_f1
         if improved:
             best_f1, bad_epochs = va["f1"], 0
-            torch.save(model.state_dict(), ckpt_path)
+            torch.save(eval_model.state_dict(), ckpt_path)
         else:
             bad_epochs += 1
         print(f"epoch {epoch:02d} | train loss {tr['loss']:.4f} acc {tr['acc']:.4f} | "
