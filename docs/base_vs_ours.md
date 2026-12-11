@@ -56,3 +56,19 @@ sharpness 425; gamma + CLAHE 0.234 / 444; unsharp + CLAHE 0.232 / 992. Accuracy 
 >
 > An earlier baseline (97.39 % accuracy) was run on the old split (official test folder, 499 images). It is superseded by
 > the fixed 70/15/15 split and is not reported.
+
+## Final result (notebooks 05 and 06)
+Final model: ConvNeXt V2-Tiny 384 px, 3 seeds averaged, chosen on the validation set (weight of DINOv3 = 0 on both sets).
+
+| Metric | Imbalanced: base | Imbalanced: ours | Balanced: base | Balanced: ours |
+|---|---|---|---|---|
+| Accuracy | 0.9949 | **0.9957** | 0.9676 | **0.9761** |
+| Precision | 0.9939 | **0.9953** | 0.9593 | **0.9748** |
+| Recall | 0.9906 | **0.9937** | 0.9683 | **0.9814** |
+| Specificity | 0.9982 | **0.9985** | 0.9881 | **0.9911** |
+| F1 (macro) | 0.9922 | **0.9945** | 0.9637 | **0.9780** |
+| AUC | **0.9991** | 0.9990 | 0.9969 | **0.9993** |
+
+Single network, mean of 3 seeds: InceptionV3 0.9901 / 0.9639, ConvNeXt V2 0.9937 / 0.9750 (imbalanced / balanced).
+Augmentation study (notebook 04, ConvNeXt V2): classical 0.9940 / 0.9702 > RandAugment 0.9923 / 0.9693 >
+AugMix 0.9923 / 0.9651 = TrivialAugment + CutMix/Mixup 0.9923 / 0.9651 > TrivialAugment 0.9872 / 0.9634.

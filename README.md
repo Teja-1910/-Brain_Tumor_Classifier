@@ -12,7 +12,27 @@ compares each one against the base paper.
 | 1 | Morphological ops | skull / artifact removal | opening/closing, top-hat/black-hat, gradient |
 | 2 | Enhancement | CLAHE | gamma, unsharp masking, bilateral/NLM denoise + CLAHE |
 | 3 | Class balancing | augmentation | class weights, weighted sampler, focal loss, SMOTE on CNN features, Mixup/CutMix |
-| 4 | Models | InceptionV3 | ConvNeXt V2, DINOv3 |
+| 4 | Augmentation | flip, rotation, zoom, shift, brightness | RandAugment, TrivialAugment, AugMix, CutMix/Mixup compared; **random erasing** kept |
+| 5 | Models | InceptionV3 | ConvNeXt V2, DINOv3, EfficientNetV2-S compared; **ConvNeXt V2 (384 px)** best |
+
+## Final result (same fixed split, same 1,174 test images)
+**Final model:** ConvNeXt V2-Tiny at 384 px (ImageNet-22k pretrained), skull removal + unsharp masking + CLAHE,
+classical augmentation + random erasing, class-weighted loss (imbalanced set), EMA weights, label smoothing, stochastic
+depth, test-time flip; 3 networks trained with different seeds and averaged (deep ensemble). The model choice was made
+on the **validation** set (notebook 06, Part C); the test set was used once.
+
+| Metric | Imbalanced: base paper | **Imbalanced: ours** | Balanced: base paper | **Balanced: ours** |
+|---|---|---|---|---|
+| Accuracy | 99.49 % | **99.57 %** | 96.76 % | **97.61 %** |
+| Precision (macro) | 99.39 % | **99.53 %** | 95.93 % | **97.48 %** |
+| Recall / sensitivity (macro) | 99.06 % | **99.37 %** | 96.83 % | **98.14 %** |
+| Specificity (macro) | 99.82 % | **99.85 %** | 98.81 % | **99.11 %** |
+| F1 (macro) | 99.22 % | **99.45 %** | 96.37 % | **97.80 %** |
+| AUC (macro, one-vs-rest) | 0.9991 | 0.9990 | 0.9969 | **0.9993** |
+| Wrong test images | 6 | **5** | 38 | **28** |
+
+**One network vs one network (mean of 3 seeds):** InceptionV3 99.01 % / 96.39 %; ConvNeXt V2 **99.37 % / 97.50 %**
+(imbalanced / balanced). The gain is not due to the averaging alone.
 
 Every experiment is run on the **imbalanced** and the **balanced** training set and evaluated on the same
 held-out test set: accuracy, precision, recall (sensitivity), specificity, macro-F1, AUC, confusion matrix, then charts +
@@ -60,17 +80,19 @@ Report this as a limitation.
 ```
 data/splits/                  the fixed split: train.csv, train_balanced.csv, val.csv, test.csv (committed)
 notebooks/
-  01_baseline.ipynb           dataset analysis, base-paper preprocessing, split, InceptionV3 baseline
-  02_proposed_methods.ipynb   proposed methods: morphology, enhancement, class weights, ConvNeXt V2
-  03_new_models.ipynb         ConvNeXt V2 and DINOv3 on the proposed pipeline vs the base paper
-  04_roc_and_preprocessing_methods.ipynb   ROC curves; every morphology and enhancement method with image quality
-  05_class_balancing.ipynb    augmentation (base paper) vs Mixup/CutMix, class weights, focal loss, weighted sampler, SMOTE
+  01_baseline.ipynb               dataset analysis, cleaning, fixed split, base-paper preprocessing, InceptionV3 baseline
+  02_preprocessing_methods.ipynb  every morphology and enhancement method: images, image quality, ROC curves
+  03_class_balancing.ipynb        augmentation (base paper) vs Mixup/CutMix, class weights, focal loss, sampler, SMOTE
+  04_augmentation_study.ipynb     advanced augmentation (RandAugment, TrivialAugment, AugMix, CutMix/Mixup) vs classical
+  05_final_method.ipynb           final networks (ConvNeXt V2 384 px, DINOv3) vs the base paper, 3 seeds
+  06_ablation_study.ipynb         accuracy of every preprocessing method; random erasing on/off; final model selection
 results/                      figures/, tables/, metrics/, splits/, results.csv; checkpoints/*.pth (git-ignored)
 src/
   config.py                   classes, paths, dataset auto-location (local / Kaggle / Colab)
   data.py                     discovery, de-duplication, fixed split, Dataset, augmentation
   preprocessing.py            pipelines: base_paper, our morphology and enhancement pipelines
-  models.py                   timm models: InceptionV3, ConvNeXt V2, DINOv3
+  models.py                   timm models: InceptionV3, ConvNeXt V2, DINOv3, EfficientNetV2-S
+  ensemble.py                 final model: seed averaging + model weights chosen on validation
   train.py                    AdamW + warmup/cosine, AMP, early stopping on val macro-F1, class-weighted loss
   evaluate.py                 metrics incl. specificity & AUC, confusion matrix / ROC / curves, results log
   experiment.py               one training run; runs several in parallel on 2 GPUs
@@ -78,7 +100,7 @@ src/
 app.py                        live demo (Gradio): upload an MRI -> prediction + Grad-CAM
 examples/                     8 test MRIs (2 per class) for the demo
 scripts/download_models.py    fetches the trained models (*.pth) from the GitHub Release
-docs/                         reports (01_baseline, 02_proposed_methods), base_vs_ours.md comparison table
+docs/                         base_vs_ours.md comparison table, reports
 ```
 
 ## How to run
@@ -99,8 +121,11 @@ python app.py                       # opens http://127.0.0.1:7860: upload an MRI
 ```
 _Research demo for a student project, not a medical device._
 
-## Roadmap
-- [x] 01 Baseline: dataset analysis, cleaning, fixed 70/15/15 split, base-paper preprocessing, InceptionV3
-- [x] 02 Proposed methods (preliminary): morphology + enhancement images, class weights, ConvNeXt V2 (short training)
-- [ ] Next: all morphology/enhancement ops by accuracy, focal loss / SMOTE / Mixup, DINOv3
-- [x] Grad-CAM + unseen-image prediction + Gradio demo
+## Status
+- [x] 01 Baseline reproduced (InceptionV3)
+- [x] 02 Morphology and enhancement methods
+- [x] 03 Class balancing methods
+- [x] 04 Advanced augmentation study
+- [x] 05 Final method: beats the base paper on both training sets
+- [ ] 06 Ablation study (preprocessing accuracy, random erasing on/off, final model selection)
+- [x] Grad-CAM + Gradio demo
