@@ -10,6 +10,7 @@ from .config import NUM_CLASSES
 MODEL_ZOO = {
     "inceptionv3": ("inception_v3.tv_in1k", 299),                        # base paper's best model
     "convnextv2_tiny": ("convnextv2_tiny.fcmae_ft_in22k_in1k", 224),     # ConvNeXt V2 (2023)
+    "convnextv2_tiny_384": ("convnextv2_tiny.fcmae_ft_in22k_in1k_384", 384),  # same, fine-tuned at 384 px
     "dinov3_vitb16": ("vit_base_patch16_dinov3.lvd1689m", 224),         # DINOv3 ViT-B/16 (2025)
     "dinov3_convnext_tiny": ("convnext_tiny.dinov3_lvd1689m", 224),     # lighter DINOv3 variant
     "swinv2_tiny": ("swinv2_tiny_window8_256.ms_in1k", 256),             # Swin V2 (optional)

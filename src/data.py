@@ -185,6 +185,7 @@ class MRIDataset(Dataset):
 
 # --------------------------------------------------------------------------- transforms
 ADVANCED_AUGMENTATIONS = ("randaugment", "trivialaugment", "augmix")
+CLASSICAL_AUGMENTATIONS = ("base_paper", "classical_erasing")
 
 
 class _TorchvisionAugment:
@@ -225,11 +226,16 @@ def build_transforms(img_size: int, mean, std, train: bool, augment: str = "base
     from albumentations.pytorch import ToTensorV2
 
     ops = [A.Resize(img_size, img_size)]
-    if train and augment == "base_paper":
+    if train and augment in CLASSICAL_AUGMENTATIONS:
         ops += [
             A.HorizontalFlip(p=0.5),
             A.Affine(rotate=(-15, 15), scale=(0.9, 1.1), translate_percent=(-0.05, 0.05), p=0.7),
             A.RandomBrightnessContrast(0.1, 0.1, p=0.5),
         ]
+    if train and augment == "classical_erasing":
+        # random erasing (Zhong et al., 2020): one black rectangle (10-30 % of each side) in a quarter of the images,
+        # so the model cannot rely on one small region; lighter than the randomised policies, which hurt on this data
+        ops += [A.CoarseDropout(num_holes_range=(1, 1), hole_height_range=(0.1, 0.3), hole_width_range=(0.1, 0.3),
+                                fill=0, p=0.25)]
     ops += [A.Normalize(mean=mean, std=std), ToTensorV2()]
     return A.Compose(ops)

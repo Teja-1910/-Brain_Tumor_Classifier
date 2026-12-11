@@ -144,6 +144,7 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
     train_minutes = (time.time() - t0) / 60
 
     y_true, probs = predict(model, test_dl, device, tta=job.get("tta", False))
+    y_val, val_probs = predict(model, val_dl, device, tta=job.get("tta", False))
     m = compute_metrics(y_true, probs)
     pd.DataFrame(history).to_csv(res_dir / f"{job['tag']}_history.csv", index=False)
     save_json({"run_id": job["run_id"], "job": job, "train_images": len(train_df), **extra, "metrics": m,
@@ -151,6 +152,8 @@ def run_experiment(job: dict, results_csv: str | Path, num_workers: int | None =
               res_dir / f"{job['tag']}_metrics.json")
     np.save(res_dir / f"{job['tag']}_test_probs.npy", probs)
     np.save(res_dir / f"{job['tag']}_test_labels.npy", y_true)
+    np.save(res_dir / f"{job['tag']}_val_probs.npy", val_probs)
+    np.save(res_dir / f"{job['tag']}_val_labels.npy", y_val)
     append_result(results_csv, {
         "run_id": job["run_id"], "task": job["task"], "model": job["model"], "preprocessing": job["pipeline"],
         "balancing": job["balancing"], "data_variant": job["variant"], "train_images": len(train_df),
