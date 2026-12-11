@@ -37,12 +37,12 @@ def choose_weight(p_val: dict, y_val: np.ndarray) -> tuple[float, list[dict]]:
     for w in WEIGHTS:
         p = w * p_val[MODELS[0]] + (1 - w) * p_val[MODELS[1]]
         rows.append({"w": float(w), "val_f1": f1_score(y_val, p.argmax(1), average="macro"),
-                     "val_acc": float((p.argmax(1) == y_val).mean()), "val_logloss": log_loss(y_val, p, labels=range(4))})
+                     "val_acc": float((p.argmax(1) == y_val).mean()), "val_logloss": log_loss(y_val, p / p.sum(1, keepdims=True), labels=range(4))})
     best = max(rows, key=lambda r: (round(r["val_f1"], 6), -r["val_logloss"]))
     return best["w"], rows
 
 
-def run(met: Path, variants=("imbalanced", "balanced")) -> dict:
+def run(met: Path, out_dir: Path, variants=("imbalanced", "balanced")) -> dict:
     out = {}
     for v in variants:
         y_val = np.load(met / f"{tag(MODELS[0], v, 42)}_val_labels.npy")
@@ -56,21 +56,21 @@ def run(met: Path, variants=("imbalanced", "balanced")) -> dict:
                   "test": {k: m[k] for k in ["accuracy", "precision_macro", "sensitivity_macro", "specificity_macro",
                                              "f1_macro", "auc_macro_ovr"]},
                   "test_errors": int((probs.argmax(1) != y_test).sum()), "confusion_matrix": m["confusion_matrix"]}
-        np.save(met / f"ensemble_val_weighted_{v}_test_probs.npy", probs)
+        np.save(out_dir / f"ensemble_val_weighted_{v}_test_probs.npy", probs)
     return out
 
 
-def main(met_dir: str | Path | None = None) -> dict:
+def main(met_dir: str | Path | None = None, out_dir: str | Path | None = None) -> dict:
+    """met_dir: folder with the saved probabilities (default: found under /kaggle/input); out_dir: where to write."""
     met = Path(met_dir) if met_dir else next(p.parent for p in Path("/kaggle/input").rglob("*_val_probs.npy"))
-    res = run(met)
+    out_dir = Path(out_dir) if out_dir else (met if met_dir else Path.cwd())
+    out_dir.mkdir(parents=True, exist_ok=True)
+    res = run(met, out_dir)
     for v, r in res.items():
         t = r["test"]
         print(f"{v}: weight ConvNeXt V2 {r['weight_convnext']:.1f} / DINOv3 {r['weight_dinov3']:.1f} (chosen on validation)")
         print("   test: " + " | ".join(f"{k} {t[k]:.4f}" for k in t) + f" | errors {r['test_errors']}")
-    try:
-        (met / "ensemble_val_weighted.json").write_text(json.dumps(res, indent=2))
-    except OSError:  # read-only input folder on Kaggle
-        Path("ensemble_val_weighted.json").write_text(json.dumps(res, indent=2))
+    (out_dir / "ensemble_val_weighted.json").write_text(json.dumps(res, indent=2))
     print(json.dumps({v: {"w": r["weight_convnext"], **r["test"], "errors": r["test_errors"]} for v, r in res.items()}))
     return res
 
