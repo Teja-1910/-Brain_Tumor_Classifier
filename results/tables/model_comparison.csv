@@ -1,5 +1,0 @@
-training set,model,Accuracy,Precision,Recall,F1 (macro),AUC,params (M),epochs,train min
-imbalanced,InceptionV3 (base paper),0.9915,0.9891,0.9894,0.9892,0.9984,21.8,21,13.8
-imbalanced,ConvNeXt V2-Tiny (ours),0.9898,0.9879,0.9884,0.988,0.9989,27.9,10,10.2
-balanced,InceptionV3 (base paper),0.96,0.9588,0.966,0.9619,0.9972,21.8,25,6.0
-balanced,ConvNeXt V2-Tiny (ours),0.9702,0.9571,0.9749,0.9655,0.9982,27.9,10,3.5
