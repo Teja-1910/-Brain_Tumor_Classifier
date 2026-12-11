@@ -1,0 +1,5 @@
+training set,augmentation,Accuracy,Precision,Recall,Specificity,F1 (macro),AUC,Recall: no tumor,seeds
+balanced,classical + random erasing,0.975,0.9705,0.981,0.9909,0.9755,0.9987,0.9875,3.0
+balanced,classical only,0.975,0.9689,0.9802,0.9911,0.9742,0.9982,0.9833,3.0
+imbalanced,classical + random erasing,0.9937,0.9931,0.9902,0.9978,0.9916,0.9979,0.975,3.0
+imbalanced,classical only,0.9932,0.9919,0.9889,0.9976,0.9903,0.9988,0.975,3.0

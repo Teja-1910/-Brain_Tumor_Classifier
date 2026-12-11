@@ -34,6 +34,19 @@ on the **validation** set (notebook 06, Part C); the test set was used once.
 **One network vs one network (mean of 3 seeds):** InceptionV3 99.01 % / 96.39 %; ConvNeXt V2 **99.37 % / 97.50 %**
 (imbalanced / balanced). The gain is not due to the averaging alone.
 
+### What each part contributes (ablation study, notebook 06)
+One thing is changed at a time, everything else kept equal (test accuracy, imbalanced / balanced training set).
+
+| Part | Change | Result |
+|---|---|---|
+| Morphology (InceptionV3) | + opening/closing, top-hat/black-hat, gradient, all three | no gain over the base paper's skull removal (best: top-hat/black-hat 99.32 % / 96.51 % vs 99.49 % / 96.76 %) |
+| Enhancement (InceptionV3) | gamma, unsharp, bilateral, NLM (each + CLAHE) | gamma + CLAHE 99.49 % with higher macro-F1 (0.9945 vs 0.9922); bilateral + CLAHE **97.53 %** on the balanced set (+0.77 pts) |
+| Augmentation (ConvNeXt V2, 3 seeds) | random erasing on vs off | macro-F1 +0.13 / +0.14 pts, accuracy +0.05 / 0.00 pts |
+| Model (chosen on validation) | ConvNeXt V2 / DINOv3 mix | ConvNeXt V2 alone (weight 1.0 on both sets) = the final model |
+
+The largest gain comes from the model and its training recipe; enhancement and random erasing add smaller gains, and
+extra morphology is not needed. Details: `docs/base_vs_ours.md`, `docs/06_ablation_study_report.md`.
+
 Every experiment is run on the **imbalanced** and the **balanced** training set and evaluated on the same
 held-out test set: accuracy, precision, recall (sensitivity), specificity, macro-F1, AUC, confusion matrix, then charts +
 Grad-CAM, then predictions on unseen images (Gradio demo).
@@ -127,5 +140,5 @@ _Research demo for a student project, not a medical device._
 - [x] 03 Class balancing methods
 - [x] 04 Advanced augmentation study
 - [x] 05 Final method: beats the base paper on both training sets
-- [ ] 06 Ablation study (preprocessing accuracy, random erasing on/off, final model selection)
+- [x] 06 Ablation study: accuracy of every preprocessing method, random erasing on/off, final model selection
 - [x] Grad-CAM + Gradio demo

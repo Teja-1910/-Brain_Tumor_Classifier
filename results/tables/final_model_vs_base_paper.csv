@@ -1,0 +1,13 @@
+training set,metric,base paper,ours (final model),difference,ours better
+imbalanced,Accuracy,0.9949,0.9957,0.0008,yes
+imbalanced,Precision,0.9939,0.9953,0.0014,yes
+imbalanced,Recall,0.9906,0.9937,0.0031,yes
+imbalanced,Specificity,0.9982,0.9985,0.0003,yes
+imbalanced,F1 (macro),0.9922,0.9945,0.0023,yes
+imbalanced,AUC,0.9991,0.999,-0.0001,no
+balanced,Accuracy,0.9676,0.9761,0.0085,yes
+balanced,Precision,0.9593,0.9748,0.0155,yes
+balanced,Recall,0.9683,0.9814,0.0131,yes
+balanced,Specificity,0.9881,0.9911,0.003,yes
+balanced,F1 (macro),0.9637,0.978,0.0143,yes
+balanced,AUC,0.9969,0.9993,0.0024,yes

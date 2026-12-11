@@ -1,0 +1,13 @@
+training set,augmentation,seed,Accuracy,F1 (macro),AUC
+imbalanced,classical only,42,0.9949,0.9935,0.999
+imbalanced,classical + random erasing,42,0.9906,0.989,0.9959
+imbalanced,classical only,1,0.9915,0.9868,0.9985
+imbalanced,classical + random erasing,1,0.9957,0.9945,0.999
+imbalanced,classical only,2,0.9932,0.9906,0.9989
+imbalanced,classical + random erasing,2,0.9949,0.9913,0.9989
+balanced,classical only,42,0.9804,0.978,0.9983
+balanced,classical + random erasing,42,0.9727,0.9719,0.9982
+balanced,classical only,1,0.9719,0.973,0.9985
+balanced,classical + random erasing,1,0.9761,0.9767,0.9991
+balanced,classical only,2,0.9727,0.9715,0.9979
+balanced,classical + random erasing,2,0.9761,0.978,0.9989
